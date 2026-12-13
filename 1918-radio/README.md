@@ -6,8 +6,8 @@ An English cruiser enters Sevastopol harbour. Serbian forces enter Versecz. Two 
 
 | Intercepted | Report | What made it difficult | Reading | Published |
 | --- | --- | --- | --- | --- |
-| 11 November 1918 | [RICHI-240 · The Alpine Corps and Versecz](richi-240.md) | Twenty symbols missing, three unit digits unresolved by the key | Reconstructed 1 September 2026 | [19 September 2026](https://www.prinzai.com/p/another-wwi-german-radio-cipher-falls) |
 | 27 November 1918 | [RICHI-170 · Ships at Sevastopol](richi-170.md) | A key dated to December works on a November intercept | Verified 3 September 2026 | [17 September 2026](https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio) |
+| 11 November 1918 | [RICHI-240 · The Alpine Corps and Versecz](richi-240.md) | Twenty symbols missing, three unit digits unresolved by the key | Reconstructed 1 September 2026 | [19 September 2026](https://www.prinzai.com/p/another-wwi-german-radio-cipher-falls) |
 
 The reports come from J. Rives Childs’s collection. George Lasry supplied the [challenge transcripts and original page excerpts](https://scienceblogs.de/klausis-krypto-kolumne/unsolved-adfxvx-messages-from-world-war-i/) for [entry 46 in Klaus Schmeh’s list](https://scienceblogs.de/klausis-krypto-kolumne/2017/02/23/the-top-50-unsolved-encrypted-messages-46-unsolved-adfgvx-cryptograms-from-world-war-1/). The two text files here contain just the surviving ciphertext bodies, in groups of five.
 
