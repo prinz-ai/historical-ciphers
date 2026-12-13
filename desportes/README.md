@@ -1,6 +1,6 @@
 # The Desportes letters
 
-**Paris, 22 July 1593** · Edition by **prinz** · [Interactive edition](https://prinzai.com/desportes-1593/)
+**Paris, 22 July 1593** · Edition by **prinz and GPT-6.2 Astra** · [Interactive edition](https://prinzai.com/desportes-1593/)
 
 > The man who is far away speaks of it like a blind man speaking of colours.
 
@@ -49,15 +49,15 @@ Brackets mark additions and expansions. A [contemporary abstract](https://gallic
 
 ## The archived edition
 
-The [History Lab](https://prinzai.com/desportes-1593/) edition is dated **28 September 2026**, after pass 126. Both JSON files below are exact copies of its downloadable edition data. The filenames and coordinates in them refer to the online reader. The photographs remain with the source collections.
+The JSON files contain the readings, translations and notes from the [History Lab edition](https://prinzai.com/desportes-1593/) of **28 September 2026**. Only the edition label differs. Filenames and coordinates refer to the online reader. The photographs remain with the source collections.
 
-| Letter | Source data | Local copy | Source units in order |
-| --- | --- | --- | --- |
-| Frachetta | [History Lab](https://prinzai.com/desportes-1593/frachetta/edition.json) | [JSON](data/frachetta.json) | [2,095 units](data/frachetta.tsv) |
-| Aldobrandini | [History Lab](https://prinzai.com/desportes-1593/aldobrandini/edition.json) | [JSON](data/aldobrandini.json) | [4,637 units](data/aldobrandini.tsv) |
+| Letter | Edition data | Source units in order |
+| --- | --- | --- |
+| Frachetta | [JSON](data/frachetta.json) | [2,095 units](data/frachetta.tsv) |
+| Aldobrandini | [JSON](data/aldobrandini.json) | [4,637 units](data/aldobrandini.tsv) |
 
 The tables include 6,454 ordinary cipher signs. The other 278 units include word codes, passages of handwriting, corrections and marks. A row such as `f186v-8` points to folio 186 verso, line 8. Positions start at 1 on each line.
 
 From this directory, run `python3 verify.py` to check file integrity, compare the texts and tables with the edition and repeat the two readings above. The checks establish consistency with the archived edition. Reading the ink still requires the manuscripts.
 
-The [Cyphersolver entry](https://cyphersolver.com/desportes1593.html) documents separate work by [Paolo Rosson](https://github.com/pangoleen/desportes-1593) and [Brett Burford](https://github.com/BravoBravoIX/desportes-1593-rereading). This folder records prinz’s own edition and makes no claim of priority.
+The [Cyphersolver entry](https://cyphersolver.com/desportes1593.html) documents separate work by [Paolo Rosson](https://github.com/pangoleen/desportes-1593) and [Brett Burford](https://github.com/BravoBravoIX/desportes-1593-rereading). We make no claim of priority.

@@ -61,9 +61,9 @@ The [editorial comparison](evidence/changes.txt) shows where we supplied letters
 
 ## Check the work
 
-Run `python3 zeschau-seebach/verify.py` from the repository root. The [script](verify.py) checks the original files, redivides the five streams of digits and applies the French or German column of the key. It compares the result with our tables, including the doubtful readings. The translations and editorial repairs remain matters of judgment.
+Run `python3 zeschau-seebach/verify.py` from the repository root. The [script](verify.py) checks the files in this archive, redivides the five streams of digits and applies the French or German column of the key. It compares the result with our tables, including the doubtful readings. The translations and editorial repairs remain matters of judgment.
 
-Our first working edition of all four letters dates to 7 December 2026. We revised it through 10 December. The [original bilingual text](evidence/Zeschau-Letters-prinz.txt) and [evidence archive](Zeschau-Evidence-prinz.zip) preserve the files submitted for review on 11 December 2026. Their contents are also available individually. Treat every column as text when importing tables so that leading zeroes survive.
+We first read passages in all four letters on 7 December 2026, revised the readings through 10 December and submitted them for review on 11 December. The [bilingual text](evidence/Zeschau-Letters-prinz.txt) and [evidence archive](Zeschau-Evidence-prinz.zip) reproduce that submission with updated headers and checksums. Import each column as text to preserve leading zeroes.
 
 | File | Contents |
 | --- | --- |
@@ -72,7 +72,7 @@ Our first working edition of all four letters dates to 7 December 2026. We revis
 | [Working key](evidence/key.tsv) · [Aligned readings](evidence/spans.tsv) | All sign types and the 249 short passages used to compare proposed readings with the figures |
 | [Editorial changes](evidence/changes.tsv) · [Continuous paragraphs](evidence/changes.txt) | Additions, deletions and unresolved signs |
 | [January revisions](evidence/January-changes.tsv) · [Pencil marks](evidence/pencil.tsv) · [Doubts](evidence/doubts.tsv) · [Second readings](evidence/twelve.tsv) | Corrections to the transcriptions and evidence for alternatives |
-| [Original checksums](evidence/SHA256SUMS.txt) | SHA-256 digests of the bilingual text and twelve supporting files |
+| [Archive checksums](evidence/SHA256SUMS.txt) | SHA-256 digests of the bilingual text and twelve supporting files |
 
 ## Sources and credit
 

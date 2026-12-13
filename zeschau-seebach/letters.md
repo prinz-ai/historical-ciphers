@@ -1,11 +1,11 @@
 # Zeschau to Seebach
 
 **Proposed decipherment by prinz and GPT-6.3 Astra**  
-Dresden to St Petersburg · 1841–1843 · Working edition 25 · 10 December 2026
+Dresden to St Petersburg · 1841–1843 · 10 December 2026
 
 [18 January 1841](#18-january-1841) · [6 April 1842](#6-april-1842) · [13 June 1842](#13-june-1842) · [26 October 1843](#26-october-1843)
 
-[How the cipher works](README.md)  ·  [Full PDF](Zeschau-Four-Letters.pdf)  ·  [Original text file](evidence/Zeschau-Letters-prinz.txt)  ·  [Editorial changes](evidence/changes.txt)
+[How the cipher works](README.md)  ·  [Full PDF](Zeschau-Four-Letters.pdf)  ·  [Plain text](evidence/Zeschau-Letters-prinz.txt)  ·  [Editorial changes](evidence/changes.txt)
 
 Each English translation appears below its French or German passage. **Plain text** identifies ordinary writing. **Cipher** identifies our proposed reading of the numbers. Zeschau sometimes switches between the two in the middle of a sentence.
 

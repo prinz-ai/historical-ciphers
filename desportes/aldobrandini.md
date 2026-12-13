@@ -1,6 +1,6 @@
 # Desportes to Pietro Aldobrandini
 
-**Paris, 22 July 1593** · French reading and English translation by **prinz**
+**Paris, 22 July 1593** · French reading and English translation by **prinz and GPT-6.2 Astra**
 
 [Letters and method](README.md) · [English](#english-translation) · [French](#french-by-manuscript-line) · [Notes](notes.md) · [Edition data](data/aldobrandini.json)
 

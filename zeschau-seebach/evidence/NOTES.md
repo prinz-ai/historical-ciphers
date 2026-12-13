@@ -2,7 +2,7 @@
 
 **Proposed bilingual decipherment by prinz and GPT-6.3 Astra**  
 Cyphersolver, catalogue 53 · targets/zeschau1841 · research submission for review  
-Working edition 25 · results through 10 December 2026
+Results through 10 December 2026
 
 ## Scope
 

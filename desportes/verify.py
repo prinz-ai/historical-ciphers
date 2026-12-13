@@ -8,8 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 EDITIONS = {
-    "frachetta": ("06943ccc5e65513e67c2155f623fcf121f2021e37349940a87daed924933026d", 33, 2095),
-    "aldobrandini": ("7479bf241c5ba028b124974f351036a65f7f1f9a573d03a884f6b3ce8db5a229", 85, 4637),
+    "frachetta": ("2eacdfa9ce98e8b3905432108d0dce40c32f5bce5e378e7f0c3bdd03c102844f", 33, 2095),
+    "aldobrandini": ("0b1a5ecff7814e61b4a0f7904af2b3a227009d56820f4d66fe1b9358d9c67307", 85, 4637),
 }
 
 

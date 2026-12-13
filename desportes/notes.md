@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Frachetta](frachetta.md) · [Aldobrandini](aldobrandini.md)
 
-These are the 31 distinct notes in prinz’s edition data of 28 September 2026. Shared notes appear once. The text below retains the edition’s own wording, including references to scans and controls in the [interactive reader](https://prinzai.com/desportes-1593/). Here “accepted” describes an editorial judgment within that edition.
+These 31 notes accompany the edition by prinz and GPT-6.2 Astra dated 28 September 2026. Shared notes appear once. The text below retains the edition’s own wording, including references to scans and controls in the [interactive reader](https://prinzai.com/desportes-1593/). Here “accepted” describes an editorial judgment within that edition.
 
 [Across the letters](#across-the-letters) · [To Frachetta](#to-frachetta) · [To Aldobrandini](#to-aldobrandini)
 

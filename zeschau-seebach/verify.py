@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "evidence"
 STREAMS = {"A": "fr", "B": "fr", "P": "fr", "J": "de", "O": "de"}
 DIGEST = "f4534b3b1152476554a12de51432c04890c493a927fca709c4823d9235b03633"
-ARCHIVE = "656c05ce043c14dabe3551dd685c37c2649266c1b7ee493ede4ff7927aebe176"
+ARCHIVE = "65efd80bb711427be7e589df3bc671f29ab62198d5a6c884936b69981a52580f"
 
 
 def check(ok, message):
