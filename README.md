@@ -4,12 +4,6 @@
 
 [The Desportes letters](desportes/README.md) · [The Saxon dispatches](zeschau-seebach/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings)
 
-In 1842, Saxony’s envoy in St Petersburg was about to leave for four months at the baths. His instructions told him to pack the confidential papers in a sturdy chest. One of the items on the list was written as `796 43 86 09 593`.
-
-[![796 gives ch, 43 gives i, 86 gives f, 09 repeats f, and 593 gives re. Together they spell Chiffre.](chiffre.svg)](zeschau-seebach/letters.md#cipher-j0)
-
-*Chiffre*. The cipher itself. The minister also wanted [a receipt for the chest](zeschau-seebach/letters.md#cipher-j241).
-
 This is where I keep the readings, translations and evidence behind these projects. Each entry links to the historical sources and explains where the reconstruction still depends on a guess.
 
 ## 1593 · The Desportes letters
@@ -33,6 +27,12 @@ One table of letters and syllables opens up passages in both French and German. 
 | [6 April 1842](zeschau-seebach/letters.md#6-april-1842) | Reports on Central Asia and the East India Company |
 | [13 June 1842](zeschau-seebach/letters.md#13-june-1842) | How to secure the legation archive during the envoy’s absence |
 | [26 October 1843](zeschau-seebach/letters.md#26-october-1843) | What did St Petersburg make of events in Greece? |
+
+In 1842, Saxony’s envoy in St Petersburg was about to leave for four months at the baths. His instructions told him to pack the confidential papers in a sturdy chest. One of the items on the list was written as `796 43 86 09 593`.
+
+[![796 gives ch, 43 gives i, 86 gives f, 09 repeats f, and 593 gives re. Together they spell Chiffre.](chiffre.svg)](zeschau-seebach/letters.md#cipher-j0)
+
+*Chiffre*. The cipher itself. The minister also wanted [a receipt for the chest](zeschau-seebach/letters.md#cipher-j241).
 
 We submitted this as a **partial reading**. The [working key](zeschau-seebach/evidence/key.tsv), [line-by-line output](zeschau-seebach/evidence/lines.tsv) and [editorial changes](zeschau-seebach/evidence/changes.txt) let you see what we supplied. The [research notes](zeschau-seebach/evidence/NOTES.md#remaining-gaps) identify the gaps and credit the earlier transcriptions, pencil clues and grouping rule.
 
