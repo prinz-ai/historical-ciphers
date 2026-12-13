@@ -63,7 +63,7 @@ The [editorial comparison](evidence/changes.txt) shows where we supplied letters
 
 Run `python3 zeschau-seebach/verify.py` from the repository root. The [script](verify.py) checks the original files, redivides the five streams of digits and applies the French or German column of the key. It compares the result with our tables, including the doubtful readings. The translations and editorial repairs remain matters of judgment.
 
-The [original bilingual text](evidence/Zeschau-Letters-prinz.txt) and [evidence archive](Zeschau-Evidence-prinz.zip) preserve the files submitted for review on 11 December 2026. Their contents are also available individually. Treat every column as text when importing tables so that leading zeroes survive.
+Our first working edition of all four letters dates to 7 December 2026. We revised it through 10 December. The [original bilingual text](evidence/Zeschau-Letters-prinz.txt) and [evidence archive](Zeschau-Evidence-prinz.zip) preserve the files submitted for review on 11 December 2026. Their contents are also available individually. Treat every column as text when importing tables so that leading zeroes survive.
 
 | File | Contents |
 | --- | --- |

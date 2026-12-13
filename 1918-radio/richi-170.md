@@ -2,7 +2,9 @@
 
 [Radio messages](README.md) · [Surviving ciphertext](richi-170.txt) · [Original article](https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio) · [Verification](verify.py)
 
-**prinz and GPT-6 Astra, 17 September 2026.** The [intercept on printed page 217](https://scienceblogs.de/klausis-krypto-kolumne/files/2017/02/ADFGVX-cryptogram-19.png) is headed `LP v NKJ` and dated 27 November 1918 at 1.27 a.m. Its 34 groups contain all 170 symbols advertised in the heading.
+**prinz and GPT-6 Astra** · Reading verified 3 September 2026 · Published 17 September 2026
+
+The [intercept on printed page 217](https://scienceblogs.de/klausis-krypto-kolumne/files/2017/02/ADFGVX-cryptogram-19.png) is headed `LP v NKJ` and dated 27 November 1918 at 1.27 a.m. Its 34 groups contain all 170 symbols advertised in the heading.
 
 ## Reading
 
