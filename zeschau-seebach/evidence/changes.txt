@@ -1,0 +1,99 @@
+Editorial comparisons, grouped by passage
+
+Each passage has an ID, its reading, then the comparison with the literal output. {+text} supplies letters or figures. {-text} removes them. This comparison ignores unvalued signs, punctuation, spacing and common spelling conventions. See NOTES.md and the smaller sections in changes.tsv.
+
+A0
+J’ai lu avec intérêt les communications contenues dans [votre rapport] n° [60] du 16 décembre a. p. sur la situation financière et industrielle de la [Russie], et les crois d’autant plus justes que les faits et résultats sur lesquels elles s’étendent n’apparaissent au fond que comme les conséquences naturelles de la déviation des principes [généraux] d’économie politique, desquels il est toujours rare de s’écarter impunément.
+ia{+i}luavecint{+eret}le{+s}co{-n}m{+m}u{+nic}ation{+s}contenue{-r}{+s}da{+ns}vo{+t}r{+er}apportn{-usoixan}{+60}du{-seze}{+16}decembr{+e}apsurlasituationfi{+n}ancieree{-r}{+t}industriel{+le}dela{-e}r{+ussieet}le{+s}cr{+oi}sdautantpl{+us}iu{+s}te{+s}quele{+s}fa{+it}se{-r}{+t}resultatssurle{+s}quelsel{+le}sseten{-te}de{+n}tnappara{+i}s{+s}en{+t}aufondqueco{-n}m{+m}ele{+s}consequence{+s}naturel{+l}e{-r}{+s}deladeviationdesprincipes{+generaux}decono{-n}{+m}iepolitiquedesquelsile{-r}{+s}t{+t}ouioursraredeseca{+r}teri{-n}{+m}punement
+
+A157
+Considérés dans leurs [rapports] avec la politique nationale adoptée et maintenue avec tant de rigueur par le [gouvernement russe], ces résultats, qui, pris isolément, ne sont que déplorables pour les parties qui en souffrent, pourraient cependant devenir encore fort importants aussi pour les [pays] industriels appelés au commerce avec la [Russie],
+conside{-e}r{+es}da{+ns}leur{+s}rapport{+s}aveclapolitiquenati{+on}aleadopteeetma{+i}ntenu{+e}avectantderigu{+e}urparle{+gouvernementrusse}ce{+s}resulta{+t}squiprisisole{-n}{+m}en{+t}neso{+nt}quedeplorable{+s}pourle{+s}partie{-r}{+s}quiensouffr{+e}ntpourra{+i}en{+t}cependantdevenirenco{-n}refo{-ine}r{-san}t{+im}po{+rt}an{+t}saus{+s}ipourle{+spays}industri{+e}lsappele{+s}auco{-n}m{+m}e{+r}ceavecla{+russie}
+
+A284
+alors [qu’ils] seraient envisagés dans les hauts conseils de cet [empire] comme rendant indispensables des modifications dans le système de prohibition [suivi] jusqu’ici, on pourrait dire plutôt au profit de quelques particuliers qu’au véritable et bien entendu intérêt de la nation.
+alors{+quil}s{+s}eraientenvisagesda{+ns}le{+s}hautsconse{+i}lsdecete{-n}{+m}pireco{-n}m{+m}erendantindispensabl{+e}sde{+s}m{+o}dificati{+ons}da{+ns}lesyst{+e}medeprohibiti{+on}su{-de}i{+vii}u{+s}quicionpourra{+i}tdireplutotauprofitdequelquesparticuli{+e}rsquauve{+r}itable{-r}{+et}bienen{+ten}duint{+eret}delanati{+on}
+
+A399
+Bien que de pareilles considérations ne soient guère probables avec les [idées] qui dominent actuellement, il n’est cependant pas impossible qu’un jour on y soit poussé par la nécessité,
+bi{+en}quedepareil{+l}e{-r}{+s}conside{+r}ation{+s}nesoientguer{+e}probable{+s}avecle{+sidees}quido{+m}inen{+t}actuel{+le}mentilne{+s}tcependantpa{+s}i{-n}{+m}pos{+s}ibl{+e}quuniouronysoitpous{+s}eparlaneces{+s}ite
+
+A468
+et ce [sera] donc vous imposer une tâche fort intéressante que de vous engager, [Monsieur], à étudier et à suivre avec attention soutenue cette partie de l’administration,
+e{-r}{+t}cese{+r}ado{+n}cvo{+us}i{-n}{+m}poserun{+e}tach{+e}fo{+rt}inter{+e}s{+s}ant{+e}quedevo{+us}engage{-a}{+rmonsi}e{+u}r{+aet}udi{-r}er{+et}asu{+i}vreavecat{+t}en{+t}io{+n}soutenuecet{+te}partiedeladministration
+
+A531
+afin de vous mettre à même de connaître et de communiquer en temps ce qui pourra être saisi comme résultat remarquable.
+afindevo{+us}met{+t}reamemedeconna{+i}tre{-r}{+et}deco{-n}m{+m}unique{+r}entempscequipourrae{-r}{+t}resa{+i}sico{-n}m{+m}eresultatremarquabl{+e}
+
+A580
+Pour le moment des renseignements me seraient désirables pour éclaircir un fait observé à regret depuis quelque temps.
+pourlemomentdesrense{+i}gnementsmeseraientdesirabl{+e}spoureclai{-n}{+r}cirunfa{+it}observearegre{-rs}{+t}depu{+is}quelquetemps
+
+A625
+C’est la disparition d’une grande partie du numéraire en circulation dans les [pays] du Nord de l’[Allemagne]. Il est à croire et même peu douteux que ce numéraire est attiré par la [Russie].
+ce{+s}tladispariti{+on}dunegr{+ande}partiedunume{+r}aireencirculati{+on}da{+ns}le{+spays}dunorddel{+allemagne}ile{-r}{+st}acr{+oir}e{+e}tmemepe{+u}douteuxquecenumera{+i}ree{-r}{+st}at{+t}i{-n}{+r}eparla{+russie}
+
+A695
+Mais [quoique] ce soit vraisemblable et que même les bilans de commerce publiés par le [gouvernement] de [Russie] fassent mention d’un excédant considérable d’argent [importé], toutefois me serait-il intéressant de connaître les spécialités,
+ma{+isquoique}cesoitvra{+i}semblable{-r}{+et}quememele{+s}bila{+n}sdeco{-n}m{+m}e{+r}cepubliesparle{+gouvernement}de{+russie}fas{+s}en{+t}mentio{+n}dunexcedantconside{+r}abl{+e}dargenti{-n}{+m}po{+rt}etou{+te}fo{+is}meserai{+t}ilinter{+e}s{+s}antdeconna{+i}tr{+e}les{+s}pecialite{+s}
+
+A778
+c’est-à-dire de savoir à fond si la supposition que ce numéraire [passe] en [Russie] se confirme et, si cela est, par quelles voies il y arrive.
+ce{+s}tadiredesavoi{+r}afondsilasuppositi{+on}quecenume{+r}aire{+pass}e{+e}n{+ru}s{+si}e{+se}confirmee{-r}{+t}sicelae{-r}{+st}parquel{+le}svoie{-r}{+s}ilyarrive
+
+A832
+Je vous serais reconnaissant des données certaines que vous pourrez peut-être, à l’aide de [notre ?] consul, me fournir à cet égard.
+ievo{+u}s{+s}erai{+s}reconna{+i}s{+s}an{+t}desdon{+n}ee{-r}{+s}certa{+i}ne{+s}quevo{+us}pourrezpe{+ut}e{-r}{+t}realaidede{+notre}consulmefourniracetega{+r}d{-z}
+
+B0
+Si cet espoir se réalise, nous verrons probablement éclore dans le très prochain avenir de nouvelles combinaisons pour faire sortir la [France] de son isolement.
+{-zz}sicete{-r}{+s}poi{-n}{+r}serealisenousver{+r}on{+s}probablementecloreda{+ns}letr{+es}prochainavenirdenouvel{+l}e{-r}{+s}co{-n}{+m}bina{+i}so{+n}spourfa{+ire}sortirlaf{+rance}deso{+n}isole{-n}{+m}en{+t}
+
+B64
+Il est à supposer que, malgré l’exaspération de la nation [française], celle qui aurait pour but de renouer son [alliance] avec l’[Angleterre] sera la première à être tentée, et, à juger d’après les données que nous avons, il paraîtrait que le cabinet de St Ja[m]es serait même fort désireux de la voir réussir et disposé à des sacrifices,
+ile{-r}{+st}asupposerquemalgrelexasperationdelanati{+on}f{+rancais}ecellequiaura{+i}tpourbutderenou{+e}rso{+n}a{+lliancea}vecl{+angleterre}seralapr{+e}mier{+e}ae{-r}{+t}retenteee{-r}{+t}aiuge{+r}dapr{+es}le{+s}don{+n}ee{-r}{+s}quenousavon{-t}{+s}ilparaitrai{+t}quelecabinetdestia{+m}e{-r}s{+s}erai{+t}memefo{+rt}desireuxdelavoir{+r}eu{-r}s{+s}ire{-r}{+t}disposeadessacrifice{+s}
+
+B190
+ne serait-ce que pour prévenir un autre rapprochement qui, pour avoir été lo[ng]-temps infructueusement recherché, ne serait pour cela non seulement pas impossible, mais pour lequel peut-être quelque démarche pourrait bien avoir été déjà faite.
+neserai{+t}cequepourpr{+e}venirunautr{+e}rapproch{+e}mentquipouravoi{+r}etelo{+ng}tempsinfructueusementrech{+er}ch{+e}neserai{+t}pourcelano{+n}seulementpa{+s}i{-n}{+m}pos{+s}ibl{+e}ma{+is}pourlequelpe{+ut}etr{+e}quelquedemarch{+e}pourra{+i}tbi{+en}avoi{+r}etedeiafa{+it}e
+
+B277
+Comme cette dernière combinaison, à laquelle on pourrait s’attendre si, ce qui n’est pas du tout invraisemblable, la première venait à échouer, serait en même temps celle qui donnerait le plus d’éveil à l’[Allemagne], [votre] position, [Monsieur], vous appellerait très particulièrement à doubler d’attention pour en pénétrer les principes et les tendances.
+co{-n}m{+m}ecet{+te}de{+r}nie{+re}co{-n}{+m}bina{+i}so{+n}alaquel{+le}onpourra{+it}sat{+t}endresicequine{+s}tpa{+s}dutou{+t}invra{+i}semblablelapr{+e}mierevena{+i}taechouerserai{+t}enmemetempscellequidon{+n}e{+r}ai{+t}lepl{+us}deveilal{+allemagne}vo{+tre}positi{+onmonsieur}vo{+us}appel{+l}erait{+t}r{+es}particuli{+e}rementadoubl{+e}rdat{+t}en{+t}io{+n}pourenpenetr{+e}rle{+s}principese{-r}{+t}le{+s}tendance{+s}
+
+B401
+Les événements me fourniront l’occasion de revenir sur ce sujet.
+le{+s}evenementsmefourniron{+t}locca{+s}io{+n}derevenir{-a}surcesuiet{-yyxzf}
+
+P0
+anni currenti[s], et vous remercie particulièrement des communications contenues dans [celui ?] n° 13 du [5 mars ?].
+annicurren{-n}{+tis}e{-r}{+t}vo{+us}reme{+r}cieparticuli{+e}rementdesco{-n}m{+m}u{+nic}ation{+s}contenue{-r}{+s}dan{+scel}u{-tr}i{-ze}{+n13}du{-ci}{+5}ma{+rs}
+
+P44
+Tout ce qu’à l’avenir vous pourrez encore transmettre concernant les peuples de l’Asie centrale et de leurs relations avec la [Russie], de même que sur les appréhensions que doit entretenir l’[Angleterre] à l’égard de ses possessions aux Indes orientales, me sera toujours d’autant plus intéressant
+{-xx}tou{+t}cequalavenirvo{+us}pourrezenco{-n}retransmet{+t}reconcernantle{+s}pe{+u}pl{+e}sdelasiecentralee{-r}{+t}deleursrelati{+ons}avecla{+russie}dememequesurle{+s}appr{+e}he{-i}n{-t}{+s}io{+ns}quedoiten{+t}retenirla{+ng}le{+terreale}ga{+r}ddese{+s}pos{+s}e{-r}s{+s}ionsau{+x}indesorientale{+s}meseratouioursdautantpl{+us}intere{-r}s{+s}ant
+
+P172
+que l’organisation caractéristique de la Compagnie des Indes et la durée de ses rapports [singuliers] avec l’[Angleterre] ont souvent fait le sujet de [mes] méditations.
+quelorganisati{+on}ca{+r}acteristiquedelaco{-n}{+m}pagni{+e}desindese{-r}{+t}ladureedese{+s}rapport{+ssin}guli{+er}savecl{+angleterre}on{+t}souventfa{+it}lesuietdeme{+s}meditati{-z}{+on}s
+
+J0
+Das Gesandtschafts-Archiv betreffend, so wollen Sie zuvörderst sämmtliche […] und Berichts-Concepte, welche nicht zu den Particularacten gehören, ingleichen den Chiffre, die Registrande und was sonst noch besonders zu secretiren seyn dürfte, in eine feste Kiste verpacken,
+{-x}dasgesandtschaftsarchi{-f}{+v}betr{+e}ffendsowol{+l}ensiezuvo{-e}rde{+r}stsa{-en}m{+m}tlich{-ialn}{+e}undberichtsconceptewelch{+e}nichtzude{+n}particularactengeho{-e}reningleich{+e}nde{+n}chiffredi{+e}registrandeundwasso{+n}stnochbeso{+n}de{+r}szusecr{+e}tirenseyndurfteinei{+ne}fest{+e}kist{+e}ve{+r}pa{+c}ken
+
+J145
+diese wohl verschließen, schnüren, versiegeln und bezeichnen und so an eine befreundete dortige Gesandtschaft der mittleren deutschen Staaten zu gefälliger Aufbewahrung übergeben,
+di{+e}sewohlve{+r}schli{+e}s{+s}enschnu{-in}{+r}enve{+r}siegelnundbezeichnenun{+d}soanei{+ne}befr{+e}undetedortigegesandts{+ch}aftde{+r}mit{+t}lerendeutsch{+e}nstaatenzugefallige{+r}aufbewahrungubergeben
+
+J241
+den von lezterer darüber ausz[u]stellenden Empfangschein aber [im / in] Original [hieher] senden.
+de{+n}vonleztererdaruberau{+s}z{-w}{+u}st{+e}llende{-e}n{+em}pfangsch{+e}inaberinoriginalhi{+e}he{-i}{+r}sende{+n}
+
+J283
+Alle übrige Gesandtschaftsacten, Bücher, Requisiten pp. [werden Sie] dagegen
+al{+l}eubrigegesandtschaftsactenbuch{+e}r{+r}equisitenppwerde{-ch}{+nsi}edagegen{-zxmprincirzz}
+
+O0
+und wünsche, daß es Ihnen gelingen möge, über die dortige Beurtheilung der neueren griechischen Begebenheiten glaubwürdige Notizen zu sammeln und einzuberichten,
+undwunsch{+e}das{+s}e{-r}{+s}ihnengelingenmo{-e}geuberdi{+e}dortigebeurtheilungde{+r}neuerengriechisch{+e}nbegebenheitenglaubwurdigenotizenzusammelnundei{+n}zuberichten{-y}

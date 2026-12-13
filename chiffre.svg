@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 214" width="960" height="214" role="img" aria-labelledby="title desc">
+  <title id="title">The cipher on the packing list</title>
+  <desc id="desc">Five number groups in the letter of 13 June 1842 spell Chiffre. The sign 09 repeats the previous f.</desc>
+  <rect width="960" height="214" fill="#faf5e8"/>
+  <g fill="#71311f" font-weight="600" font-size="20" font-family="Arial, Liberation Sans, sans-serif" letter-spacing="2.5">
+    <text x="32" y="36">DRESDEN</text>
+    <text x="928" y="36" text-anchor="end">13 JUNE 1842</text>
+  </g>
+  <path d="M32 55H928 M32 191H928" fill="none" stroke="#ae8856" stroke-width="1.8"/>
+  <path d="M208 73V173 M390 73V173 M754 73V173" stroke="#d5c4a7" stroke-width="1.4"/>
+  <rect x="578" y="61" width="170" height="124" fill="#8c3827"/>
+  <g font-size="42" font-family="Courier New, Liberation Mono, monospace" fill="#1c333c" text-anchor="middle">
+    <text x="117" y="111">796</text><text x="299" y="111">43</text><text x="481" y="111">86</text>
+    <text x="663" y="111" fill="#fff9ec">09</text><text x="845" y="111">593</text>
+  </g>
+  <g font-size="54" font-style="italic" font-family="Georgia, Liberation Serif, serif" text-anchor="middle" fill="#1c333c">
+    <text x="117" y="164">ch</text><text x="299" y="164">i</text><text x="481" y="164">f</text>
+    <text x="663" y="164" fill="#fff9ec">f</text><text x="845" y="164">re</text>
+  </g>
+</svg>

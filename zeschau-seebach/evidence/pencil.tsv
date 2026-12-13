@@ -1,0 +1,34 @@
+face	cipher_row	row_tag	ledger	first_impression	sighted_reading	strength	comment
+P2	1	a1_00	A9–16	même? les?	…munication…	weak	Compatible with communications after comparison. The blind reading was unreliable.
+P2	2	a1_01	A23–27	ant ne pa	ant du se…	medium	The first ant is clearest. It carries over from the previous line.
+P2	4	a1_03	A71–74	re su l ta	re su l ta	strong	Agrees with résultats. A71 begins on the preceding row.
+P2	6	a1_05	A114–116	et … de la?	et de la	strong	et above 294 clearly legible. The following marks are fainter.
+P4L	4	a7_03	A209–213	que pre c?	qui pri…	weak	Context helps. I would not use these to change the reading.
+P4L	6	a7_05	A237–239	point? ouverte?	pour ra …	medium	0086 has pour. The next syllable is less clear.
+P4L	7	a7_06	A257	—	po[r]?	medium	At the horizontal tear immediately before the vertical fold.
+P4L	8	a7_07	A273–276	je? les …	…les au co…	medium	Supports syllables across appelés au commerce.
+P4L	9	a7_08	A306–308	de cette en…	de cette em.	strong	Last letter is less secure than cette.
+P4L	10	a7_09	A309–310	—	p[i] re?	weak	Supports a possible continuation of empire when compared to preceding row.
+P4R	6	a8_05	A488	que	que	strong	End of row above 746.
+P4R	8	a8_07	A513	leur?	sou?	weak	First reading uncertain. Could reflect use of long s.
+P4R	9	a8_08	A531–532	un eff et?	af fin?	weak	Does not give a whole independent word.
+P1L	2	a2_01	A634	pas or par	par	medium	Final 563 in disparition.
+P1L	3	a2_02	A644–646	—	nu me ai	strong	Supports numéraire. The glosses separate syllables.
+P1L	4	a2_03	A669–671	…rière? et	croir[e] et	medium	Supports croire et. The ending of the first word is cramped.
+P1L	5	a2_04	A672–673	même?	même	medium	At the left margin. Code sign split across lines.
+P1L	7	a2_06	A718–721	je vous?	de com…	weak	No reliable independent confirmation of commerce.
+P1L	10	a2_09	A782–783	re de	re de	medium	Above 593 248 at right.
+P1L	11	a2_10	A784–785	M. le?	sa vo…	medium	After comparison the first stroke looks like a long s. Savoir is compatible.
+P1L	12	a2_11	A802–805	—	ai re pa en	medium	pa above 0013. Favors passe over circule.
+P1R	3	a3_02	A867–868	—	me f…	weak	The hand is difficult to separate from reverse impressions at A863.
+P5L	2	a4_01	B34–36	—	ve ni r	medium	Supports avenir at right.
+P5R	1	a5_00	B54–56	—	…France…	weak	Compatible with France. Much fainter than the abbreviated Fr. in the next line.
+P5R	2	a5_01	B80–89	…lettre? être?	…[pér]ation de la na tion Fr e celle	medium	tion Fr e is clearest. The final word could be celle. My initial être was doubtful.
+P5R	4	a5_03	B110	—	A[ngl…]?	weak	Only the capital is clear. The abbreviation could indicate Angleterre.
+P5R	4	a5_03	B114–119	le pre mi er	la pre mi er e a	strong	Well-spaced syllables above 711 708 234 294 02 06.
+P5R	4	a5_03	B127–129	et à	et à	strong	At right over 294 07 06.
+P5R	5	a5_04	B130–131	jug er or pay er	jug er	strong	At left over 941 533. The earlier syntactic reading gives a natural completion after et à.
+P5R	6	a5_05	B153–155	—	ne t de	strong	Supports cabinet de. No clear m in the later name.
+P3	7	a6_06	B360–365	—	…a ppe…	weak	Compatible with appellerait.
+P3	10	a6_09	B403–406	de?	ve ne…	weak	Could support événements once the ledger is consulted.
+P6	1	—	after B427	—	—	none	No legible forward gloss. Check dark digits separately.

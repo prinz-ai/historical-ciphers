@@ -1,0 +1,250 @@
+stream	span_id	first_sign	last_sign	first	last	groups	outputs	literal	proposed_text	note
+A	A0	A0	A1	a1_00:1	a1_00:6	09 0097	[09] [0097]	[09][0097]	[opening groups]	
+A	A2	A2	A8	a1_00:7	a1_00:26	514 741 06 7778 18 936 298	ia lu a ve c int le	ialuavecintle	J’ai lu avec intérêt les	
+A	A9	A9	A16	a1_00:27	a1_00:50	764 591 531 764 988 243 294 733	con mu ation con te nu er da	conmuationcontenuerda	communications contenues dans	
+A	A17	A17	A23	a1_00:51	a1_01:2	5581 0034 243 0036 43 201 08	vo rapport nu so i x an	vorapportnusoixan	[votre rapport] n° soixan[te]	
+A	A24	A24	A34	a1_01:3	a1_01:30	913 964 41 01 248 84 38 13 06 296 0092	du se z e de ce m br a p [0092]	dusezedecembrap[0092]	du seize décembre a. p.	
+A	A35	A35	A39	a1_01:31	a1_01:46	793 711 798 5583 531	sur la si tu ation	surlasituation	sur la situation	One 5 between the two 3s, as in B81.
+A	A40	A40	A53	a1_01:47	a1_02:16	241 08 34 294 01 294 926 913 246 568 714 248 711 0011	fi an ci er e er in du st ri el de la [0011]	fianciereerindustrieldela[0011]	financière et industrielle de la [Russie],	
+A	A54	A54	A65	a1_02:17	a1_02:49	294 298 516 216 14 06 88 7766 981 941 988 19	er le cr s d a u tant pl ju te [19]	erlecrsdautantpljute[19]	et les cr[oi]s d’autant plus justes	
+A	A66	A66	A76	a1_02:50	a1_03:17	746 298 508 216 294 593 594 528 0046 11 216	que le fa s er re su l ta t s	quelefaserresultats	que les faits et résultats	
+A	A77	A77	A90	a1_03:18	a1_03:54	793 298 968 216 714 216 09 01 988 66 988 248 11 02	sur le quel s el s s e te n te de t [02]	surlequelselssetentedet[02]	sur lesquels elles s’étendent	Second 988 looks struck through. First is 988, not 958. Supply the inflection in de[n]t.
+A	A91	A91	A104	a1_03:55	a1_04:32	263 296 566 564 216 523 916 513 66 14 746 764 7784 298	na p pa ra s en au fo n d que con me le	napparasenaufondqueconmele	n’apparaissent au fond que comme les	
+A	A105	A105	A114	a1_04:33	a1_05:3	764 964 746 66 84 263 5583 593 528 294	con se que n ce na tu re l er	consequencenatureler	conséquences naturelles	
+A	A115	A115	A124	a1_05:4	a1_05:34	248 711 248 284 531 248 216 0098 786 216	de la de vi ation de s princi pe s	deladeviationdesprincipes	de la déviation des principes	
+A	A125	A125	A134	a1_05:35	a7_00:5	914 248 764 233 706 0033 16 0066 746 07	[914] de con on ie po li ti que [07]	[914]decononiepolitique[07]	[généraux] d’économie politique,	
+A	A135	A135	A144	a7_00:6	a7_00:36	248 216 968 216 64 294 5584 743 5561 216	de s quel s il er tou io ur s	desquelsilertouiours	desquels il est toujours	
+A	A145	A145	A156	a7_00:37	a7_01:14	564 593 248 964 536 7783 926 961 244 83 0092 05	ra re de se ca ter in pu ne ment [0092] [05]	raredesecaterinpunement[0092][05]	rare de s’écarter impunément.	
+A	A157	A157	A164	a7_01:15	a7_01:40	764 798 248 294 733 298 5561 0034	con si de er da le ur rapport	consideerdaleurrapport	Considérés dans leurs [rapports]	
+A	A165	A165	A176	a7_01:41	a7_02:16	06 7778 18 711 0033 16 0066 746 263 0066 546 01	a ve c la po li ti que na ti al e	aveclapolitiquenatiale	avec la politique nationale	
+A	A177	A177	A188	a7_02:17	a7_02:45	61 31 296 988 01 09 11 504 66 988 243 02	ad o p te e e t ma n te nu [02]	adopteeetmantenu[02]	adoptée et maintenue	
+A	A189	A189	A195	a7_02:46	a7_03:9	06 44 7768 7766 248 568 548	a v ec tant de ri gu	avectantderigu	avec tant de rigue-	
+A	A196	A196	A201	a7_03:10	a7_03:29	5561 563 298 5568 0011 17	ur par le [5568] [0011] [17]	urparle[5568][0011][17]	ur par le [gouvernement russe],	Linked tops favor 55 in 5561. French toujours and jour support ur. 5568 could denote a ministry or minister.
+A	A203	A202	A208	a7_03:30	a7_03:49	84 593 594 528 0046 216 02	ce re su l ta s [02]	ceresultas[02]	ces résultats,	
+A	A210	A209	A218	a7_03:50	a7_04:18	703 708 43 216 43 7774 523 09 244 0036	qui pr i s i sol en en ne so	quiprisisolenenneso	qui, pris isolément, ne sont	
+A	A220	A219	A229	a7_04:19	a7_04:52	746 248 981 524 03 298 0086 298 563 0066 294	que de pl or ab le pour le par ti er	quedeplorablepourlepartier	que déplorables pour les parties	
+A	A231	A230	A238	a7_04:53	a7_05:23	703 523 983 86 716 46 0086 564 523	qui en sou f fr nt pour ra en	quiensouffrntpourraen	qui en souffrent, pourraient	
+A	A240	A239	A247	a7_05:24	a7_05:48	84 786 66 733 46 248 7778 948 206	ce pe n da nt de ve ni r	cependantdevenir	cependant devenir	
+A	A249	A248	A255	a7_05:49	a7_06:16	523 764 593 513 926 294 791 46	en con re fo in er sa nt	enconrefoinersant	encore fort im-	A254–256, the eight digits 294 791 46, have transverse cancellation strokes. Retain 926.
+A	A257	A256	A263	a7_06:17	a7_06:41	0033 08 216 916 798 0086 298 984	po an s au si pour le [984]	poansausipourle[984]	-portants aussi pour les [pays]	Three uncancelled groups, possible po[r] above 0033.
+A	A265	A264	A274	a7_06:42	a7_07:16	926 913 246 568 528 216 06 296 786 298 916	in du st ri l s a p pe le au	industrilsappeleau	industriels appelés au	
+A	A276	A275	A282	a7_07:17	a7_07:40	764 7784 84 06 7778 18 711 0011	con me ce a ve c la [0011]	conmeceavecla[0011]	commerce avec la [Russie],	
+A	A284	A283	A294	a7_07:41	a7_08:18	19 546 524 216 976 974 934 523 284 791 533 216	[19] al or s [976] ser aient en vi sa ge s	[19]alors[976]seraientenvisages	alors [qu’ils] seraient envisagés	Three 1s between 00 and 9 give 0011 19 across the unit boundary. Compare A694.
+A	A296	A295	A304	a7_08:19	a7_08:47	733 298 763 916 11 216 764 964 528 216	da le h au t s con se l s	dalehautsconsels	dans les hauts conseils	
+A	A306	A305	A311	a7_08:48	a7_09:13	248 501 523 768 593 764 7784	de cet en pi re con me	decetenpireconme	de cet [empire] comme	Gloss de cette em… appears over the first groups. The hand may be supplying sign values. Cet agrees with empire.
+A	A313	A312	A323	a7_09:14	a7_09:46	593 66 733 46 926 261 216 786 66 791 701 216	re n da nt in di s pe n sa bl s	rendantindispensabls	rendant indispensables	
+A	A325	A324	A331	a7_09:47	a7_10:13	248 210 262 38 261 241 536 0066	de [210] [262] m di fi ca ti	de[210][262]mdificati	des modifications	The photograph retains 21[02]6 and a small apparent m over 238. Reading 216 requires treating 02 as an interruption.
+A	A333	A332	A343	a7_10:14	a7_10:50	733 298 216 986 246 7784 248 708 31 923 924 0066	da le s y st me de pr o hi bi ti	dalesystmedeprohibiti	dans le système de prohibition	
+A	A345	A344	A350	a7_10:51	a7_11:13	15 594 248 941 748 43 34	[15] su de ju qu i ci	[15]sudejuquici	[suivi] jusqu’ici,	An arc over 48 in 248 suggests transposition to 284. 594 284 gives sui · vi.
+A	A352	A351	A361	a7_11:14	a7_11:42	233 0086 564 11 261 593 981 88 11 31 11	on pour ra t di re pl u t o t	onpourratdireplutot	on pourrait dire plutôt	
+A	A363	A362	A370	a7_11:43	a8_00:12	916 708 31 241 11 248 968 746 216	au pr o fi t de quel que s	auprofitdequelques	au profit de quelques	The photograph has three 1s from the end of 241 through 11. The next line begins 248.
+A	A373	A371	A376	a8_00:13	a8_00:30	563 0066 734 16 206 216	par ti cu li r s	particulirs	particuliers	
+A	A379	A377	A383	a8_00:31	a8_00:51	293 88 7778 43 0046 701 294	qua u ve i ta bl er	quauveitabler	qu’au véritable et	
+A	A386	A384	A393	a8_00:52	a8_01:21	924 523 09 913 936 14 01 711 263 0066	bi en en du int d e la na ti	bienenduintdelanati	bien entendu intérêt de la nation.	
+A	A396	A394	A396	a8_01:22	a8_01:27	07 15 02	[07] [15] [02]	[07][15][02]	[intervening groups]	
+A	A399	A397	A407	a8_01:28	a8_02:3	924 746 248 563 228 528 294 764 798 248 531	bi que de par ei l er con si de ation	biquedepareilerconsideation	Bien que de pareilles considérations	
+A	A410	A408	A417	a8_02:4	a8_02:31	244 0036 706 46 548 294 708 81 03 298	ne so ie nt gu er pr ob ab le	nesoientguerprobable	ne soient guère probables	
+A	A420	A418	A426	a8_02:32	a8_02:58	06 7778 18 298 0044 703 911 926 523	a ve c le [0044] qui do in en	avecle[0044]quidoinen	avec les [idées] qui dominent	
+A	A429	A427	A431	a8_03:1	a8_03:14	208 5583 714 83 17	ac tu el ment [17]	actuelment[17]	actuellement,	
+A	A434	A432	A439	a8_03:15	a8_03:33	64 244 11 84 786 66 733 46	il ne t ce pe n da nt	ilnetcependant	il n’est cependant	
+A	A442	A440	A446	a8_03:34	a8_03:54	566 926 0033 216 43 701 748	pa in po s i bl qu	painposiblqu	pas impossible que	
+A	A449	A447	A454	a8_03:55	a8_04:22	7744 743 5561 233 986 0036 43 11	un io ur on y so i t	uniouronysoit	un jour on y soit	
+A	A457	A455	A465	a8_04:23	a8_04:52	0033 88 216 01 563 711 244 84 798 988 02	po u s e par la ne ce si te [02]	pouseparlanecesite[02]	poussé par la nécessité,	
+A	A468	A466	A472	a8_04:53	a8_05:14	294 84 964 06 911 18 5581	er ce se a do c vo	erceseadocvo	et ce [sera] donc vous	Photo gives don · c · vous without 7. The tense is less secure.
+A	A476	A473	A484	a8_05:15	a8_05:51	926 0033 974 7744 0046 796 513 936 294 791 46 02	in po ser un ta ch fo int er sa nt [02]	inposeruntachfointersant[02]	imposer un[e] tâche fort intéressant[e]	
+A	A488	A485	A492	a8_05:52	a8_06:21	746 248 5581 523 918 533 943 02	que de vo en ga ge [943] [02]	quedevoengage[943][02]	que de vous engager, [Monsieur],	
+A	A496	A493	A502	a8_06:22	a8_06:47	06 294 88 261 206 294 06 594 44 593	a er u di r er a su v re	aerudirerasuvre	à étudier et à su[i]vre	
+A	A506	A503	A513	a8_06:48	a8_07:23	06 44 7768 06 11 523 743 983 988 243 01	a v ec a t en io sou te nu e	avecateniosoutenue	avec attention soutenue	The last two 7s on P4 right row 7 belong with 68 on row 8. Compare A189.
+A	A517	A514	A527	a8_07:24	a8_08:12	501 563 0066 01 248 528 61 234 948 246 564 0066 534 07	cet par ti e de l ad mi ni st ra ti on [07]	cetpartiedeladministration[07]	cette partie de l’administration,	
+A	A531	A528	A538	a8_08:13	a8_08:45	288 926 248 5581 7784 11 593 06 7784 09 248	af in de vo me t re a me me de	afindevometreamemede	afin de vous mettre à même de	
+A	A542	A539	A547	a8_08:46	a8_09:21	764 263 7786 294 248 764 591 948 746	con na tr er de con mu ni que	connatrerdeconmunique	connaître et de communique[r]	
+A	A551	A548	A555	a8_09:22	a8_09:44	523 988 38 296 216 84 703 0086	en te m p s ce qui pour	entempscequipour	en temps ce qui pourra	
+A	A559	A556	A567	a8_09:45	a8_10:31	564 294 593 791 798 764 7784 593 594 528 0046 11	ra er re sa si con me re su l ta t	raerresasiconmeresultat	être saisi comme résultat	
+A	A571	A568	A572	a8_10:32	a8_10:46	593 504 206 293 701	re ma r qua bl	remarquabl	remarquable.	
+A	A576	A573	A576	a8_10:47	a8_11:4	02 09 19 0097	[02] [09] [19] [0097]	[02][09][19][0097]	[transition]	
+A	A580	A577	A582	a8_11:5	a8_11:22	0086 298 238 83 248 216	pour le mo ment de s	pourlemomentdes	Pour le moment des	
+A	A586	A583	A589	a8_11:23	a8_11:41	593 66 964 224 244 83 216	re n se g ne ment s	rensegnements	renseignements	
+A	A593	A590	A597	a8_11:42	a2_00:15	7784 974 934 248 798 564 701 216	me ser aient de si ra bl s	meseraientdesirabls	me seraient désirables	
+A	A601	A598	A605	a2_00:16	a2_00:41	0086 7768 711 926 34 206 7744 508	pour ec la in ci r un fa	poureclaincirunfa	pour éclaircir un fait	
+A	A609	A606	A613	a2_00:42	a2_01:9	81 974 7778 06 593 946 294 216	ob ser ve a re gr er s	observearegrers	observé à regrets	
+A	A617	A614	A621	a2_01:10	a2_01:32	248 961 968 746 988 38 296 216	de pu quel que te m p s	depuquelquetemps	depuis quelque temps.	
+A	A625	A622	A625	a2_01:33	a2_01:40	07 15 17 09	[07] [15] [17] [09]	[07][15][17][09]	[coupure probable]	
+A	A629	A626	A633	a2_01:41	a2_02:6	84 11 711 261 216 563 43 0066	ce t la di s par i ti	cetladispariti	C’est la disparition	
+A	A637	A634	A639	a2_02:7	a2_02:24	913 244 946 563 0066 01	du ne gr par ti e	dunegrpartie	d’une gr[ande] partie	
+A	A643	A640	A645	a2_02:25	a2_02:43	913 243 7784 744 593 523	du nu me ai re en	dunumeaireen	du numéraire en	
+A	A649	A646	A652	a2_02:44	a2_03:10	34 206 734 711 0066 733 298	ci r cu la ti da le	circulatidale	circulati[on] dans le[s]	
+A	A656	A653	A662	a2_03:11	a2_03:39	984 913 761 206 14 248 528 928 0097 09	[984] du no r d de l [928] [0097] [09]	[984]dunorddel[928][0097][09]	[pays] du Nord de l’[Allemagne].	Country sign 928 now has another occurrence after d’éveil à l’ in B. Europe also works at both sites.
+A	A666	A663	A670	a2_03:40	a2_04:5	64 294 06 516 01 11 7784 09	il er a cr e t me me	ileracretmeme	Il est à cr[oire] et même	
+A	A674	A671	A678	a2_04:6	a2_04:26	786 911 88 988 02 88 201 746	pe do u te [02] u x que	pedoute[02]uxque	peu douteux que	
+A	A682	A679	A684	a2_04:27	a2_04:44	84 243 7784 564 593 294	ce nu me ra re er	cenumerareer	ce numéraire est	
+A	A688	A685	A691	a2_04:45	a2_05:9	06 11 926 01 563 711 0011	a t in e par la [0011]	atineparla[0011]	attiré par la [Russie].	
+A	A695	A692	A699	a2_05:10	a2_05:32	19 0092 504 5548 84 0036 43 11	[19] [0092] ma [5548] ce so i t	[19][0092]ma[5548]cesoit	Mais [quoique] ce soit	The same extra 1 as at A283. Compare B250 for 504. The conjunction represented by 5548 is conjectural.
+A	A703	A700	A710	a2_05:33	a2_06:7	44 564 964 38 701 06 701 294 746 7784 09	v ra se m bl a bl er que me me	vrasemblablerquememe	vraisemblable et que même	
+A	A714	A711	A718	a2_06:8	a2_06:31	298 924 711 216 248 764 7784 84	le bi la s de con me ce	lebilasdeconmece	les bilans de commerce	
+A	A722	A719	A727	a2_06:32	a2_07:9	961 701 706 216 563 298 5568 248 0011	pu bl ie s par le [5568] de [0011]	publiesparle[5568]de[0011]	publiés par le [gouvernement] de [Russie]	
+A	A731	A728	A734	a2_07:10	a2_07:28	508 216 523 83 743 913 66	fa s en ment io du n	fasenmentiodun	fassent mention d’un	
+A	A738	A735	A743	a2_07:29	a2_08:2	291 84 733 46 764 798 248 06 701	ex ce da nt con si de a bl	excedantconsideabl	excédant considérable	
+A	A747	A744	A751	a2_08:3	a2_08:23	14 588 533 46 926 0033 01 02	d ar ge nt in po e [02]	dargentinpoe[02]	d’argent [importé],	
+A	A755	A752	A761	a2_08:24	a2_09:3	5584 513 7784 974 744 64 936 294 791 46	tou fo me ser ai il int er sa nt	toufomeseraiilintersant	toutefois me serait-il intéressant	55 rather than 53 seems likelier. Compare B306 and the April spelling.
+A	A765	A762	A774	a2_09:4	a2_09:39	248 764 263 7786 298 216 786 34 546 43 988 05 07	de con na tr le s pe ci al i te [05] [07]	deconnatrlespecialite[05][07]	de connaître les spécialités,	
+A	A778	A775	A780	a2_09:40	a2_09:54	84 11 06 261 593 248	ce t a di re de	cetadirede	c’est-à-dire de	
+A	A784	A781	A787	a2_10:1	a2_10:18	791 7776 06 513 66 14 02	sa voi a fo n d [02]	savoiafond[02]	savoir à fond	
+A	A791	A788	A795	a2_10:19	a2_10:44	798 711 594 296 0033 798 0066 746	si la su p po si ti que	silasuppositique	si la supposition que	
+A	A799	A796	A803	a2_10:45	a2_11:17	84 243 7784 744 593 0013 523 0011	ce nu me ai re [0013] en [0011]	cenumeaire[0013]en[0011]	ce numéraire [passe] en [Russie]	Very faint pa over 0013 favors passe. Only the start of the word can be read, if that. Circule remains possible.
+A	A807	A804	A810	a2_11:18	a2_11:38	964 764 241 206 7784 294 02	se con fi r me er [02]	seconfirmeer[02]	se confirme et,	
+A	A814	A811	A815	a2_11:39	a2_11:51	798 84 711 294 02	si ce la er [02]	sicelaer[02]	si cela est,	
+A	A819	A816	A820	a3_00:1	a3_00:16	563 968 216 7776 294	par quel s voi er	parquelsvoier	par quelles voies	
+A	A824	A821	A828	a3_00:17	a3_00:39	64 986 588 568 7778 0097 09 17	il y ar ri ve [0097] [09] [17]	ilyarrive[0097][09][17]	il y arrive.	
+A	A832	A829	A837	a3_00:40	a3_01:8	706 5581 974 744 593 764 263 216 08	ie vo ser ai re con na s an	ievoseraireconnasan	Je vous serais reconnaissant	
+A	A841	A838	A846	a3_01:9	a3_01:35	248 216 911 244 294 84 206 0046 244	de s do ne er ce r ta ne	desdoneercertane	des données certaines	
+A	A850	A847	A854	a3_01:36	a3_02:5	746 5581 0086 593 41 786 294 593	que vo pour re z pe er re	quevopourrezpeerre	que vous pourrez peut-être	
+A	A858	A855	A863	a3_02:6	a3_02:29	06 711 43 248 09 713 764 594 528	a la i de de [713] con su l	alaidede[713]consul	à l’aide de [notre ?] consul	
+A	A867	A864	A875	a3_02:30	a3_02:64	7784 513 5561 948 206 06 501 01 918 14 0097 41	me fo ur ni r a cet e ga d [0097] z	mefourniracetegad[0097]z	me fournir à cet égard. [close]	
+B	B0	B0	B2	a4_00:1	a4_00:8	41 09 0092	z z [0092]	zz[0092]	[opening groups]	The preceding handwritten hope is for peace to be maintained.
+B	B3	B3	B13	a4_00:9	a4_00:40	798 501 294 0033 926 964 593 546 43 964 02	si cet er po in se re al i se [02]	siceterpoinserealise[02]	Si cet espoir se réalise,	
+B	B14	B14	B21	a4_00:41	a4_01:6	584 7778 783 708 81 03 298 83	nous ve ron pr ob ab le ment	nousveronprobablement	nous verrons probablement	
+B	B22	B22	B36	a4_01:7	a4_01:52	7768 214 593 733 298 7786 708 526 763 744 66 06 7778 948 206	ec lo re da le tr pr oc h ai n a ve ni r	ecloredaletrprochainavenir	éclore dans le très prochain avenir	
+B	B37	B37	B47	a4_02:1	a4_02:34	248 761 88 7778 528 294 764 924 263 0036 216	de no u ve l er con bi na so s	denouvelerconbinasos	de nouvelles combinaisons	
+B	B48	B48	B63	a4_02:35	a5_00:33	0086 508 0036 206 0066 206 711 86 248 0036 43 7774 523 09 07 0092	pour fa so r ti r la f de so i sol en en [07] [0092]	pourfasortirlafdesoisolenen[07][0092]	pour faire sortir la F[rance] de son isolement.	
+B	B64	B64	B72	a5_00:34	a5_01:5	64 294 06 594 296 0033 974 746 02	il er a su p po ser que [02]	ilerasupposerque[02]	Il est à supposer que,	
+B	B73	B73	B81	a5_01:6	a5_01:31	504 528 946 01 298 201 266 213 531	ma l gr e le x as per ation	malgrelexasperation	malgré l’exaspération	531 with a single 5. A39 confirms it.
+B	B82	B82	B88	a5_01:32	a5_01:50	248 711 263 0066 86 01 02	de la na ti f e [02]	delanatife[02]	de la nation f[rançais]e,	Annotation appears to include tion Fr e. Expansion probable.
+B	B89	B89	B99	a5_01:51	a5_02:25	218 07 703 916 564 11 0086 48 88 11 248	celle [07] qui au ra t pour b u t de	celle[07]quiauratpourbutde	celle qui aurait pour but de	
+B	B100	B100	B111	a5_02:26	a5_03:6	593 761 88 206 0036 203 06 7778 18 528 0064 02	re no u r so [203] a ve c l [0064] [02]	renourso[203]avecl[0064][02]	renouer son [alliance] avec l’[Angleterre],	The gloss over 0064 may begin Angl…, too faint to establish the name independently.
+B	B112	B112	B118	a5_03:7	a5_03:25	974 06 711 708 234 294 02	ser a la pr mi er [02]	seralaprmier[02]	sera la première	Visible pre mi er following the article.
+B	B119	B119	B126	a5_03:26	a5_03:45	06 294 593 988 66 988 01 02	a er re te n te e [02]	aerretentee[02]	à être tentée,	
+B	B127	B127	B131	a5_03:46	a5_04:6	294 07 06 941 533	er [07] a ju ge	er[07]ajuge	et, à juger	Annotations et à and jug er over the relevant groups on consecutive rows.
+B	B132	B132	B143	a5_04:7	a5_04:40	733 708 298 911 244 294 746 584 06 7764 46 07	da pr le do ne er que nous a vo nt [07]	daprledoneerquenousavont[07]	d’après les données que nous avons,	
+B	B144	B144	B149	a5_04:41	a5_05:6	64 563 744 7786 744 746	il par ai tr ai que	ilparaitraique	il paraîtrait que	
+B	B150	B150	B158	a5_05:7	a5_05:32	298 536 924 244 11 248 246 514 294	le ca bi ne t de st ia er	lecabinetdestiaer	le cabinet de St Ja[m]es	
+B	B159	B159	B168	a5_05:33	a5_06:9	974 744 7784 09 513 248 798 593 88 201	ser ai me me fo de si re u x	seraimemefodesireux	serait même fort désireux	
+B	B169	B169	B176	a5_06:10	a5_06:35	248 711 7776 593 5561 798 206 294	de la voi re ur si r er	delavoireursirer	de la voir réussir et	
+B	B177	B177	B189	a5_06:36	a5_07:19	261 216 0033 964 06 248 216 791 516 43 241 84 02	di s po se a de s sa cr i fi ce [02]	disposeadessacrifice[02]	disposé à des sacrifices,	Probable 241 with an incomplete loop or overwrite. If the numeral is 248, fi remains a correction.
+B	B190	B190	B199	a5_07:20	a5_07:50	244 974 744 84 746 0086 708 7778 948 206	ne ser ai ce que pour pr ve ni r	neseraicequepourprvenir	ne serait-ce que pour prévenir	
+B	B200	B200	B207	a5_08:1	a5_08:24	7744 916 7786 781 708 31 796 83	un au tr rap pr o ch ment	unautrrapprochment	un autre rapprochement	
+B	B208	B208	B214	a5_08:25	a5_08:44	703 02 0086 06 7776 01 988	qui [02] pour a voi e te	qui[02]pouravoiete	qui, pour avoir été	
+B	B215	B215	B219	a5_08:45	a5_09:3	214 988 38 296 216	lo te m p s	lotemps	lo[ng]-temps	Insertion before the last 6 restores temps as in B335. The expansion of lo is still contextual.
+B	B220	B220	B231	a5_09:4	a5_09:35	926 716 88 18 5583 544 964 83 593 796 09 02	in fr u c tu eu se ment re ch ch [02]	infructueusementrechch[02]	infructueusement recherché,	
+B	B232	B232	B237	a5_09:36	a5_10:3	244 974 744 0086 84 711	ne ser ai pour ce la	neseraipourcela	ne serait pour cela	Closed bottom of 8 in 84. The following 711 is intact. Old 54 | 711 and pourtant are less convincing.
+B	B238	B238	B249	a5_10:4	a5_10:36	761 964 88 298 83 566 926 0033 216 43 701 07	no se u le ment pa in po s i bl [07]	noseulementpainposibl[07]	non seulement pas impossible,	
+B	B250	B250	B253	a5_10:37	a5_10:49	504 0086 298 968	ma pour le quel	mapourlequel	mais pour lequel	
+B	B254	B254	B262	a6_00:1	a6_00:27	786 01 7786 968 746 248 504 206 796	pe e tr quel que de ma r ch	peetrquelquedemarch	peut-être quelque démarche	
+B	B263	B263	B270	a6_00:28	a6_00:50	0086 564 11 924 06 7776 01 988	pour ra t bi a voi e te	pourratbiavoiete	pourrait bien avoir été	
+B	B271	B271	B276	a6_01:1	a6_01:17	248 514 508 01 0092 07	de ia fa e [0092] [07]	deiafae[0092][07]	déjà faite.	
+B	B277	B277	B287	a6_01:18	a6_01:50	764 7784 501 248 948 01 764 924 263 0036 02	con me cet de ni e con bi na so [02]	conmecetdenieconbinaso[02]	Comme cette dernière combinaison,	
+B	B288	B288	B299	a6_02:1	a6_02:34	06 711 968 233 0086 564 791 11 523 518 798 07	a la quel on pour ra sa t en dre si [07]	alaquelonpourrasatendresi[07]	à laquelle on pourrait s’attendre si,	
+B	B300	B300	B306	a6_02:35	a6_03:4	84 703 244 11 566 913 5584	ce qui ne t pa du tou	cequinetpadutou	ce qui n’est pas du tout	55 more likely than 53, as in A755.
+B	B307	B307	B315	a6_03:5	a6_03:27	926 44 564 964 38 701 03 298 07	in v ra se m bl ab le [07]	invrasemblable[07]	invraisemblable,	
+B	B316	B316	B329	a6_03:28	a6_04:16	711 708 234 294 01 7778 263 11 06 7768 541 88 294 02	la pr mi er e ve na t a ec ho u er [02]	laprmierevenataechouer[02]	la première venait à échouer,	
+B	B330	B330	B338	a6_04:17	a6_04:42	974 744 523 7784 09 988 38 296 216	ser ai en me me te m p s	seraienmemetemps	serait en même temps	
+B	B339	B339	B346	a6_04:43	a6_05:15	218 703 911 244 744 298 981 248	celle qui do ne ai le pl de	cellequidoneaileplde	celle qui donnerait le plus d’é-	
+B	B347	B347	B352	a6_05:16	a6_05:31	7778 64 06 528 928 02	ve il a l [928] [02]	veilal[928][02]	veil à l’[Allemagne],	The lower loop favors 8 over 4. Compare A663. Europe remains possible.
+B	B353	B353	B358	a6_05:32	a6_06:5	5581 0033 798 0066 943 07	vo po si ti [943] [07]	vopositi[943][07]	[votre] position, [Monsieur],	
+B	B359	B359	B365	a6_06:6	a6_06:26	5581 06 296 786 528 294 744	vo a p pe l er ai	voappelerai	vous appellerait	
+B	B366	B366	B372	a6_06:27	a6_07:3	7786 563 0066 734 16 593 83	tr par ti cu li re ment	trparticulirement	très particulièrement	
+B	B373	B373	B382	a6_07:4	a6_07:28	06 911 88 701 206 14 06 11 523 743	a do u bl r d a t en io	adoublrdatenio	à doubler d’attention	
+B	B383	B383	B389	a6_07:29	a6_08:10	0086 523 786 244 7786 206 298	pour en pe ne tr r le	pourenpenetrrle	pour en pénétrer les	
+B	B390	B390	B400	a6_08:11	a6_08:40	0098 786 216 294 298 988 66 733 66 84 02	princi pe s er le te n da n ce [02]	principeserletendance[02]	principes et les tendances.	
+B	B401	B401	B412	a6_09:1	a6_09:38	0092 298 01 7778 244 83 216 7784 513 5561 948 783	[0092] le e ve ne ment s me fo ur ni ron	[0092]leevenementsmefourniron	Les événements me fourniront	
+B	B413	B413	B417	a6_09:39	a6_10:11	214 18 536 743 248	lo c ca io de	loccaiode	l’occasion de	
+B	B418	B418	B421	a6_10:12	a6_10:24	593 7778 948 206	re ve ni r	revenir	revenir	Three consecutive 7s, as in B34–36 for venir.
+B	B423	B422	B426	a6_10:25	a6_10:37	06 594 206 84 594	a su r ce su	asurcesu	sur ce su-	A transverse line crosses 06 exactly. The following su continues on P6.
+B	P6a	B427	B429	a9_00:1	a9_00:6	43 01 11	i e t	iet	-jet.	Newly read after B427. 43 supplies i or j. Compare April P224–226.
+B	P6b	B430	B442	a9_00:7	a9_00:39	0097 986 09 201 0092 17 19 09 02 41 980 19 86	[0097] y y x [0092] [17] [19] [09] [02] z [980] [19] f	[0097]yyx[0092][17][19][09][02]z[980][19]f	[33 unassigned digits]	201 or 204. The final 980 19 86 is a mechanical split only. No claim that 980 is a legitimate sign.
+P	P0	P0	P1	r5006p1_L02:1	r5006p1_L02:6	19 0092	[19] [0092]	[19][0092]	[opening groups]	The handwritten opening ends with no. 17 of 22 March.
+P	P2	P2	P9	r5006p1_L02:7	r5006p1_L02:28	08 948 734 206 593 66 0002 66	an ni cu r re n [0002] n	annicurren[0002]n	anni currenti[s]	
+P	P10	P10	P15	r5006p1_L02:29	r5006p1_L02:46	294 5581 593 7784 34 01	er vo re me ci e	ervoremecie	et vous remercie	
+P	P16	P16	P22	r5006p1_L02:47	r5006p1_L02:65	563 0066 734 16 593 83 15	par ti cu li re ment [15]	particulirement[15]	particulièrement	
+P	P23	P23	P27	r5006p1_L02:66	r5006p1_L03:12	248 216 764 591 531	de s con mu ation	desconmuation	des communications	
+P	P28	P28	P33	r5006p1_L03:13	r5006p1_L03:29	764 19 988 243 294 733	con [19] te nu er da	con[19]tenuerda	contenues dans	
+P	P34	P34	P35	r5006p1_L03:30	r5006p1_L03:35	978 243	[978] nu	[978]nu	[celui ?] n°	
+P	P36	P36	P40	r5006p1_L03:36	r5006p1_L03:48	7786 43 41 01 913	tr i z e du	trizedu	treize du	
+P	P41	P41	P43	r5006p1_L03:49	r5006p1_L03:56	34 504 784	ci ma [784]	cima[784]	[cinq mars ?]	The manuscript cites report 12 of 21 February and report 17 of 22 March. Report 13 falls plausibly in between. Its day remains inferred.
+P	P44	P44	P51	r5006p1_L03:57	r5006p1_L04:9	0097 15 17 09 19 201 09 02	[0097] [15] [17] [09] [19] x x [02]	[0097][15][17][09][19]xx[02]	[coupure probable]	
+P	P52	P52	P59	r5006p1_L04:10	r5006p1_L04:33	5584 84 748 06 711 7778 948 206	tou ce qu a la ve ni r	toucequalavenir	Tout ce qu’à l’avenir	
+P	P60	P60	P63	r5006p1_L04:34	r5006p1_L04:46	5581 0086 593 41	vo pour re z	vopourrez	vous pourrez	
+P	P64	P64	P66	r5006p1_L04:47	r5006p1_L04:55	523 764 593	en con re	enconre	encore	
+P	P67	P67	P73	r5006p1_L04:56	r5006p1_L05:14	7786 08 216 7784 15 11 593	tr an s me [15] t re	transme[15]tre	transmettre	
+P	P74	P74	P78	r5006p1_L05:15	r5006p1_L05:27	764 84 206 263 46	con ce r na nt	concernant	concernant	
+P	P79	P79	P83	r5006p1_L05:28	r5006p1_L05:41	298 786 981 216 02	le pe pl s [02]	lepepls[02]	les pe[u]ples	
+P	P84	P84	P92	r5006p1_L05:42	r5006p1_L06:7	248 528 266 706 84 66 7786 546 01	de l as ie ce n tr al e	delasiecentrale	de l’Asie centrale	
+P	P93	P93	P97	r5006p1_L06:8	r5006p1_L06:23	294 248 298 5561 216	er de le ur s	erdeleurs	et de leurs	
+P	P98	P98	P100	r5006p1_L06:24	r5006p1_L06:33	593 711 0066	re la ti	relati	relations	
+P	P101	P101	P106	r5006p1_L06:34	r5006p1_L06:50	06 7778 18 711 0011 17	a ve c la [0011] [17]	avecla[0011][17]	avec la [Russie]	
+P	P107	P107	P111	r5006p1_L06:51	r5006p1_L07:6	248 7784 09 746 793	de me me que sur	dememequesur	de même que sur	
+P	P112	P112	P118	r5006p1_L07:7	r5006p1_L07:25	298 06 296 708 704 46 743	le a p pr hei nt io	leapprheintio	les appréhension[s]	
+P	P119	P119	P122	r5006p1_L07:26	r5006p1_L07:35	746 911 43 11	que do i t	quedoit	que doit	
+P	P123	P123	P127	r5006p1_L07:36	r5006p1_L07:50	523 593 988 948 206	en re te ni r	enretenir	entretenir	
+P	P128	P128	P129	r5006p1_L07:51	r5006p1_L07:57	528 0064	l [0064]	l[0064]	l’[Angleterre]	
+P	P130	P130	P134	r5006p1_L07:58	r5006p1_L08:8	06 298 918 14 248	a le ga d de	alegadde	à l’égard de	
+P	P135	P135	P142	r5006p1_L08:9	r5006p1_L08:34	964 0033 216 294 798 233 216 0092	se po s er si on s [0092]	seposersions[0092]	ses possessions	
+P	P143	P143	P152	r5006p1_L08:35	r5006p1_L09:7	916 926 248 216 524 706 66 0046 298 0097	au in de s or ie n ta le [0097]	auindesorientale[0097]	au[x] Indes orientales	
+P	P153	P153	P155	r5006p1_L09:8	r5006p1_L09:16	7784 974 06	me ser a	mesera	me sera	
+P	P156	P156	P160	r5006p1_L09:17	r5006p1_L09:31	5584 743 88 206 216	tou io u r s	touiours	toujours	
+P	P161	P161	P164	r5006p1_L09:32	r5006p1_L09:43	14 916 7766 981	d au tant pl	dautantpl	d’autant plus	
+P	P165	P165	P171	r5006p1_L09:44	r5006p1_L09:62	926 7783 294 791 46 02 09	in ter er sa nt [02] [09]	interersant[02][09]	intéressant	
+P	P172	P172	P178	r5006p1_L09:63	r5006p2_L01:17	746 214 206 918 948 791 0066	que lo r ga ni sa ti	quelorganisati	que l’organisation	
+P	P179	P179	P186	r5006p2_L01:18	r5006p2_L01:39	536 208 7783 43 246 43 746 17	ca ac ter i st i que [17]	caacteristique[17]	caractéristique	
+P	P187	P187	P192	r5006p2_L01:40	r5006p2_L01:57	248 711 764 566 224 948	de la con pa g ni	delaconpagni	de la Compagnie	
+P	P193	P193	P198	r5006p2_L01:58	r5006p2_L02:10	248 216 926 248 02 216	de s in de [02] s	desinde[02]s	des Indes	
+P	P199	P199	P204	r5006p2_L02:11	r5006p2_L02:27	294 711 913 593 01 248	er la du re e de	erladureede	et la durée de	
+P	P205	P205	P206	r5006p2_L02:28	r5006p2_L02:34	964 0034	se rapport	serapport	ses [rapports]	
+P	P207	P207	P210	r5006p2_L02:35	r5006p2_L02:45	788 548 16 216	[788] gu li s	[788]gulis	[singuliers]	
+P	P211	P211	P217	r5006p2_L02:46	r5006p2_L03:1	06 7778 18 528 02 0064 17	a ve c l [02] [0064] [17]	avecl[02][0064][17]	avec l’[Angleterre]	
+P	P218	P218	P222	r5006p2_L03:2	r5006p2_L03:16	233 983 7778 46 508	on sou ve nt fa	onsouventfa	ont souvent fait	
+P	P223	P223	P226	r5006p2_L03:17	r5006p2_L03:27	298 594 706 11	le su ie t	lesuiet	le sujet	
+P	P227	P227	P232	r5006p2_L03:28	r5006p2_L03:47	248 7784 09 261 0046 0066	de me me di ta ti	dememeditati	de [mes] méditations	
+P	P233	P233	P239	r5006p2_L03:48	r5006p2_L03:64	15 02 09 41 216 02 0092	[15] [02] [09] z s [02] [0092]	[15][02][09]zs[02][0092]	[seven closing groups]	
+J	J0	J0	J5	r5007p2l_L01:1	r5007p2l_L01:15	15 07 0095 201 17 09	[15] [07] [0095] x [17] [09]	[15][07][0095]x[17][09]	[opening groups]	
+J	J6	J6	J17	r5007p2l_L01:16	r5007p2l_L01:47	733 216 533 791 66 14 11 216 796 288 11 216	da s ge sa n d t s ch af t s	dasgesandtschafts	Das Gesandtschafts-	
+J	J18	J18	J27	r5007p2l_L01:48	r5007p2l_L02:9	588 796 43 86 268 7786 86 938 66 14	ar ch i f be tr f fe n d	archifbetrffend	Archiv betreffend	
+J	J28	J28	J35	r5007p2l_L02:10	r5007p2l_L02:30	19 0036 44 31 528 523 798 01	[19] so w o l en si e	[19]sowolensie	so wollen Sie	
+J	J36	J36	J41	r5007p2l_L02:31	r5007p2l_L02:47	41 88 7764 294 248 246	z u vo er de st	zuvoerdest	zuvörderst	
+J	J42	J42	J47	r5007p2l_L02:48	r5007p2l_L02:62	791 523 38 11 16 796	sa en m t li ch	saenmtlich	sämmtliche	
+J	J48	J48	J52	r5007p2l_L02:63	r5007p2l_L03:8	5531 514 528 944 66	[5531] ia l [944] n	[5531]ial[944]n	[…]	5531 and 944 have no second occurrence. The old French constraint on 5531 is withdrawn.
+J	J53	J53	J63	r5007p2l_L03:9	r5007p2l_L03:39	7744 14 268 568 796 11 216 764 84 296 988	un d be ri ch t s con ce p te	undberichtsconcepte	und Berichts-Concepte	
+J	J64	J64	J70	r5007p2l_L03:40	r5007p2l_L03:57	07 44 714 796 948 796 11	[07] w el ch ni ch t	[07]welchnicht	welche nicht	
+J	J71	J71	J81	r5007p2l_L03:58	r5007p2l_L04:21	41 88 248 563 0066 734 711 206 208 988 66	z u de par ti cu la r ac te n	zudeparticularacten	zu den Particularacten	Compare Particularangelegenheiten in the open instructions. Individual case files or papers on private matters.
+J	J82	J82	J85	r5007p2l_L04:22	r5007p2l_L04:33	533 541 294 523	ge ho er en	gehoeren	gehören	
+J	J86	J86	J93	r5007p2l_L04:34	r5007p2l_L04:54	07 926 224 298 43 796 66 248	[07] in g le i ch n de	[07]ingleichnde	ingleichen den	
+J	J94	J94	J98	r5007p2l_L04:55	r5007p2l_L04:66	796 43 86 09 593	ch i f f re	chiffre	Chiffre	
+J	J99	J99	J106	r5007p2l_L04:67	r5007p2l_L05:20	17 261 593 561 246 564 66 248	[17] di re gi st ra n de	[17]diregistrande	die Registrande	The exact noun occurs in the handwritten continuation. 561 = gi also fits Original.
+J	J107	J107	J114	r5007p2l_L05:21	r5007p2l_L05:44	7744 14 44 266 0036 246 761 796	un d w as so st no ch	undwassostnoch	und was sonst noch	
+J	J115	J115	J118	r5007p2l_L05:45	r5007p2l_L05:57	268 0036 248 216	be so de s	besodes	besonders	
+J	J119	J119	J132	r5007p2l_L05:58	r5007p2l_L06:31	41 88 964 516 0066 593 66 964 986 66 913 206 86 988	z u se cr ti re n se y n du r f te	zusecrtirenseyndurfte	zu secretiren seyn dürfte	
+J	J133	J133	J140	r5007p2l_L06:32	r5007p2l_L06:53	15 926 228 938 246 283 43 246	[15] in ei fe st k i st	[15]ineifestkist	in eine feste Kiste	
+J	J141	J141	J144	r5007p2l_L06:54	r5007p2l_L07:3	7778 566 283 523	ve pa k en	vepaken	verpacken	
+J	J145	J145	J151	r5007p2l_L07:4	r5007p2l_L07:21	19 261 964 44 31 763 528	[19] di se w o h l	[19]disewohl	diese wohl	
+J	J152	J152	J157	r5007p2l_L07:22	r5007p2l_L07:39	7778 216 796 16 216 523	ve s ch li s en	veschlisen	verschließen	
+J	J158	J158	J163	r5007p2l_L07:40	r5007p2l_L07:56	02 216 796 243 926 523	[02] s ch nu in en	[02]schnuinen	schnüren	
+J	J164	J164	J178	r5007p2l_L07:57	r5007p2l_L08:30	15 7778 798 01 533 528 66 7744 14 268 41 228 796 244 66	[15] ve si e ge l n un d be z ei ch ne n	[15]vesiegelnundbezeichnen	versiegeln und bezeichnen	
+J	J179	J179	J188	r5007p2l_L08:31	r5007p2l_L08:61	07 7744 0036 08 228 268 716 7744 248 988	[07] un so an ei be fr un de te	[07]unsoaneibefrundete	und so an eine befreundete	
+J	J189	J189	J200	r5007p2l_L08:62	r5007p2l_L09:24	911 206 0066 533 09 791 66 14 11 216 288 11	do r ti ge ge sa n d t s af t	dortigegesandtsaft	dortige Gesandts[ch]aft	
+J	J201	J201	J217	r5007p2l_L09:25	r5007p2l_L09:67	248 234 11 298 593 66 248 88 11 216 796 66 246 06 09 988 66	de mi t le re n de u t s ch n st a a te n	demitlerendeutschnstaaten	der mittleren deutschen Staaten	
+J	J218	J218	J225	r5007p2l_L09:68	r5007p2r_L01:15	41 88 533 86 06 528 16 533	z u ge f a l li ge	zugefallige	zu gefälliger	
+J	J226	J226	J240	r5007p2r_L01:16	r5007p2r_L01:56	916 86 268 44 06 793 206 7744 224 88 268 206 533 268 66	au f be w a h r un g u be r ge be n	aufbewahrungubergeben	Aufbewahrung übergeben	
+J	J241	J241	J248	r5007p2r_L01:57	r5007p2r_L02:9	17 248 7764 66 298 41 7783 294	[17] de vo n le z ter er	[17]devonlezterer	den von lezterer	
+J	J249	J249	J260	r5007p2r_L02:10	r5007p2r_L02:42	733 596 268 206 916 41 44 246 528 298 66 248	da ru be r au z w st l le n de	daruberauzwstllende	darüber ausz[u]stellenden	Two handwritten uses of darüber support J250 = rü, still a single occurrence. The u at J255 is editorial.
+J	J261	J261	J268	r5007p2r_L02:43	r5007p2r_L02:65	523 296 508 66 224 216 796 926	en p fa n g s ch in	enpfangschin	Empfangschein	
+J	J269	J269	J277	r5007p2r_L02:66	r5007p2r_L03:22	06 268 206 926 31 568 561 263 528	a be r in o ri gi na l	aberinoriginal	aber [im / in] Original	
+J	J278	J278	J282	r5007p2r_L03:23	r5007p2r_L03:36	923 704 964 66 248	hi hei se n de	hiheisende	[hieher] senden	Anher appears in the handwriting and supports the direction. The numbers favor hieher.
+J	J283	J283	J286	r5007p2r_L03:37	r5007p2r_L03:46	0097 15 02 19	[0097] [15] [02] [19]	[0097][15][02][19]	[break]	
+J	J287	J287	J292	r5007p2r_L03:47	r5007p2r_L03:60	546 01 88 13 43 533	al e u br i ge	aleubrige	Alle übrige	
+J	J293	J293	J306	r5007p2r_L03:61	r5007p2r_L04:23	09 791 66 14 11 216 796 06 86 11 216 208 988 66	ge sa n d t s ch a f t s ac te n	gesandtschaftsacten	Gesandtschaftsacten	
+J	J307	J307	J316	r5007p2r_L04:24	r5007p2r_L04:48	07 48 88 796 19 593 703 798 988 66	[07] b u ch [19] re qui si te n	[07]buch[19]requisiten	Bücher, Requisiten	The last digit of J315 has two enclosed loops over different threshold ranges, favoring 988.
+J	J317	J317	J318	r5007p2r_L04:49	r5007p2r_L04:54	296 296	p p	pp	pp.	
+J	J319	J319	J327	r5007p2r_L04:55	r5007p2r_L05:5	44 294 248 796 01 733 533 533 66	w er de ch e da ge ge n	werdechedagegen	[werden Sie] dagegen	248 and 796 appear on the photograph. Reading Sie requires 798 or an exceptional value. Anvertrauen and veranlaßen support an instruction to the addressee.
+J	J328	J328	J348	r5007p2r_L05:6	r5007p2r_L05:65	0097 15 02 41 201 7771 38 0098 19 07 02 206 41 7713 0041 19 02 0096 5563 41 7736	[0097] [15] [02] z x [7771] m princi [19] [07] [02] r z [7713] [0041] [19] [02] [0096] [5563] z [7736]	[0097][15][02]zx[7771]mprinci[19][07][02]rz[7713][0041][19][02][0096][5563]z[7736]	[60 unassigned digits]	The handwritten instruction resumes with mittelst amtlichen Schreibens. No narrative assigned to these groups.
+O	O0	O0	O1	r5008p1_L01:1	r5008p1_L01:6	07 0092	[07] [0092]	[07][0092]	[opening groups]	
+O	O2	O2	O8	r5008p1_L01:7	r5008p1_L01:24	7744 14 44 88 66 216 796	un d w u n s ch	undwunsch	und wünsche	
+O	O9	O9	O16	r5008p1_L01:25	r5008p1_L01:45	05 733 216 294 43 763 244 66	[05] da s er i h ne n	[05]daserihnen	daß es Ihnen	
+O	O17	O17	O25	r5008p1_L01:46	r5008p1_L02:9	533 16 66 533 66 238 01 224 01	ge li n ge n mo e g e	gelingenmoege	gelingen möge	
+O	O26	O26	O34	r5008p1_L02:10	r5008p1_L02:35	15 88 268 206 261 911 206 0066 533	[15] u be r di do r ti ge	[15]uberdidortige	über die dortige	
+O	O35	O35	O42	r5008p1_L02:36	r5008p2l_L01:3	268 5561 11 763 228 741 66 224	be ur t h ei lu n g	beurtheilung	Beurtheilung	
+O	O43	O43	O47	r5008p2l_L01:4	r5008p2l_L01:17	248 244 88 294 523	de ne u er en	deneueren	der neueren	
+O	O48	O48	O54	r5008p2l_L01:18	r5008p2l_L01:36	946 706 796 43 216 796 66	gr ie ch i s ch n	griechischn	griechischen	
+O	O55	O55	O62	r5008p2l_L01:37	r5008p2l_L02:3	268 224 01 48 523 704 988 66	be g e b en hei te n	begebenheiten	Begebenheiten	
+O	O63	O63	O76	r5008p2l_L02:4	r5008p2l_L02:40	02 224 711 88 48 44 88 206 261 533 761 0066 41 523	[02] g la u b w u r di ge no ti z en	[02]glaubwurdigenotizen	glaubwürdige Notizen	
+O	O77	O77	O83	r5008p2l_L02:41	r5008p2l_L03:2	41 88 791 38 09 714 66	z u sa m m el n	zusammeln	zu sammeln	
+O	O84	O84	O94	r5008p2l_L03:3	r5008p2l_L03:30	7744 14 228 41 88 268 568 796 11 01 66	un d ei z u be ri ch t e n	undeizuberichten	und einzuberichten	
+O	O95	O95	O97	r5008p2l_L03:31	r5008p2l_L03:39	0093 986 17	[0093] y [17]	[0093]y[17]	[closing groups]	Immediately followed by habe ich die on the same handwritten line.

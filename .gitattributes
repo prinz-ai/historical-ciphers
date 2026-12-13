@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+# Preserve the exact bytes of the two published editions and submitted evidence.
+desportes/data/*.json -text
+zeschau-seebach/evidence/** -text
