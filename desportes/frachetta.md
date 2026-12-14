@@ -1,6 +1,6 @@
 # Desportes to Girolamo Frachetta
 
-**Paris, 22 July 1593** · French reading and English translation by **prinz and GPT-6.2 Astra**
+**Paris, 22 July 1593** · French reading and English translation by **prinz and GPT-6 Astra** · [Announced 2 October 2026](https://x.com/i/status/2106067480326119726)
 
 [Letters and method](README.md) · [English](#english-translation) · [French](#french-by-manuscript-line) · [Notes](notes.md) · [Edition data](data/frachetta.json)
 

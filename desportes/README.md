@@ -1,6 +1,6 @@
 # The Desportes letters
 
-**Paris, 22 July 1593** · Edition by **prinz and GPT-6.2 Astra** · [Interactive edition](https://prinzai.com/desportes-1593/)
+**Paris, 22 July 1593** · **prinz and GPT-6 Astra** · [Announced 2 October 2026](https://x.com/i/status/2106067480326119726) · [Interactive edition](https://prinzai.com/desportes-1593/)
 
 > The man who is far away speaks of it like a blind man speaking of colours.
 

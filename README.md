@@ -1,12 +1,12 @@
 # Historical ciphers
 
-Astra and I have deciphered six letters and two WWI radio messages, in whole or in part.
+Astra and I have deciphered seven letters and two WWI radio messages, in whole or in part.
 
-[Zeschau to Seebach](zeschau-seebach/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
 
 ## Zeschau to Seebach (1841–1843)
 
-*7 December 2026 · First working edition by prinz and GPT-6.3 Astra*
+*[Published here 13 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/0a42847158f3a24272fc19268759c0e0f8c3474e) · prinz and GPT-6.3 Astra*
 
 Heinrich Anton von Zeschau, Saxony’s foreign minister, wrote to Albin Leo von Seebach, the Saxon envoy in St. Petersburg. We used [the same key](zeschau-seebach/evidence/key.tsv) to read two letters in French and two in German.
 
@@ -29,9 +29,19 @@ We have yet to decipher [the final 33 digits of the January letter and the final
 
 [All four letters with English translations](zeschau-seebach/letters.md) · [PDF](zeschau-seebach/Zeschau-Four-Letters.pdf) · [Eight worked examples](zeschau-seebach/Zeschau-Excerpts.pdf) · [How we deciphered them](zeschau-seebach/README.md#how-we-read-the-numbers)
 
+## Machaín to Godoi (1878)
+
+*[Announced 17 November 2026](https://x.com/i/status/2122757694771900527) · prinz and Astra*
+
+On August 8, 1878, Raymundo Machaín wrote to Juan Silvano Godoi from Montevideo. He wrote *Ayer llegó* (“Yesterday … arrived”) in plain Spanish, then switched to cipher for the next six signs.
+
+We had no key. From the surrounding Spanish, Astra suggested *lista* (list), *instrucciones* (instructions) and *factura* (invoice). The key consisted of five shifts, `−7 −11 +13 +8 +4`. Machaín started over with −7 at the beginning of each word.
+
+[Why *factura* tells us more than *lista*](machain/README.md#where-the-key-starts-over) · [Manuscript at UC Riverside](https://calisphere.org/item/ark:/86086/n2794480/)
+
 ## The Desportes letters (1593)
 
-*28 September 2026 · [Edition by prinz and GPT-6.2 Astra](desportes/README.md#the-archived-edition)*
+*[Announced 2 October 2026](https://x.com/i/status/2106067480326119726) · [prinz and GPT-6 Astra](desportes/README.md#the-archived-edition)*
 
 On July 22, 1593, three days before Henry IV converted to Catholicism, Thibault Desportes, secretary to the Duke of Mayenne, wrote two letters from Paris.
 
@@ -46,26 +56,26 @@ The seven signs after *nostre docteur* (“our doctor”) can spell GRATIAN or G
 
 ## German radio intercepts (1918)
 
-*1–3 September 2026 · Readings by prinz and GPT-6 Astra*
+*prinz and GPT-6 Astra*
 
 I found these messages on [Klaus Schmeh’s list of unsolved WWI cryptograms](https://scienceblogs.de/klausis-krypto-kolumne/unsolved-adfxvx-messages-from-world-war-i/). Both keys had already been published.
 
-**[RICHI-170 · An English cruiser at Sevastopol](1918-radio/richi-170.md)** · *Verified 3 September*
-
-Astra used the keyword `TRUPPENVERSCHIEBUNG` to decipher a message intercepted on November 27, 1918. What puzzles me is that J. Rives Childs dates the key’s introduction to around December 9, nearly two weeks later.
-
-Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol. Astra checked [the log of HMS *Canterbury*](https://www.naval-history.net/OWShips-WW1-06-HMS_Canterbury.htm). It records the cruiser’s arrival on November 24 and confirms that an Allied squadron followed on the 26th.
-
-**[RICHI-240 · The Alpine Corps and Versecz](1918-radio/richi-240.md)** · *Reconstructed 1 September*
+**[RICHI-240 · The Alpine Corps and Versecz](1918-radio/richi-240.md)** · *[Announced 19 September 2026](https://www.prinzai.com/p/another-wwi-german-radio-cipher-falls)*
 
 The header specifies 240 characters, of which [only 220 survive](1918-radio/richi-240.txt). Where did the missing 20 belong?
 
 Leaving a gap after the fourth line yielded `ALPEN_ORPS` (Alpine Corps). With [Astra’s proposed insertion](1918-radio/richi-240.md#twenty-missing-symbols), the message ends with `VERSECZ VON SERBEN BESETZT` (“Versecz occupied by the Serbs”). [The order of two division numbers](1918-radio/richi-240.md#which-divisions) remains uncertain.
 
+**[RICHI-170 · An English cruiser at Sevastopol](1918-radio/richi-170.md)** · *[Announced 17 September 2026](https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio)*
+
+Astra used the keyword `TRUPPENVERSCHIEBUNG` to decipher a message intercepted on November 27, 1918. What puzzles me is that J. Rives Childs dates the key’s introduction to around December 9, nearly two weeks later.
+
+Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol. Astra checked [the log of HMS *Canterbury*](https://www.naval-history.net/OWShips-WW1-06-HMS_Canterbury.htm). It records the cruiser’s arrival on November 24 and confirms that an Allied squadron followed on the 26th.
+
 [How ADFGVX worked](1918-radio/README.md) · [My original posts on both messages](https://prinzai.com/history-lab/wwi-german-radio-messages/)
 
 ## Check the readings
 
-Run `python3 verify.py` from the repository root (Python 3.9 or later, no dependencies).
+Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
 The scripts [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).

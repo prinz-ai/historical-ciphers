@@ -1,6 +1,6 @@
 # Zeschau to Seebach, 1841–1843
 
-**Proposed decipherment by prinz and GPT-6.3 Astra** · Dresden to St Petersburg · [Cyphersolver № 53](https://cyphersolver.com/zeschau1841.html)
+**Proposed decipherment by prinz and GPT-6.3 Astra** · Dresden to St Petersburg · [Published here 13 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/0a42847158f3a24272fc19268759c0e0f8c3474e) · [Cyphersolver № 53](https://cyphersolver.com/zeschau1841.html)
 
 [Read the four letters](letters.md) · [Download the bilingual PDF](Zeschau-Four-Letters.pdf) · [Eight illustrated examples](Zeschau-Excerpts.pdf) · [Inspect the key](evidence/key.tsv)
 
@@ -63,7 +63,7 @@ The [editorial comparison](evidence/changes.txt) shows where we supplied letters
 
 Run `python3 zeschau-seebach/verify.py` from the repository root. The [script](verify.py) checks the files in this archive, redivides the five streams of digits and applies the French or German column of the key. It compares the result with our tables, including the doubtful readings. The translations and editorial repairs remain matters of judgment.
 
-We first read passages in all four letters on 7 December 2026, revised the readings through 10 December and submitted them for review on 11 December. The [bilingual text](evidence/Zeschau-Letters-prinz.txt) and [evidence archive](Zeschau-Evidence-prinz.zip) reproduce that submission with updated headers and checksums. Import each column as text to preserve leading zeroes.
+We submitted the 10 December edition for review on 11 December 2026. The [bilingual text](evidence/Zeschau-Letters-prinz.txt) and [evidence archive](Zeschau-Evidence-prinz.zip) reproduce that submission with updated headers and checksums. Import each column as text to preserve leading zeroes.
 
 | File | Contents |
 | --- | --- |

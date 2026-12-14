@@ -1,8 +1,8 @@
 # RICHI-240 · The Alpine Corps and Versecz
 
-[Radio messages](README.md) · [Surviving ciphertext](richi-240.txt) · [Original article](https://www.prinzai.com/p/another-wwi-german-radio-cipher-falls) · [Verification](verify.py)
+[Radio messages](README.md) · [Surviving ciphertext](richi-240.txt) · [Verification](verify.py)
 
-**prinz and GPT-6 Astra** · Reconstructed 1 September 2026 · Published 19 September 2026
+**prinz and GPT-6 Astra** · [Announced 19 September 2026](https://www.prinzai.com/p/another-wwi-german-radio-cipher-falls)
 
 The [second intercept on printed page 176](https://scienceblogs.de/klausis-krypto-kolumne/files/2017/02/ADFGVX-cryptogram-15.png) begins `GGDAA FXAVD`. Its heading records reception at 3.38 a.m. on 11 November 1918. Under the usual conventions, `2305 (10) 3 TLE` indicates transmission at 11.05 p.m. on 10 November in three parts. The reconstruction covers the first part.
 

@@ -1,7 +1,7 @@
 # Zeschau to Seebach
 
 **Proposed decipherment by prinz and GPT-6.3 Astra**  
-Dresden to St Petersburg · 1841–1843 · 10 December 2026
+Dresden to St Petersburg · 1841–1843 · [Published here 13 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/0a42847158f3a24272fc19268759c0e0f8c3474e)
 
 [18 January 1841](#18-january-1841) · [6 April 1842](#6-april-1842) · [13 June 1842](#13-june-1842) · [26 October 1843](#26-october-1843)
 
