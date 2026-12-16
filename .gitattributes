@@ -12,8 +12,3 @@ leopold-1680/results/** -text linguist-generated=true
 leopold-1680/results/*.tsv whitespace=-blank-at-eol
 leopold-1680/Leopold-1680.html -text linguist-generated=true
 leopold-1680/sources/*.jpg binary
-# Each letter map ends with flags that may both be empty.
-slovakia-1944/checks/*.tsv -text whitespace=-blank-at-eol
-slovakia-1944/Telegram-reader.html -text linguist-generated=true
-# Each search run prints a final separator line. Keep its exact output.
-slovakia-1944/logs/search-*.txt -text whitespace=-blank-at-eof
