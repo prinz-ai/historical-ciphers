@@ -1,0 +1,108 @@
+i	clause	start	end	active	editorial	guarded	supplied
+1	1	2	2	2	el	el	el
+2	1	3	6	3 4 5 6	desvelo	desvelo	desvelo
+3	1	7	7	7	y	y	y
+4	1	8	8	8	[36]	[36]	[cuidado?]
+5	1	9	10	9 10	con	con	con
+6	1	11	11	11	que	que	que
+7	1	12	14	12 13 14	acude	acude	acude
+8	1	15	15	15	a	a	a
+9	1	16	17	16 17	las	las	las
+10	1	18	20	18 19 20	cosas	cosas	cosas
+11	1	21	21	21	de	de	de
+12	1	22	25	22 23 24 25	Italia	Italia	Italia
+13	2	27	28	27 28	cu{io}	cu{83}	cu{io?}
+14	2	29	29	29	[154]	[154]	[154]
+15	2	30	34	30 31 32 33 34	pareciendo	pareciendo	pareciendo
+16	2	35	36	35 36	ser	ser	ser
+17	2	37	37	37	de	de	de
+18	2	38	40	38 39 40	manera	manera	manera
+19	2	41	41	41	que	que	que
+20	2	42	46	42 43 44 45 46	necesitan	necesitan	necesitan
+21	2	47	47	47	de	de	de
+22	2	48	49	48 49	una	una	una
+23	2	50	53	50 51 52 53	pronta	pronta	pronta
+24	2	54	54	54	y	y	y
+25	2	55	58	55 56 57 58	efetiva	efetiva	efetiva
+26	2	60	65	60 61 62 63 64 65	aplicacion	aplicacion	aplicacion
+27	3	66	69	66 67 68 69	respeto	respeto	respeto
+28	3	70	70	70	a	a	a
+29	3	71	72	71 72	los	los	los
+30	3	73	78	73 74 75 76 77 78	aprestos	aprestos	aprestos
+31	3	79	79	79	y	y	y
+32	3	80	86	80 81 82 83 84 85 86	prevenciones	prevenciones	prevenciones
+33	3	87	87	87	de	de	de
+34	3	88	88	88	[72]	[72]	[Francia?]
+35	3	89	89	89	que	que	que
+36	3	90	90	90	se	se	se
+37	3	91	94	91 92 93 94	recelan	recelan	recelan
+38	3	95	100	95 96 97 98 99 100	intentarse	intentarse	intentarse
+39	3	101	102	101 102	para	para	para
+40	3	103	104	103 104	alla	alla	alla
+41	4	106	109	106 107 108 109	Estimare	Estimare	Estimare
+42	4	110	111	110 111	mucho	mucho	mucho
+43	4	112	112	112	si	si	si
+44	4	113	113	113	[202]	[202]	[V. Magd.?]
+45	4	114	118	114 115 116 117 118	encargara	encargara	encargara
+46	4	119	119	119	a	a	a
+47	4	120	120	120	su	su	su
+48	4	121	121	121	[48]	[48]	[embajador?]
+49	5	122	122	122	en	en	en
+50	5	123	126	123 124 125 126	Venecia	Venecia	Venecia
+51	5	127	127	127	de	de	de
+52	5	128	129	128 129	dar	dar	dar
+53	5	130	132	130 131 132	parte	parte	parte
+54	5	133	133	133	al	al	al
+55	5	134	135	134 135	mio	mio	mio
+56	5	136	136	136	que	que	que
+57	5	137	139	137 138 139	reside	reside	reside
+58	5	140	140	140	en	en	en
+59	5	141	141	141	la	la	la
+60	5	142	144	142 143 144	misma	misma	misma
+61	5	145	146	145 146	villa	villa	villa
+62	6	147	147	147	de	de	de
+63	6	148	148	148	lo	lo	lo
+64	6	149	149	149	que	que	que
+65	6	150	150	150	se	se	se
+66	6	151	156	151 152 153 154 155 156	dispusiere	dispusiere	dispusiere
+67	6	157	157	157	y	y	y
+68	6	158	162	158 159 160 161 162	negocia{re}	negocia{128}	negocia{re?}
+69	6	163	163	163	en	en	en
+70	6	164	164	164	la	la	la
+71	6	165	165	165	[119]	[119]	[materia?]
+72	7	166	167	166 167	como	como	como
+73	7	168	171	168 169 170 171	quien	quien	quien
+74	7	172	174	172 173 174	tiene	tiene	tiene
+75	7	175	180	175 176 177 178 180	semeiante	semeiante	semeiante
+76	7	181	181	181	[150]	[150]	[orden?]
+77	7	182	182	182	de	de	de
+78	7	183	187	183 184 185 186 187	comunicar	comunicar	comunicar
+79	7	188	189	188 189	con	con	con
+80	7	190	190	190	el	el	el
+81	7	191	191	191	en	en	en
+82	7	192	193	192 193	esto	esto	esto
+83	8	194	195	194 195	para	para	para
+84	8	196	196	196	que	que	que
+85	8	197	198	197 198	con	con	con
+86	8	199	199	199	la	la	la
+87	8	200	200	200	[139]	[139]	[noticia?]
+88	8	201	201	201	que	que	que
+89	8	202	202	202	se	se	se
+90	8	203	206	203 204 205 206	tuviere	tuviere	tuviere
+91	8	207	208	207 208	dello	dello	dello
+92	8	209	209	209	se	se	se
+93	8	210	212	210 211 212	pueda	pueda	pueda
+94	8	213	214	213 214	y{r}	y{13}	y{r?}
+95	9	215	215	215	de	de	de
+96	9	216	220	216 217 218 219 220	concierto	concierto	concierto
+97	9	221	221	221	y	y	y
+98	9	222	223	222 223	con	con	con
+99	9	224	225	224 225	mas	mas	mas
+100	9	226	229	226 227 228 229	acierto	acierto	acierto
+101	9	230	234	230 231 232 233 234	concu{ri}r	concu{120?}r	concu{ri?}r
+102	9	235	235	235	a	a	a
+103	9	236	236	236	un	un	un
+104	9	237	239	237 238 239	mismo	mismo	mismo
+105	9	240	245	240 242 243 245	intento	intento	intento
+106	10	246	249	246 247 248 249	Guarde	Guarde	Guarde
+107	10	250	250	250	[44]	[44]	[Dios?]

@@ -1,8 +1,20 @@
 # Historical ciphers
 
-Astra and I have deciphered seven letters and two WWI radio messages, in whole or in part. The archive also includes a 1932 telegram from Moscow.
+Astra and I have deciphered eight letters and two WWI radio messages, in whole or in part. The archive also includes a 1932 telegram from Moscow.
 
-[Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+
+## Leopold I to Charles II (1680)
+
+*Published here 16 December 2026 · prinz and GPT-6.3 Astra*
+
+On April 14, 1680, Emperor Leopold I wrote from Prague to Charles II of Spain. He wanted their representatives to exchange news about Italy. The first five numbers on [line 11](leopold-1680/lines.md) tell us where. `114 57 95 59 53` spells `EN VE NE CI A`, “in Venice.”
+
+Near the end, `129` completes two words. Read it as ER and `CONCI[129]TO Y CON MAS ACI[129]TO` becomes *concierto y con más acierto*. Leopold wanted the two courts to act “in concert and with better judgment.”
+
+Nine unmarked groups appear to stand for whole words or expressions. Each occurs just once in that role. One of them, `72`, could tell us whose preparations worried Leopold. [That question remains open](leopold-1680/README.md#what-remains-uncertain).
+
+[Read the letter in Spanish and English](leopold-1680/README.md) · [Illustrated reading (PDF)](leopold-1680/Leopold-1680.pdf) · [All 250 groups](leopold-1680/lines.md) · [Check the key](leopold-1680/README.md#check-the-reading)
 
 ## Hussey to Koo (1932)
 
@@ -90,4 +102,4 @@ Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol.
 
 Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
-The scripts [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py), [decipher and re-encrypt both radio messages](1918-radio/verify.py) and [check the 29 groups after FRANK](hussey-1932/verify.py).
+The scripts [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).

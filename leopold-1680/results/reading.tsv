@@ -1,0 +1,251 @@
+i	line	slot	original	stroke	x	y	series	key_number	basis	output	reading	unamended	guarded	word_index	word	note	uses
+1	1	1	224	bare	626	159	bare	224	silent		∅					No letters supplied in four positions. Its last appearance splits inten and to. Its precise purpose is unknown.	1 26 105 244
+2	1	2	108	single	677	160	bar	108	repeat	el	el	el	el	1	el	EL desvelo, con EL.	2 190
+3	1	3	64	single	716	160	bar	64	repeat	de	de	de	de	2	desvelo	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.	3 14 47 139 207 249
+4	1	4	50	single	754	161	bar	50	repeat	s	s	s	s	2	desvelo	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+5	2	1	57	single	101	197	bar	57	repeat	ve	ve	ve	ve	2	desvelo	desVElo, preVEnciones, VEnecia.	5 82 123
+6	2	2	87	single	144	197	bar	87	repeat	lo	lo	lo	lo	2	desvelo	desveLO, LOs, de LO que.	6 71 148
+7	2	3	52	single	188	198	bar	52	repeat	y	y	y	y	3	y	Five conjunctions and a possible historical y in yr.	7 54 79 157 213 221
+8	2	4	36	bare	237	198	bare	36	candidate	cuidado	[cuidado?]	[36]	[36]	4	[36]	El desvelo y [36] con que acude. Cuidado fits. Celo and other nouns are possible.	8
+9	2	5	62	single	279	198	bar	62	repeat	co	co	co	co	5	con	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+10	2	6	39	single	325	199	bar	39	repeat	n	n	n	n	5	con	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+11	2	7	145	single	378	199	bar	145	repeat	que	que	que	que	6	que	con QUE, QUE reside, QUE se tuviere.	11 136 201
+12	2	8	30	single	431	199	bar	30	repeat	a	a	a	a	7	acude	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+13	2	9	60	single	482	199	bar	60	repeat	cu	cu	cu	cu	7	acude	aCUde, CU[83], conCUrir.	13 27 232
+14	2	10	64	single	530	200	bar	64	repeat	de	de	de	de	7	acude	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.	3 14 47 139 207 249
+15	2	11	53	single	578	200	bar	53	repeat	a	a	a	a	8	a	A las, Aprestos and VeneciA. A second code for a.	15 73 126
+16	2	12	86	single	633	200	bar	86	repeat	la	la	la	la	9	las	LAs, receLAn, alLA, LA misma, en LA, con LA.	16 93 104 141 164 199
+17	2	13	50	single	680	201	bar	50	repeat	s	s	s	s	9	las	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+18	2	14	62	single	740	201	bar	62	repeat	co	co	co	co	10	cosas	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+19	3	1	15	single	101	236	bar	15	once	sa	sa	sa	sa	10	cosas	coSAs. The adjacent numbers 14, 16 and 17 also yield s plus a vowel.	19
+20	3	2	50	single	143	236	bar	50	repeat	s	s	s	s	10	cosas	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+21	3	3	147	single	194	236	bar	147	repeat	de	de	de	de	11	de	DE Italia, DE dar, DE concierto.	21 127 215
+22	3	4	40	single	248	237	bar	40	repeat	i	i	i	i	12	Italia	Italia and quIen.	22 170
+23	3	5	100	single	302	237	bar	100	repeat	ta	ta	ta	ta	12	Italia	iTAlia, necesiTAn, pronTA, intenTArse.	23 45 53 98
+24	3	6	84	single	359	237	bar	84	repeat	li	li	li	li	12	Italia	ItaLIa and apLIcacion.	24 62
+25	3	7	30	single	415	237	bar	30	repeat	a	a	a	a	12	Italia	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+26	3	8	224	bare	488	237	bare	224	silent		∅					No letters supplied in four positions. Its last appearance splits inten and to. Its precise purpose is unknown.	1 26 105 244
+27	3	9	60	single	555	237	bar	60	repeat	cu	cu	cu	cu	13	cu{io}	aCUde, CU[83], conCUrir.	13 27 232
+28	3	10	83	single	611	238	bar	83	open	io	{io?}	io	{83}	13	cu{io}	Only in cu[83] [154]. Cuio (cuyo) is a possibility. Cuia (cuya) or a different division cannot be excluded.	28
+29	3	11	154	bare	668	238	bare	154	open		[154]	[154]	[154]	14	[154]	Only after cu[83]. The grammatical connection to pareciendo ser de manera is unresolved. No word is supplied.	29
+30	3	12	12	single	724	238	bar	12	repeat	pa	pa	pa	pa	15	pareciendo	PAreciendo, PAra, PArte.	30 101 130 194
+31	4	1	123	single	100	275	bar	123	repeat	re	re	re	re	15	pareciendo	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+32	4	2	59	single	154	275	bar	59	repeat	ci	ci	ci	ci	15	pareciendo	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+33	4	3	114	single	209	275	bar	114	repeat	en	en	en	en	15	pareciendo	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+34	4	4	65	single	265	275	bar	65	once	do	do	do	do	15	pareciendo	parecienDO. Fits adjacent d syllables.	34
+35	4	5	16	single	327	275	bar	16	repeat	se	se	se	se	16	ser	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+36	4	6	43	single	370	275	bar	43	repeat	r	r	r	r	16	ser	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+37	4	7	148	single	430	274	bar	148	repeat	de	de	de	de	17	de	DE manera, DE [72], DE lo que, DE comunicar.	37 87 147 182
+38	4	8	89	single	492	274	bar	89	repeat	ma	ma	ma	ma	18	manera	MAnera, estiMAre, misMA, MAs.	38 108 144 224
+39	4	9	95	single	550	274	bar	95	repeat	ne	ne	ne	ne	18	manera	maNEra, NEcesitan, VeNEcia, NEgociare.	39 42 124 158
+40	4	10	121	single	609	274	bar	121	repeat	ra	ra	ra	ra	18	manera	maneRA, paRA, encargaRA.	40 102 118 195
+41	4	11	146	single	668	274	bar	146	repeat	que	que	que	que	19	que	QUE necesitan, QUE se recelan, lo QUE se dispusiere, para QUE.	41 89 149 196
+42	4	12	95	single	735	274	bar	95	repeat	ne	ne	ne	ne	20	necesitan	maNEra, NEcesitan, VeNEcia, NEgociare.	39 42 124 158
+43	5	1	61	single	93	315	bar	61	repeat	ce	ce	ce	ce	20	necesitan	neCEsitan, reCElan.	43 92
+44	5	2	14	single	137	315	bar	14	repeat	si	si	si	si	20	necesitan	neceSItan, SI, reSIde and dispuSIere. The doubled stroke at 241 is excluded.	44 112 138 154
+45	5	3	100	single	191	314	bar	100	repeat	ta	ta	ta	ta	20	necesitan	iTAlia, necesiTAn, pronTA, intenTArse.	23 45 53 98
+46	5	4	39	single	245	314	bar	39	repeat	n	n	n	n	20	necesitan	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+47	5	5	64	single	302	314	bar	64	repeat	de	de	de	de	21	de	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.	3 14 47 139 207 249
+48	5	6	51	single	351	314	bar	51	repeat	u	u	u	u	22	una	Una, qUien, gUarde.	48 169 247
+49	5	7	98	single	403	314	bar	98	once	na	na	na	na	22	una	uNA.	49
+50	5	8	42	single	466	313	bar	42	repeat	p	p	p	p	23	pronta	Pronta, aPlicacion, aPrestos, Prevenciones.	50 61 74 80
+51	5	9	122	single	519	313	bar	122	once	ro	ro	ro	ro	23	pronta	pROnta.	51
+52	5	10	39	single	578	313	bar	39	repeat	n	n	n	n	23	pronta	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+53	5	11	100	single	637	312	bar	100	repeat	ta	ta	ta	ta	23	pronta	iTAlia, necesiTAn, pronTA, intenTArse.	23 45 53 98
+54	5	12	52	single	699	312	bar	52	repeat	y	y	y	y	24	y	Five conjunctions and a possible historical y in yr.	7 54 79 157 213 221
+55	5	13	36	single	751	312	bar	36	repeat	e	e	e	e	25	efetiva	Efetiva, dispusiEre, puEda. Unbarred 36 is a separate sign.	55 155 211
+56	6	1	73	single	88	358	bar	73	once	fe	fe	fe	fe	25	efetiva	eFEtiva. The spelling with c is also possible if this code includes that consonant.	56
+57	6	2	101	single	145	357	bar	101	repeat	ti	ti	ti	ti	25	efetiva	efeTIva, esTImare, TIene.	57 107 172
+58	6	3	55	single	198	356	bar	55	once	va	va	va	va	25	efetiva	efetiVA. The related 57 and 58 give ve and vi. V and u are normalized here.	58
+59	6	4	181?	double	248	356	cancel		cancel		×					Likely discarded group after efetiva, before aplicacion. The underlying number is uncertain.	
+60	6	5	30	single	307	355	bar	30	repeat	a	a	a	a	26	aplicacion	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+61	6	6	42	single	359	354	bar	42	repeat	p	p	p	p	26	aplicacion	Pronta, aPlicacion, aPrestos, Prevenciones.	50 61 74 80
+62	6	7	84	single	415	354	bar	84	repeat	li	li	li	li	26	aplicacion	ItaLIa and apLIcacion.	24 62
+63	6	8	63	single	468	353	bar	63	repeat	ca	ca	ca	ca	26	aplicacion	apliCAcion, enCArgara, comuniCAr.	63 115 186
+64	6	9	59	single	529	352	bar	59	repeat	ci	ci	ci	ci	26	aplicacion	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+65	6	10	113	single	589	351	bar	113	repeat	on	on	on	on	26	aplicacion	aplicaciON, prevenciONes.	65 85
+66	6	11	123	single	656	350	bar	123	repeat	re	re	re	re	27	respeto	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+67	6	12	50	single	712	350	bar	50	repeat	s	s	s	s	27	respeto	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+68	6	13	10	single	752	349	bar	10	once	pe	pe	pe	pe	27	respeto	resPEto before a los aprestos. Historical spelling without c is plausible.	68
+69	7	1	104	single	93	394	bar	104	repeat	to	to	to	to	27	respeto	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.	69 77 193 220 229 245
+70	7	2	30	single	154	394	bar	30	repeat	a	a	a	a	28	a	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+71	7	3	87	single	204	393	bar	87	repeat	lo	lo	lo	lo	29	los	desveLO, LOs, de LO que.	6 71 148
+72	7	4	50	single	251	392	bar	50	repeat	s	s	s	s	29	los	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+73	7	5	53	single	298	392	bar	53	repeat	a	a	a	a	30	aprestos	A las, Aprestos and VeneciA. A second code for a.	15 73 126
+74	7	6	42	single	358	392	bar	42	repeat	p	p	p	p	30	aprestos	Pronta, aPlicacion, aPrestos, Prevenciones.	50 61 74 80
+75	7	7	123	single	419	391	bar	123	repeat	re	re	re	re	30	aprestos	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+76	7	8	50	single	475	390	bar	50	repeat	s	s	s	s	30	aprestos	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+77	7	9	104	single	525	390	bar	104	repeat	to	to	to	to	30	aprestos	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.	69 77 193 220 229 245
+78	7	10	50	single	584	390	bar	50	repeat	s	s	s	s	30	aprestos	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+79	7	11	52	single	639	389	bar	52	repeat	y	y	y	y	31	y	Five conjunctions and a possible historical y in yr.	7 54 79 157 213 221
+80	7	12	42	single	693	388	bar	42	repeat	p	p	p	p	32	prevenciones	Pronta, aPlicacion, aPrestos, Prevenciones.	50 61 74 80
+81	7	13	123	single	752	388	bar	123	repeat	re	re	re	re	32	prevenciones	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+82	8	1	57	single	90	430	bar	57	repeat	ve	ve	ve	ve	32	prevenciones	desVElo, preVEnciones, VEnecia.	5 82 123
+83	8	2	39	single	142	430	bar	39	repeat	n	n	n	n	32	prevenciones	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+84	8	3	59	single	194	429	bar	59	repeat	ci	ci	ci	ci	32	prevenciones	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+85	8	4	113	single	252	429	bar	113	repeat	on	on	on	on	32	prevenciones	aplicaciON, prevenciONes.	65 85
+86	8	5	115	single	297	428	bar	115	repeat	es	es	es	es	32	prevenciones	prevencionES, EStimare, ESto.	86 106 192
+87	8	6	148	single	351	428	bar	148	repeat	de	de	de	de	33	de	DE manera, DE [72], DE lo que, DE comunicar.	37 87 147 182
+88	8	7	72	bare	408	427	bare	72	candidate	Francia	[Francia?]	[72]	[72]	34	[72]	De [72] after aprestos y prevenciones. France is historically plausible, but the group is unique. The text alone does not identify a power.	88
+89	8	8	146	single	466	427	bar	146	repeat	que	que	que	que	35	que	QUE necesitan, QUE se recelan, lo QUE se dispusiere, para QUE.	41 89 149 196
+90	8	9	16	single	519	426	bar	16	repeat	se	se	se	se	36	se	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+91	8	10	123	single	564	426	bar	123	repeat	re	re	re	re	37	recelan	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+92	8	11	61	single	606	425	bar	61	repeat	ce	ce	ce	ce	37	recelan	neCEsitan, reCElan.	43 92
+93	8	12	86	single	657	425	bar	86	repeat	la	la	la	la	37	recelan	LAs, receLAn, alLA, LA misma, en LA, con LA.	16 93 104 141 164 199
+94	8	13	39	single	703	424	bar	39	repeat	n	n	n	n	37	recelan	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+95	8	14	111	single	749	424	bar	111	repeat	in	in	in	in	38	intentarse	INtentarse, INtento.	95 240
+96	9	1	103	single	93	464	bar	103	repeat	te	te	te	te	38	intentarse	inTEntarse, parTE, semeianTE, inTEnto.	96 132 180 242
+97	9	2	39	single	144	464	bar	39	repeat	n	n	n	n	38	intentarse	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+98	9	3	100	single	197	463	bar	100	repeat	ta	ta	ta	ta	38	intentarse	iTAlia, necesiTAn, pronTA, intenTArse.	23 45 53 98
+99	9	4	43	single	246	463	bar	43	repeat	r	r	r	r	38	intentarse	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+100	9	5	16	single	293	463	bar	16	repeat	se	se	se	se	38	intentarse	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+101	9	6	12	single	344	462	bar	12	repeat	pa	pa	pa	pa	39	para	PAreciendo, PAra, PArte.	30 101 130 194
+102	9	7	121	single	398	462	bar	121	repeat	ra	ra	ra	ra	39	para	maneRA, paRA, encargaRA.	40 102 118 195
+103	9	8	105	single	450	462	bar	105	repeat	al	al	al	al	40	alla	ALla and AL mio.	103 133
+104	9	9	86	single	507	461	bar	86	repeat	la	la	la	la	40	alla	LAs, receLAn, alLA, LA misma, en LA, con LA.	16 93 104 141 164 199
+105	9	10	224	bare	579	461	bare	224	silent		∅					No letters supplied in four positions. Its last appearance splits inten and to. Its precise purpose is unknown.	1 26 105 244
+106	9	11	115	single	635	461	bar	115	repeat	es	es	es	es	41	Estimare	prevencionES, EStimare, ESto.	86 106 192
+107	9	12	101	single	683	460	bar	101	repeat	ti	ti	ti	ti	41	Estimare	efeTIva, esTImare, TIene.	57 107 172
+108	9	13	89	single	739	460	bar	89	repeat	ma	ma	ma	ma	41	Estimare	MAnera, estiMAre, misMA, MAs.	38 108 144 224
+109	10	1	123	single	92	500	bar	123	repeat	re	re	re	re	41	Estimare	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+110	10	2	93	single	150	500	bar	93	repeat	mu	mu	mu	mu	42	mucho	MUcho, coMUnicar.	110 184
+111	10	3	133	single	211	500	bar	133	once	cho	cho	cho	cho	42	mucho	muCHO. Compare the long syllables for villa and dello.	111
+112	10	4	14	single	267	499	bar	14	repeat	si	si	si	si	43	si	neceSItan, SI, reSIde and dispuSIere. The doubled stroke at 241 is excluded.	44 112 138 154
+113	10	5	202	bare	328	499	bare	202	likely	V. Magd.	[V. Magd.?]	[202]	[202]	44	[202]	Estimare mucho si [202] encargara a su [48]. The addressee is Charles II. The exact form of the title is unknown.	113
+114	10	6	114	single	385	499	bar	114	repeat	en	en	en	en	45	encargara	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+115	10	7	63	single	437	498	bar	63	repeat	ca	ca	ca	ca	45	encargara	apliCAcion, enCArgara, comuniCAr.	63 115 186
+116	10	8	43	single	484	498	bar	43	repeat	r	r	r	r	45	encargara	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+117	10	9	77	single	538	498	bar	77	once	ga	ga	ga	ga	45	encargara	encarGAra. Also compare 74.	117
+118	10	10	121	single	587	498	bar	121	repeat	ra	ra	ra	ra	45	encargara	maneRA, paRA, encargaRA.	40 102 118 195
+119	10	11	30	single	640	498	bar	30	repeat	a	a	a	a	46	a	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+120	10	12	17	single	685	497	bar	17	once	su	su	su	su	47	su	a SU [48]. Fits the other s syllables.	120
+121	10	13	48	bare	746	497	bare	48	likely	embajador	[embajador?]	[48]	[48]	48	[48]	A su [48] en Venecia, followed by al mio. The role is clear. Ministro, enviado or another title remains possible.	121
+122	11	1	114	single	93	537	bar	114	repeat	en	en	en	en	49	en	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+123	11	2	57	single	144	537	bar	57	repeat	ve	ve	ve	ve	50	Venecia	desVElo, preVEnciones, VEnecia.	5 82 123
+124	11	3	95	single	195	536	bar	95	repeat	ne	ne	ne	ne	50	Venecia	maNEra, NEcesitan, VeNEcia, NEgociare.	39 42 124 158
+125	11	4	59	single	247	536	bar	59	repeat	ci	ci	ci	ci	50	Venecia	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+126	11	5	53	single	296	536	bar	53	repeat	a	a	a	a	50	Venecia	A las, Aprestos and VeneciA. A second code for a.	15 73 126
+127	11	6	147	single	353	535	bar	147	repeat	de	de	de	de	51	de	DE Italia, DE dar, DE concierto.	21 127 215
+128	11	7	66	single	412	535	bar	66	repeat	da	da	da	da	52	dar	DAr, pueDA.	128 212
+129	11	8	43	single	455	535	bar	43	repeat	r	r	r	r	52	dar	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+130	11	9	12	single	504	535	bar	12	repeat	pa	pa	pa	pa	53	parte	PAreciendo, PAra, PArte.	30 101 130 194
+131	11	10	43	single	555	534	bar	43	repeat	r	r	r	r	53	parte	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+132	11	11	103	single	605	534	bar	103	repeat	te	te	te	te	53	parte	inTEntarse, parTE, semeianTE, inTEnto.	96 132 180 242
+133	11	12	105	single	655	534	bar	105	repeat	al	al	al	al	54	al	ALla and AL mio.	103 133
+134	11	13	91	single	703	533	bar	91	repeat	mi	mi	mi	mi	55	mio	MIo, MIsma, MIsmo.	134 142 237
+135	11	14	75?	single	746	533	bar	75	once	o	o	o	o	55	mio	The uncertain last numeral of line 11 completes miO. Its number is less secure than the sense.	135
+136	12	1	145	single	88	570	bar	145	repeat	que	que	que	que	56	que	con QUE, QUE reside, QUE se tuviere.	11 136 201
+137	12	2	123	single	155	570	bar	123	repeat	re	re	re	re	57	reside	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+138	12	3	14	single	216	569	bar	14	repeat	si	si	si	si	57	reside	neceSItan, SI, reSIde and dispuSIere. The doubled stroke at 241 is excluded.	44 112 138 154
+139	12	4	64	single	269	569	bar	64	repeat	de	de	de	de	57	reside	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.	3 14 47 139 207 249
+140	12	5	114	single	321	569	bar	114	repeat	en	en	en	en	58	en	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+141	12	6	86	single	368	568	bar	86	repeat	la	la	la	la	59	la	LAs, receLAn, alLA, LA misma, en LA, con LA.	16 93 104 141 164 199
+142	12	7	91	single	414	568	bar	91	repeat	mi	mi	mi	mi	60	misma	MIo, MIsma, MIsmo.	134 142 237
+143	12	8	50	single	458	568	bar	50	repeat	s	s	s	s	60	misma	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+144	12	9	89	single	499	567	bar	89	repeat	ma	ma	ma	ma	60	misma	MAnera, estiMAre, misMA, MAs.	38 108 144 224
+145	12	10	58	single	566	567	bar	58	repeat	vi	vi	vi	vi	61	villa	VIlla and tuVIere.	145 204
+146	12	11	142	single	612	567	bar	142	once	lla	lla	lla	lla	61	villa	viLLA. Compare 143 in dello.	146
+147	12	12	148	single	674	566	bar	148	repeat	de	de	de	de	62	de	DE manera, DE [72], DE lo que, DE comunicar.	37 87 147 182
+148	12	13	87	single	731	566	bar	87	repeat	lo	lo	lo	lo	63	lo	desveLO, LOs, de LO que.	6 71 148
+149	13	1	146	single	95	605	bar	146	repeat	que	que	que	que	64	que	QUE necesitan, QUE se recelan, lo QUE se dispusiere, para QUE.	41 89 149 196
+150	13	2	16	single	143	605	bar	16	repeat	se	se	se	se	65	se	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+151	13	3	67	single	196	605	bar	67	once	di	di	di	di	66	dispusiere	DIspusiere. Fits adjacent d syllables.	151
+152	13	4	50	single	242	604	bar	50	repeat	s	s	s	s	66	dispusiere	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+153	13	5	13	single	286	604	bar	13	repeat	pu	pu	pu	pu	66	dispusiere	disPUsiere and PUeda. Position 214 needs separate review.	153 210
+154	13	6	14	single	324	604	bar	14	repeat	si	si	si	si	66	dispusiere	neceSItan, SI, reSIde and dispuSIere. The doubled stroke at 241 is excluded.	44 112 138 154
+155	13	7	36	single	368	604	bar	36	repeat	e	e	e	e	66	dispusiere	Efetiva, dispusiEre, puEda. Unbarred 36 is a separate sign.	55 155 211
+156	13	8	123	single	420	603	bar	123	repeat	re	re	re	re	66	dispusiere	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+157	13	9	52	single	471	603	bar	52	repeat	y	y	y	y	67	y	Five conjunctions and a possible historical y in yr.	7 54 79 157 213 221
+158	13	10	95	single	522	603	bar	95	repeat	ne	ne	ne	ne	68	negocia{re}	maNEra, NEcesitan, VeNEcia, NEgociare.	39 42 124 158
+159	13	11	74	single	570	603	bar	74	once	go	go	go	go	68	negocia{re}	neGOcia[128]. Fits the g series with 77.	159
+160	13	12	59	single	614	602	bar	59	repeat	ci	ci	ci	ci	68	negocia{re}	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+161	13	13	30	single	662	602	bar	30	repeat	a	a	a	a	68	negocia{re}	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+162	13	14	128	single	728	602	bar	128	proposed	re	{re?}	re	{128}	68	negocia{re}	The manuscript looks like 128 here. Negociare would parallel dispusiere. A miswritten 123, another ending or a second value for re remains possible.	162
+163	14	1	114	single	94	643	bar	114	repeat	en	en	en	en	69	en	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+164	14	2	86	single	148	642	bar	86	repeat	la	la	la	la	70	la	LAs, receLAn, alLA, LA misma, en LA, con LA.	16 93 104 141 164 199
+165	14	3	119	bare	200	642	bare	119	candidate	materia	[materia?]	[119]	[119]	71	[119]	En la [119] after dispusiere y negociare. Materia is idiomatic. A place, institution or other noun might also fit.	165
+166	14	4	62	single	258	641	bar	62	repeat	co	co	co	co	72	como	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+167	14	5	90	single	306	640	bar	90	repeat	mo	mo	mo	mo	72	como	coMO and misMO.	167 239
+168	14	6	45?	single	363	640	bar	45	once	q	q	q	q	73	quien	The transcript flags 45. Q + U + I + EN yields quien. An alternative 40 would give i.	168
+169	14	7	51	single	406	639	bar	51	repeat	u	u	u	u	73	quien	Una, qUien, gUarde.	48 169 247
+170	14	8	40	single	445	638	bar	40	repeat	i	i	i	i	73	quien	Italia and quIen.	22 170
+171	14	9	114	single	498	637	bar	114	repeat	en	en	en	en	73	quien	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+172	14	10	101	single	543	637	bar	101	repeat	ti	ti	ti	ti	74	tiene	efeTIva, esTImare, TIene.	57 107 172
+173	14	11	114	single	591	636	bar	114	repeat	en	en	en	en	74	tiene	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+174	14	12	153	single	649	635	bar	153	repeat	e	e	e	e	74	tiene	tienE and tuviEre.	174 205
+175	14	13	16	single	703	635	bar	16	repeat	se	se	se	se	75	semeiante	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+176	14	14	92	single	754	634	bar	92	once	me	me	me	me	75	semeiante	seMEiante. The five consecutive codes 89 to 93 exhaust the m syllables.	176
+177	15	1	138	single	94	679	bar	138	once	ia	ia	ia	ia	75	semeiante	semeIAnte. The historical spelling is editorial. Modern Spanish has semejante.	177
+178	15	2	39	single	144	678	bar	39	repeat	n	n	n	n	75	semeiante	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+179	15	3	104?	double	194	677	cancel		cancel		×					An active 104 would add to before te in semeiante. Compare the next te.	
+180	15	4	103	single	247	676	bar	103	repeat	te	te	te	te	75	semeiante	inTEntarse, parTE, semeianTE, inTEnto.	96 132 180 242
+181	15	5	150	bare	304	675	bare	150	likely	orden	[orden?]	[150]	[150]	76	[150]	Tiene semejante [150] de comunicar. Orden fits reciprocal instructions. Other terms such as encargo remain possible.	181
+182	15	6	148	single	360	674	bar	148	repeat	de	de	de	de	77	de	DE manera, DE [72], DE lo que, DE comunicar.	37 87 147 182
+183	15	7	62	single	423	673	bar	62	repeat	co	co	co	co	78	comunicar	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+184	15	8	93	single	469	671	bar	93	repeat	mu	mu	mu	mu	78	comunicar	MUcho, coMUnicar.	110 184
+185	15	9	97	single	519	670	bar	97	once	ni	ni	ni	ni	78	comunicar	comuNIcar.	185
+186	15	10	63	single	576	669	bar	63	repeat	ca	ca	ca	ca	78	comunicar	apliCAcion, enCArgara, comuniCAr.	63 115 186
+187	15	11	43	single	617	668	bar	43	repeat	r	r	r	r	78	comunicar	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+188	15	12	62	single	673	667	bar	62	repeat	co	co	co	co	79	con	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+189	15	13	39	single	716	666	bar	39	repeat	n	n	n	n	79	con	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+190	15	14	108	single	761	665	bar	108	repeat	el	el	el	el	80	el	EL desvelo, con EL.	2 190
+191	16	1	114	single	95	712	bar	114	repeat	en	en	en	en	81	en	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.	33 114 122 140 163 171 173 191
+192	16	2	115	single	144	711	bar	115	repeat	es	es	es	es	82	esto	prevencionES, EStimare, ESto.	86 106 192
+193	16	3	104	single	201	710	bar	104	repeat	to	to	to	to	82	esto	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.	69 77 193 220 229 245
+194	16	4	12	single	249	710	bar	12	repeat	pa	pa	pa	pa	83	para	PAreciendo, PAra, PArte.	30 101 130 194
+195	16	5	121	single	306	709	bar	121	repeat	ra	ra	ra	ra	83	para	maneRA, paRA, encargaRA.	40 102 118 195
+196	16	6	146	single	356	708	bar	146	repeat	que	que	que	que	84	que	QUE necesitan, QUE se recelan, lo QUE se dispusiere, para QUE.	41 89 149 196
+197	16	7	62	single	412	707	bar	62	repeat	co	co	co	co	85	con	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+198	16	8	39	single	459	706	bar	39	repeat	n	n	n	n	85	con	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+199	16	9	86	single	523	705	bar	86	repeat	la	la	la	la	86	la	LAs, receLAn, alLA, LA misma, en LA, con LA.	16 93 104 141 164 199
+200	16	10	139	bare	588	704	bare	139	candidate	noticia	[noticia?]	[139]	[139]	87	[139]	Con la [139] que se tuviere dello. Noticia fits. Inteligencia is another possibility.	200
+201	16	11	145	single	638	704	bar	145	repeat	que	que	que	que	88	que	con QUE, QUE reside, QUE se tuviere.	11 136 201
+202	16	12	16	single	689	703	bar	16	repeat	se	se	se	se	89	se	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+203	16	13	102	single	749	702	bar	102	once	tu	tu	tu	tu	90	tuviere	TUviere. Fits all five t syllables at 100 to 104.	203
+204	17	1	58	single	93	744	bar	58	repeat	vi	vi	vi	vi	90	tuviere	VIlla and tuVIere.	145 204
+205	17	2	153	single	145	743	bar	153	repeat	e	e	e	e	90	tuviere	tienE and tuviEre.	174 205
+206	17	3	123	single	199	742	bar	123	repeat	re	re	re	re	90	tuviere	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.	31 66 75 81 91 109 137 156 206
+207	17	4	64	single	250	741	bar	64	repeat	de	de	de	de	91	dello	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.	3 14 47 139 207 249
+208	17	5	143	single	307	740	bar	143	once	llo	llo	llo	llo	91	dello	deLLO. Compare 142 in villa.	208
+209	17	6	16	single	354	739	bar	16	repeat	se	se	se	se	92	se	SEr, SE recelan, intentarSE, SEmeiante.	35 90 100 150 175 202 209
+210	17	7	13	single	400	738	bar	13	repeat	pu	pu	pu	pu	93	pueda	disPUsiere and PUeda. Position 214 needs separate review.	153 210
+211	17	8	36	single	449	738	bar	36	repeat	e	e	e	e	93	pueda	Efetiva, dispusiEre, puEda. Unbarred 36 is a separate sign.	55 155 211
+212	17	9	66	single	497	737	bar	66	repeat	da	da	da	da	93	pueda	DAr, pueDA.	128 212
+213	17	10	52	single	552	736	bar	52	repeat	y	y	y	y	94	y{r}	Five conjunctions and a possible historical y in yr.	7 54 79 157 213 221
+214	17	11	13	single	605	735	bar	43	amended	r	{r?}	pu	{13}	94	y{r}	The transcript has 13 (pu), as at 153 and 210. Read 43 (r) here only, giving yr de for ir de. The extra stroke may belong to a 4. A copying slip is possible.	36 99 116 129 131 187 214 234
+215	17	12	147	single	655	734	bar	147	repeat	de	de	de	de	95	de	DE Italia, DE dar, DE concierto.	21 127 215
+216	17	13	62	single	714	733	bar	62	repeat	co	co	co	co	96	concierto	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+217	17	14	39	single	759	732	bar	39	repeat	n	n	n	n	96	concierto	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+218	18	1	59	single	87	779	bar	59	repeat	ci	ci	ci	ci	96	concierto	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+219	18	2	129	single	146	778	bar	129	repeat	er	er	er	er	96	concierto	conciERto and aciERto. Both occurrences belong to the same rhetorical phrase.	219 228
+220	18	3	104	single	205	777	bar	104	repeat	to	to	to	to	96	concierto	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.	69 77 193 220 229 245
+221	18	4	52	single	263	776	bar	52	repeat	y	y	y	y	97	y	Five conjunctions and a possible historical y in yr.	7 54 79 157 213 221
+222	18	5	62	single	311	776	bar	62	repeat	co	co	co	co	98	con	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+223	18	6	39	single	366	775	bar	39	repeat	n	n	n	n	98	con	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+224	18	7	89	single	416	774	bar	89	repeat	ma	ma	ma	ma	99	mas	MAnera, estiMAre, misMA, MAs.	38 108 144 224
+225	18	8	50	single	461	773	bar	50	repeat	s	s	s	s	99	mas	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+226	18	9	30	single	520	772	bar	30	repeat	a	a	a	a	100	acierto	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+227	18	10	59	single	568	771	bar	59	repeat	ci	ci	ci	ci	100	acierto	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.	32 64 84 125 160 218 227
+228	18	11	129	single	618	771	bar	129	repeat	er	er	er	er	100	acierto	conciERto and aciERto. Both occurrences belong to the same rhetorical phrase.	219 228
+229	18	12	104	single	674	770	bar	104	repeat	to	to	to	to	100	acierto	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.	69 77 193 220 229 245
+230	18	13	62	single	715	769	bar	62	repeat	co	co	co	co	101	concu{ri}r	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.	9 18 166 183 188 197 216 222 230
+231	18	14	39	single	757	768	bar	39	repeat	n	n	n	n	101	concu{ri}r	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+232	19	1	60	single	84	814	bar	60	repeat	cu	cu	cu	cu	101	concu{ri}r	aCUde, CU[83], conCUrir.	13 27 232
+233	19	2	120?	blotted	139	813	bar	120	damaged	ri	{ri?}	ri	{120?}	101	concu{ri}r	Position 233 is blotted. RI supplies concurir, possibly rri if the sign carries a double r. Its number is uncertain.	233
+234	19	3	43	single	191	812	bar	43	repeat	r	r	r	r	101	concu{ri}r	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.	36 99 116 129 131 187 214 234
+235	19	4	30	single	239	810	bar	30	repeat	a	a	a	a	102	a	Acude, ItaliA, Aplicacion, Acierto.	12 25 60 70 119 161 226 235
+236	19	5	112	single	292	809	bar	112	once	un	un	un	un	103	un	a UN mismo intento.	236
+237	19	6	91	single	345	808	bar	91	repeat	mi	mi	mi	mi	104	mismo	MIo, MIsma, MIsmo.	134 142 237
+238	19	7	50	single	391	807	bar	50	repeat	s	s	s	s	104	mismo	deSvelo, laS, cosaS, miSma, maS, miSmo.	4 17 20 67 72 76 78 143 152 225 238
+239	19	8	90	single	439	805	bar	90	repeat	mo	mo	mo	mo	104	mismo	coMO and misMO.	167 239
+240	19	9	111	single	497	804	bar	111	repeat	in	in	in	in	105	intento	INtentarse, INtento.	95 240
+241	19	10	14	double	548	803	cancel		cancel		×					An active 14 would add si inside intento. Compare intentarse at positions 95–100.	
+242	19	11	103	single	598	802	bar	103	repeat	te	te	te	te	105	intento	inTEntarse, parTE, semeianTE, inTEnto.	96 132 180 242
+243	19	12	39	single	647	800	bar	39	repeat	n	n	n	n	105	intento	coN, necesitaN, proNta, preveNciones, inteNto.	10 46 52 83 94 97 178 189 198 217 223 231 243
+244	19	13	224	bare	704	799	bare	224	silent		∅					No letters supplied in four positions. Its last appearance splits inten and to. Its precise purpose is unknown.	1 26 105 244
+245	19	14	104	single	754	798	bar	104	repeat	to	to	to	to	105	intento	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.	69 77 193 220 229 245
+246	20	1	37	single	84	846	bar	37	once	g	g	g	g	106	Guarde	Proposed from the adjacent clear Guarde. No second G to check.	246
+247	20	2	51	single	135	844	bar	51	repeat	u	u	u	u	106	Guarde	Una, qUien, gUarde.	48 169 247
+248	20	3	126	single	179	842	bar	126	once	ar	ar	ar	ar	106	Guarde	guARde. Inferred from the repeated clear formula, compatible with the reverse syllables near 129.	248
+249	20	4	64	single	232	840	bar	64	repeat	de	de	de	de	106	Guarde	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.	3 14 47 139 207 249
+250	20	5	44	bare	286	838	bare	44	likely	Dios	[Dios?]	[44]	[44]	107	[44]	The adjacent clear text starts Guarde Dios. The proposed enciphered repetition relies on that clue.	250

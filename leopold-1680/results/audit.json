@@ -1,0 +1,66 @@
+{
+  "groups": 250,
+  "unique_raw_numbers": 85,
+  "source_doubts": [
+    59,
+    135,
+    168,
+    179,
+    233
+  ],
+  "stroke_counts": {
+    "bare": 13,
+    "single": 233,
+    "double": 3,
+    "blotted": 1
+  },
+  "barred_including_blot": 234,
+  "barred_types_including_blot": 75,
+  "reused_barred_types": 49,
+  "groups_with_reused_barred_key": 208,
+  "barred_singletons": 26,
+  "barred_length_distribution": {
+    "2": 158,
+    "1": 66,
+    "3": 10
+  },
+  "number_changes": [
+    {
+      "i": 214,
+      "original": "13",
+      "use": 43
+    }
+  ],
+  "unbarred_words": [
+    36,
+    154,
+    72,
+    202,
+    48,
+    119,
+    150,
+    139,
+    44
+  ],
+  "possible_nulls": [
+    1,
+    26,
+    105,
+    244
+  ],
+  "deletions": [
+    59,
+    179,
+    241
+  ],
+  "pair_62_39": [
+    9,
+    188,
+    197,
+    216,
+    222,
+    230
+  ],
+  "repeated_key_warning": "Counts include the proposed correction at 214. Repetition measures coverage, not accuracy.",
+  "method_warning": "The cross-checks are retrospective. A number seen elsewhere is not a blind prediction."
+}

@@ -1,0 +1,8 @@
+# Leopold I to Charles II, Vienna, 13 November 1699. Real Academia de la Historia, 2/Ms Caja 4 nº 27.
+# Collection of the Marqués de San Román. Biblioteca Digital de Madrid, record 601237, public domain.
+# https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/601237.do
+# https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/media/group/1193514.do?presentation=page&position=3
+# A working normalized comparison passage, based on autograph image 3 and copy image 2.
+# Only the body is included. Titles are normalized to VM. The manuscript and copy vary.
+# This later letter is exclusively a language sample. Its topic is specific to 1699.
+El obispo de Lérida me ha referido lo que VM le ha ordenado de representarme tocante su justificada queja de los tratados que se iban concertando sobre la sucesión de la monarquía de VM y como me conformo enteramente con el justo sentimiento de VM he informado al conde de Harrach informe muy individualmente a VM del mío que será siempre de no apartarme jamás de VM y continuar siempre la misma unión y verdadera amistad tan necesaria a la conservación de nuestra casa y nuestros comunes intereses.

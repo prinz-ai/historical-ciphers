@@ -1,0 +1,12 @@
+log	case	compared	same_as_edited	removed	recovered_from_rest	edited_u_for_v
+flex1	ignore	234	145			
+flex1	struck	234	156			
+unseeded	ignore	234	133			
+unseeded	struck	234	174			
+replay	struck	234	174			
+masked	noVenice	229	192	122-126	enbenecia	enuenecia
+masked	noMotto	218	176	216-231	conci[129]toyconmasaci[129]tocon	conciertoyconmasaciertocon
+masked	noArm	219	107	73-87	lpesrosspetonseuupey	aprestosypreuencionesde
+masked	noItaly	230	184	22-25	titalia	italia
+masked	noIntent	230	190	240-245	intento	intento
+masked	plainGap	234	200			

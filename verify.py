@@ -7,11 +7,11 @@ import sys
 
 def main():
     root = Path(__file__).resolve().parent
-    for directory in ("desportes", "zeschau-seebach", "1918-radio", "hussey-1932"):
+    for directory in ("leopold-1680", "hussey-1932", "zeschau-seebach", "desportes", "1918-radio"):
         print(f"\n--- {directory} ---", flush=True)
         subprocess.run([sys.executable, "-B", str(root / directory / "verify.py")],
                        check=True, cwd=root)
-    print("\nAll four collections passed their checks.")
+    print("\nAll five collections passed their checks.")
 
 
 if __name__ == "__main__":

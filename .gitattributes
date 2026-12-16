@@ -5,3 +5,10 @@
 desportes/data/*.json -text
 zeschau-seebach/evidence/** -text
 hussey-1932/vocabulary.txt -text linguist-generated=true
+leopold-1680/original/** -text
+leopold-1680/comparisons/** -text linguist-generated=true
+leopold-1680/results/** -text linguist-generated=true
+# A final tab records an empty last column in the results.
+leopold-1680/results/*.tsv whitespace=-blank-at-eol
+leopold-1680/Leopold-1680.html -text linguist-generated=true
+leopold-1680/sources/*.jpg binary

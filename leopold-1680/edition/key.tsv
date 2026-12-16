@@ -1,0 +1,86 @@
+series	number	unit	basis	reason
+bar	10	pe	once	resPEto before a los aprestos. Historical spelling without c is plausible.
+bar	12	pa	repeat	PAreciendo, PAra, PArte.
+bar	13	pu	repeat	disPUsiere and PUeda. Position 214 needs separate review.
+bar	14	si	repeat	neceSItan, SI, reSIde and dispuSIere. The doubled stroke at 241 is excluded.
+bar	15	sa	once	coSAs. The adjacent numbers 14, 16 and 17 also yield s plus a vowel.
+bar	16	se	repeat	SEr, SE recelan, intentarSE, SEmeiante.
+bar	17	su	once	a SU [48]. Fits the other s syllables.
+bar	30	a	repeat	Acude, ItaliA, Aplicacion, Acierto.
+bar	36	e	repeat	Efetiva, dispusiEre, puEda. Unbarred 36 is a separate sign.
+bar	37	g	once	Proposed from the adjacent clear Guarde. No second G to check.
+bar	39	n	repeat	coN, necesitaN, proNta, preveNciones, inteNto.
+bar	40	i	repeat	Italia and quIen.
+bar	42	p	repeat	Pronta, aPlicacion, aPrestos, Prevenciones.
+bar	43	r	repeat	seR, intentaRse, encaRgara, daR, paRte, comunicaR, concuriR.
+bar	45	q	once	The transcript flags 45. Q + U + I + EN yields quien. An alternative 40 would give i.
+bar	50	s	repeat	deSvelo, laS, cosaS, miSma, maS, miSmo.
+bar	51	u	repeat	Una, qUien, gUarde.
+bar	52	y	repeat	Five conjunctions and a possible historical y in yr.
+bar	53	a	repeat	A las, Aprestos and VeneciA. A second code for a.
+bar	55	va	once	efetiVA. The related 57 and 58 give ve and vi. V and u are normalized here.
+bar	57	ve	repeat	desVElo, preVEnciones, VEnecia.
+bar	58	vi	repeat	VIlla and tuVIere.
+bar	59	ci	repeat	pareCIendo, aplicaCIon, prevenCIones, VeneCIa, negoCIare, conCIerto, aCIerto.
+bar	60	cu	repeat	aCUde, CU[83], conCUrir.
+bar	61	ce	repeat	neCEsitan, reCElan.
+bar	62	co	repeat	COsas, COmo, COmunicar, COn. All six occurrences of 62 39 give con.
+bar	63	ca	repeat	apliCAcion, enCArgara, comuniCAr.
+bar	64	de	repeat	DEsvelo, acuDE, DE una, resiDE, DEllo, guarDE.
+bar	65	do	once	parecienDO. Fits adjacent d syllables.
+bar	66	da	repeat	DAr, pueDA.
+bar	67	di	once	DIspusiere. Fits adjacent d syllables.
+bar	73	fe	once	eFEtiva. The spelling with c is also possible if this code includes that consonant.
+bar	74	go	once	neGOcia[128]. Fits the g series with 77.
+bar	75	o	once	The uncertain last numeral of line 11 completes miO. Its number is less secure than the sense.
+bar	77	ga	once	encarGAra. Also compare 74.
+bar	83	io	open	Only in cu[83] [154]. Cuio (cuyo) is a possibility. Cuia (cuya) or a different division cannot be excluded.
+bar	84	li	repeat	ItaLIa and apLIcacion.
+bar	86	la	repeat	LAs, receLAn, alLA, LA misma, en LA, con LA.
+bar	87	lo	repeat	desveLO, LOs, de LO que.
+bar	89	ma	repeat	MAnera, estiMAre, misMA, MAs.
+bar	90	mo	repeat	coMO and misMO.
+bar	91	mi	repeat	MIo, MIsma, MIsmo.
+bar	92	me	once	seMEiante. The five consecutive codes 89 to 93 exhaust the m syllables.
+bar	93	mu	repeat	MUcho, coMUnicar.
+bar	95	ne	repeat	maNEra, NEcesitan, VeNEcia, NEgociare.
+bar	97	ni	once	comuNIcar.
+bar	98	na	once	uNA.
+bar	100	ta	repeat	iTAlia, necesiTAn, pronTA, intenTArse.
+bar	101	ti	repeat	efeTIva, esTImare, TIene.
+bar	102	tu	once	TUviere. Fits all five t syllables at 100 to 104.
+bar	103	te	repeat	inTEntarse, parTE, semeianTE, inTEnto.
+bar	104	to	repeat	respeTO, apresTOs, esTO, concierTO, acierTO, intenTO. Excludes the double stroke at 179.
+bar	105	al	repeat	ALla and AL mio.
+bar	108	el	repeat	EL desvelo, con EL.
+bar	111	in	repeat	INtentarse, INtento.
+bar	112	un	once	a UN mismo intento.
+bar	113	on	repeat	aplicaciON, prevenciONes.
+bar	114	en	repeat	pareciENdo, ENcargara, EN Venecia, quiEN, tiENe.
+bar	115	es	repeat	prevencionES, EStimare, ESto.
+bar	120	ri	damaged	Position 233 is blotted. RI supplies concurir, possibly rri if the sign carries a double r. Its number is uncertain.
+bar	121	ra	repeat	maneRA, paRA, encargaRA.
+bar	122	ro	once	pROnta.
+bar	123	re	repeat	paREciendo, REspeto, apREstos, pREvenciones, REcelan, estimaRE, REside, dispusieRE, tuvieRE.
+bar	126	ar	once	guARde. Inferred from the repeated clear formula, compatible with the reverse syllables near 129.
+bar	128	re	proposed	The manuscript looks like 128 here. Negociare would parallel dispusiere. A miswritten 123, another ending or a second value for re remains possible.
+bar	129	er	repeat	conciERto and aciERto. Both occurrences belong to the same rhetorical phrase.
+bar	133	cho	once	muCHO. Compare the long syllables for villa and dello.
+bar	138	ia	once	semeIAnte. The historical spelling is editorial. Modern Spanish has semejante.
+bar	142	lla	once	viLLA. Compare 143 in dello.
+bar	143	llo	once	deLLO. Compare 142 in villa.
+bar	145	que	repeat	con QUE, QUE reside, QUE se tuviere.
+bar	146	que	repeat	QUE necesitan, QUE se recelan, lo QUE se dispusiere, para QUE.
+bar	147	de	repeat	DE Italia, DE dar, DE concierto.
+bar	148	de	repeat	DE manera, DE [72], DE lo que, DE comunicar.
+bar	153	e	repeat	tienE and tuviEre.
+bare	36	cuidado	candidate	El desvelo y [36] con que acude. Cuidado fits. Celo and other nouns are possible.
+bare	44	Dios	likely	The adjacent clear text starts Guarde Dios. The proposed enciphered repetition relies on that clue.
+bare	48	embajador	likely	A su [48] en Venecia, followed by al mio. The role is clear. Ministro, enviado or another title remains possible.
+bare	72	Francia	candidate	De [72] after aprestos y prevenciones. France is historically plausible, but the group is unique. The text alone does not identify a power.
+bare	119	materia	candidate	En la [119] after dispusiere y negociare. Materia is idiomatic. A place, institution or other noun might also fit.
+bare	139	noticia	candidate	Con la [139] que se tuviere dello. Noticia fits. Inteligencia is another possibility.
+bare	150	orden	likely	Tiene semejante [150] de comunicar. Orden fits reciprocal instructions. Other terms such as encargo remain possible.
+bare	154		open	Only after cu[83]. The grammatical connection to pareciendo ser de manera is unresolved. No word is supplied.
+bare	202	V. Magd.	likely	Estimare mucho si [202] encargara a su [48]. The addressee is Charles II. The exact form of the title is unknown.
+bare	224		silent	No letters supplied in four positions. Its last appearance splits inten and to. Its precise purpose is unknown.

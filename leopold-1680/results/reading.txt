@@ -1,0 +1,29 @@
+Reading with codes retained
+───────────────────────────
+el desvelo y [36] con que acude a las cosas de Italia
+cu{83} [154] pareciendo ser de manera que necesitan de una pronta y efetiva aplicacion
+respeto a los aprestos y prevenciones de [72] que se recelan intentarse para alla
+Estimare mucho si [202] encargara a su [48]
+en Venecia de dar parte al mio que reside en la misma villa
+de lo que se dispusiere y negocia{128} en la [119]
+como quien tiene semeiante [150] de comunicar con el en esto
+para que con la [139] que se tuviere dello se pueda y{13}
+de concierto y con mas acierto concu{120?}r a un mismo intento
+Guarde [44]
+
+Possible expansions
+───────────────────
+el desvelo y [cuidado?] con que acude a las cosas de Italia
+cu{io?} [154] pareciendo ser de manera que necesitan de una pronta y efetiva aplicacion
+respeto a los aprestos y prevenciones de [Francia?] que se recelan intentarse para alla
+Estimare mucho si [V. Magd.?] encargara a su [embajador?]
+en Venecia de dar parte al mio que reside en la misma villa
+de lo que se dispusiere y negocia{re?} en la [materia?]
+como quien tiene semeiante [orden?] de comunicar con el en esto
+para que con la [noticia?] que se tuviere dello se pueda y{r?}
+de concierto y con mas acierto concu{ri?}r a un mismo intento
+Guarde [Dios?]
+
+Square brackets mark unbarred signs. Braces mark four disputed readings.
+The letters of the closing Guarde are inferred in part from the visible formula.
+These line breaks indicate phrases, not manuscript rows. See reading.tsv for every position.
