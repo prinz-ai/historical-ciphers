@@ -2,7 +2,7 @@
 
 **Leopold I to Charles II of Spain · Prague, 14 April 1680**
 
-Reading by prinz and GPT-6.3 Astra · Published here 16 December 2026
+Reading by prinz and GPT-6.3 Astra · [Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/8c81b2ed1886ee41893a6494773128a32354483a)
 
 Leopold wanted news from Venice. He asked Charles to have his representative there tell the emperor’s man in the same city what was being decided and negotiated. Leopold’s own representative was to do the same in return. The two courts could then act *de concierto y con más acierto*, “in concert and with better judgment.”
 

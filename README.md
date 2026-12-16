@@ -6,7 +6,7 @@ Astra and I have deciphered eight letters and two WWI radio messages, in whole o
 
 ## Leopold I to Charles II (1680)
 
-*Published here 16 December 2026 · prinz and GPT-6.3 Astra*
+*[Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/8c81b2ed1886ee41893a6494773128a32354483a) · prinz and GPT-6.3 Astra*
 
 On April 14, 1680, Emperor Leopold I wrote from Prague to Charles II of Spain. He wanted their representatives to exchange news about Italy. The first five numbers on [line 11](leopold-1680/lines.md) tell us where. `114 57 95 59 53` spells `EN VE NE CI A`, “in Venice.”
 
