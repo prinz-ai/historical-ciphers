@@ -6,7 +6,7 @@ Astra and I have deciphered seven letters and two WWI radio messages, in whole o
 
 ## Hussey to Koo (1932)
 
-*prinz and GPT-6.3 Astra*
+*[Published here 15 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/fa1e37f6392bd888ba206fd80a79428453e2aa62) · prinz and GPT-6.3 Astra*
 
 On July 24, 1932, Harry Hussey cabled Wellington Koo from Moscow about the difficulty of seeing a Soviet official. Five consecutive entries give “much afraid of his political council.”
 
