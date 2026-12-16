@@ -2,7 +2,7 @@
 
 **Slovak Ministry of Foreign Affairs to Bern and Stockholm · August and September 1944**
 
-Reading by prinz and GPT-6.3 Astra · Published here 16 December 2026
+Reading by prinz and GPT-6.3 Astra · [Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/7cfc6b673e6c24ab198d9789f8a451baebdd8d3a)
 
 On 10 September 1944, less than two weeks into the Slovak National Uprising, the Foreign Ministry sent Bern a telegram ending in one word, *Pokračujem* (“I continue”). Another telegram followed. On 11 September Stockholm received the same instructions in two parts.
 

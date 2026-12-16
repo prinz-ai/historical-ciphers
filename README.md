@@ -6,7 +6,7 @@ Astra and I have deciphered eight letters, six telegrams and two WWI radio messa
 
 ## Slovak diplomatic telegrams to Bern and Stockholm (1944)
 
-*Published here 16 December 2026 · prinz and GPT-6.3 Astra*
+*[Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/7cfc6b673e6c24ab198d9789f8a451baebdd8d3a) · prinz and GPT-6.3 Astra*
 
 The last ten letters of a telegram sent to Bern on September 10, 1944, spell `POKRACUJEM`, “I continue.” A telegram sent to Stockholm the next day [ends with the same word](slovakia-1944/README.md#finding-the-same-ten-letters). Each city received a second message.
 
