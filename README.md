@@ -1,8 +1,18 @@
 # Historical ciphers
 
-Astra and I have deciphered eight letters and two WWI radio messages, in whole or in part. The archive also includes a 1932 telegram from Moscow.
+Astra and I have deciphered eight letters and two WWI radio messages, in whole or in part. The archive also includes 19 telegrams between Moscow and Berlin from 1921 and a 1932 telegram from Moscow.
 
-[Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[Moscow and Berlin](moscow-berlin-1921/README.md) · [Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+
+## Moscow and Berlin (1921)
+
+*[Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/349f51aaf7eaa90f2d5c1c877c0217e181db9392) · With OpenAI Codex*
+
+On 2 November, Berlin asked whether Waldeck could travel to Moscow. Nine days later, Moscow appears to have replied, “Send Waldeck to Moscow urgently.” Two different keys give the same surname, **ВАЛЬДЕКА**. [The question](moscow-berlin-1921/1225.md) and [the reply](moscow-berlin-1921/9305-s.md) leave his identity open.
+
+In [a July telegram about Wrangel’s army](moscow-berlin-1921/322.md), the signature is damaged. Starting with group six, read the first two digits of every seventh group. They spell С ПРИВЕТОМ БЕРЗИН, “Regards, Berzin.”
+
+[All 19 telegrams in Russian and English](moscow-berlin-1921/README.md) · [Kopp on Kronstadt](moscow-berlin-1921/43.md) · [Craig Vander Galien’s keys and the additional readings](moscow-berlin-1921/method.md)
 
 ## Leopold I to Charles II (1680)
 
@@ -102,4 +112,4 @@ Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol.
 
 Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
-The scripts [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
