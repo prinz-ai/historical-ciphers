@@ -1,0 +1,8 @@
+HCP 411   3087 trials
+219/265 matches   rank 4   widths 17 19 20   order FPHAELQBGINKDOMCJ KGFAORPJEQDHMCINSBL TDIAQKEOCJNRGBHFLSPM
+63/265 matches   rank 9   widths 22 22 22   order QBKOGNRLATPISEUJDCHVFM BODLFCJRATQESMHIGKNUPV CVBTGURPALSMONJQHFIKED
+59/265 matches   rank 8   widths 19 22 19   order MQJNROIABCKHLPDGESF SNGRQJLAKUDOCIVMTFEPHB JMDGQBHAFLNPKCRSIEO
+First transcription decrypted naslovenskunietvobeecslalebhceskyehvojsksulentlupyzaskodnlkovazavedenislovaciktorymceskiagentinahovorilizeideopovstanieakopomstuzazavrazdenieprezidentatisuazatknutievladyvsetkoobyvatelstvoslovenskaokremspomenutychagentovjezasamostatnostocistenieslovenskasadokonvuje
+Transfer from HCP 411 to HCP 393   rank 2   order HAJCGNBDIKPMFQOEL EASNILJDRKQBGPCHMOF QAFRNHBLTGKODSECIPMJ
+First transcription decrypted mojuupravucisloosemdesiattisicdvastosestnastoznamadiplomatiokypasodoberxtyjevybaveneivasedvadva
+

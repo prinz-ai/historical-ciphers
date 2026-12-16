@@ -1,0 +1,657 @@
+{
+  "410": {
+    "catalogue": "https://crypto.hcportal.eu/dashboard/cryptograms/410",
+    "scan": "https://api.hcportal.eu/media/1139/68451655400638.jpg",
+    "document": "80263/1944",
+    "date": "1944-09-10",
+    "box": "42",
+    "status": "Not solved",
+    "route": "Bern",
+    "header": "1440",
+    "indicator": "HLUAO",
+    "group": 9,
+    "rank": 3,
+    "orders": [
+      "PJAQIBCNDEHOLMSGRFKUT",
+      "OTAIQKPRJBFHCLEGMDNS",
+      "FEALGBHOCNDIQMSJPRK"
+    ],
+    "rows": [
+      [
+        3,
+        6,
+        7,
+        9,
+        10,
+        18,
+        16,
+        11,
+        5,
+        2,
+        19,
+        13,
+        14,
+        8,
+        12,
+        1,
+        4,
+        17,
+        15,
+        21,
+        20
+      ],
+      [
+        3,
+        10,
+        13,
+        18,
+        15,
+        11,
+        16,
+        12,
+        4,
+        9,
+        6,
+        14,
+        17,
+        19,
+        1,
+        7,
+        5,
+        8,
+        20,
+        2
+      ],
+      [
+        3,
+        6,
+        9,
+        11,
+        2,
+        1,
+        5,
+        7,
+        12,
+        16,
+        19,
+        4,
+        14,
+        10,
+        8,
+        17,
+        13,
+        18,
+        15
+      ]
+    ],
+    "changes": {
+      "20": "c"
+    },
+    "anomalies": [
+      [
+        3,
+        "n",
+        "u"
+      ],
+      [
+        30,
+        "z",
+        "l"
+      ],
+      [
+        104,
+        "a",
+        "o"
+      ],
+      [
+        112,
+        "n",
+        "u"
+      ],
+      [
+        138,
+        "o",
+        "d"
+      ],
+      [
+        153,
+        "o",
+        "a"
+      ],
+      [
+        156,
+        "e",
+        "c"
+      ],
+      [
+        179,
+        "n",
+        "u"
+      ],
+      [
+        232,
+        "n",
+        "u"
+      ],
+      [
+        239,
+        "n",
+        "u"
+      ],
+      [
+        289,
+        "y",
+        "j"
+      ],
+      [
+        301,
+        "v",
+        "y"
+      ],
+      [
+        346,
+        "t",
+        "e"
+      ],
+      [
+        354,
+        "n",
+        "u"
+      ],
+      [
+        422,
+        "e",
+        "c"
+      ]
+    ]
+  },
+  "411": {
+    "catalogue": "https://crypto.hcportal.eu/dashboard/cryptograms/411",
+    "scan": "https://api.hcportal.eu/media/1141/92821655400640.jpg",
+    "document": "80264/1944",
+    "date": "1944-09-10",
+    "box": "42",
+    "status": "Not solved",
+    "route": "Bern",
+    "header": "3370",
+    "indicator": "GSBRK",
+    "group": 9,
+    "rank": 4,
+    "orders": [
+      "FPHAELQBGINKDOMCJ",
+      "KGFAORPJEQDHMCINSBL",
+      "TDIAQKEOCJNRGBHFLSPM"
+    ],
+    "rows": [
+      [
+        4,
+        8,
+        16,
+        13,
+        5,
+        1,
+        9,
+        3,
+        10,
+        17,
+        12,
+        6,
+        15,
+        11,
+        14,
+        2,
+        7
+      ],
+      [
+        4,
+        18,
+        14,
+        11,
+        9,
+        3,
+        2,
+        12,
+        15,
+        8,
+        1,
+        19,
+        13,
+        16,
+        5,
+        7,
+        10,
+        6,
+        17
+      ],
+      [
+        4,
+        14,
+        9,
+        2,
+        7,
+        16,
+        13,
+        15,
+        3,
+        10,
+        6,
+        17,
+        20,
+        11,
+        8,
+        19,
+        5,
+        12,
+        18,
+        1
+      ]
+    ],
+    "changes": {},
+    "anomalies": [
+      [
+        20,
+        "e",
+        "c"
+      ],
+      [
+        28,
+        "h",
+        "o"
+      ],
+      [
+        34,
+        "e",
+        "c"
+      ],
+      [
+        58,
+        "l",
+        "i"
+      ],
+      [
+        262,
+        "v",
+        "c"
+      ]
+    ]
+  },
+  "414": {
+    "catalogue": "https://crypto.hcportal.eu/dashboard/cryptograms/414",
+    "scan": "https://api.hcportal.eu/media/1148/46031655400650.jpg",
+    "document": "80267/1944",
+    "date": "1944-09-11",
+    "box": "42",
+    "status": "Not solved",
+    "route": "Stockholm",
+    "header": "6460",
+    "indicator": "QDBNZ",
+    "group": 9,
+    "rank": 4,
+    "orders": [
+      "ODNAEMCLFRGBPHKIQSJ",
+      "HJMAQFKDROEBPCLNIG",
+      "IGPAOMJBFCTHKDNLEQRS"
+    ],
+    "rows": [
+      [
+        4,
+        12,
+        7,
+        2,
+        5,
+        9,
+        11,
+        14,
+        16,
+        19,
+        15,
+        8,
+        6,
+        3,
+        1,
+        13,
+        17,
+        10,
+        18
+      ],
+      [
+        4,
+        12,
+        14,
+        8,
+        11,
+        6,
+        18,
+        1,
+        17,
+        2,
+        7,
+        15,
+        3,
+        16,
+        10,
+        13,
+        5,
+        9
+      ],
+      [
+        4,
+        8,
+        10,
+        14,
+        17,
+        9,
+        2,
+        12,
+        1,
+        7,
+        13,
+        16,
+        6,
+        15,
+        5,
+        3,
+        18,
+        19,
+        20,
+        11
+      ]
+    ],
+    "changes": {
+      "91": "x",
+      "93": "b",
+      "96": "m",
+      "98": "n",
+      "109": "m",
+      "112": "c",
+      "245": "m"
+    },
+    "anomalies": [
+      [
+        15,
+        "v",
+        "a"
+      ],
+      [
+        171,
+        "o",
+        "c"
+      ],
+      [
+        409,
+        "h",
+        "a"
+      ]
+    ]
+  },
+  "415": {
+    "catalogue": "https://crypto.hcportal.eu/dashboard/cryptograms/415",
+    "scan": "https://api.hcportal.eu/media/1150/82991655400653.jpg",
+    "document": "80268/1944",
+    "date": "1944-09-11",
+    "box": "42",
+    "status": "Not solved",
+    "route": "Stockholm",
+    "header": "7285",
+    "indicator": "KORJT",
+    "group": 9,
+    "rank": 5,
+    "orders": [
+      "HGPNAJRBIOCMKFQELD",
+      "OBQKAPJSNRMEIHDCLGF",
+      "FBPOALHRGNQJCTESIDKM"
+    ],
+    "rows": [
+      [
+        5,
+        8,
+        11,
+        18,
+        16,
+        14,
+        2,
+        1,
+        9,
+        6,
+        13,
+        17,
+        12,
+        4,
+        10,
+        3,
+        15,
+        7
+      ],
+      [
+        5,
+        2,
+        16,
+        15,
+        12,
+        19,
+        18,
+        14,
+        13,
+        7,
+        4,
+        17,
+        11,
+        9,
+        1,
+        6,
+        3,
+        10,
+        8
+      ],
+      [
+        5,
+        2,
+        13,
+        18,
+        15,
+        1,
+        9,
+        7,
+        17,
+        12,
+        19,
+        6,
+        20,
+        10,
+        4,
+        3,
+        11,
+        8,
+        16,
+        14
+      ]
+    ],
+    "changes": {},
+    "anomalies": [
+      [
+        169,
+        "c",
+        "o"
+      ],
+      [
+        274,
+        "g",
+        "c"
+      ]
+    ]
+  },
+  "393": {
+    "catalogue": "https://crypto.hcportal.eu/dashboard/cryptograms/393",
+    "scan": "https://api.hcportal.eu/media/1094/59011655400569.jpg",
+    "document": "80226/1944",
+    "date": "1944-08-07",
+    "box": "42",
+    "status": "Not solved",
+    "route": "Bern",
+    "header": "3100",
+    "indicator": "OTGSB",
+    "group": 8,
+    "rank": 2,
+    "orders": [
+      "HAJCGNBDIKPMFQOEL",
+      "EASNILJDRKQBGPCHMOF",
+      "QAFRNHBLTGKODSECIPMJ"
+    ],
+    "rows": [
+      [
+        2,
+        7,
+        4,
+        8,
+        16,
+        13,
+        5,
+        1,
+        9,
+        3,
+        10,
+        17,
+        12,
+        6,
+        15,
+        11,
+        14
+      ],
+      [
+        2,
+        12,
+        15,
+        8,
+        1,
+        19,
+        13,
+        16,
+        5,
+        7,
+        10,
+        6,
+        17,
+        4,
+        18,
+        14,
+        11,
+        9,
+        3
+      ],
+      [
+        2,
+        7,
+        16,
+        13,
+        15,
+        3,
+        10,
+        6,
+        17,
+        20,
+        11,
+        8,
+        19,
+        5,
+        12,
+        18,
+        1,
+        4,
+        14,
+        9
+      ]
+    ],
+    "changes": {
+      "81": "c"
+    },
+    "anomalies": []
+  },
+  "289": {
+    "catalogue": "https://crypto.hcportal.eu/dashboard/cryptograms/289",
+    "scan": "https://api.hcportal.eu/media/800/93641655399374.jpg",
+    "document": "75211/1943",
+    "date": "1943-07-19",
+    "box": "41",
+    "status": "Solved",
+    "route": "Bern",
+    "header": "1175",
+    "indicator": "OTGSB",
+    "group": 7,
+    "rank": 2,
+    "orders": [
+      "GAMHUNOEPQTFCDJSIRBLK",
+      "PABJRLQSKCGIDMFHNEOT",
+      "BAPHCQDKRJSEMIOFLNG"
+    ],
+    "rows": [
+      [
+        2,
+        19,
+        13,
+        14,
+        8,
+        12,
+        1,
+        4,
+        17,
+        15,
+        21,
+        20,
+        3,
+        6,
+        7,
+        9,
+        10,
+        18,
+        16,
+        11,
+        5
+      ],
+      [
+        2,
+        3,
+        10,
+        13,
+        18,
+        15,
+        11,
+        16,
+        12,
+        4,
+        9,
+        6,
+        14,
+        17,
+        19,
+        1,
+        7,
+        5,
+        8,
+        20
+      ],
+      [
+        2,
+        1,
+        5,
+        7,
+        12,
+        16,
+        19,
+        4,
+        14,
+        10,
+        8,
+        17,
+        13,
+        18,
+        15,
+        3,
+        6,
+        9,
+        11
+      ]
+    ],
+    "changes": {},
+    "anomalies": []
+  }
+}

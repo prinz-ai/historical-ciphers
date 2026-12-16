@@ -1,8 +1,20 @@
 # Historical ciphers
 
-Astra and I have deciphered eight letters and two WWI radio messages, in whole or in part. The archive also includes a 1932 telegram from Moscow.
+Astra and I have deciphered eight letters, six telegrams and two WWI radio messages, in whole or in part.
 
-[Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[Slovak diplomatic telegrams](slovakia-1944/README.md) · [Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+
+## Slovak diplomatic telegrams to Bern and Stockholm (1944)
+
+*Published here 16 December 2026 · prinz and GPT-6.3 Astra*
+
+The last ten letters of a telegram sent to Bern on September 10, 1944, spell `POKRACUJEM`, “I continue.” A telegram sent to Stockholm the next day [ends with the same word](slovakia-1944/README.md#finding-the-same-ten-letters). Each city received a second message.
+
+In those four telegrams, Slovakia’s wartime government told its diplomats how to describe the Slovak National Uprising. They were to blame Edvard Beneš and say that the restoration of Czechoslovakia had little Allied support.
+
+The key to the first Bern telegram came from a message sent [419 days earlier](slovakia-1944/README.md#a-key-used-again-419-days-later). The key to its continuation also opened a fifth telegram, an August order to withdraw a diplomatic passport.
+
+[Read the four September telegrams](slovakia-1944/5489.md) · [The August order](slovakia-1944/5488.md) · [Illustrated reading (PDF)](slovakia-1944/Bern-Stockholm-1944.pdf) · [Trace a letter](slovakia-1944/README.md#finding-the-same-ten-letters) · [Check the keys](slovakia-1944/README.md#check-the-readings)
 
 ## Leopold I to Charles II (1680)
 
@@ -102,4 +114,4 @@ Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol.
 
 Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
-The scripts [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts [decipher and re-encrypt all five Slovak telegrams](slovakia-1944/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).

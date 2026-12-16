@@ -1,0 +1,11 @@
+SHA-256	URL	observation on 16 December 2026
+3430662be834be4602494fa0e53973e4a5bf959a94523ba2941752d8a082cf35	https://api.hcportal.eu/api/cryptograms/410	MZV message No. 80263/1944 | Not solved | Cryptogram
+a35b881b0136676d36f6cee323b97c3c710bce63f11bc1cf26cea62b0762d68b	https://api.hcportal.eu/api/cryptograms/411	MZV message No. 80264/1944 | Not solved | Cryptogram
+f468d9071cbc5e8af244b1530ade0557b4c0a4371fe8a1fa97872e9eb912afc4	https://api.hcportal.eu/api/cryptograms/414	MZV message No. 80267/1944 | Not solved | Cryptogram
+12d2021e0509903fc9d977645519e83e32fb25b94bfb398c5310004fe9058590	https://api.hcportal.eu/api/cryptograms/415	MZV message No. 80268/1944 | Not solved | Cryptogram
+f55763140da408eb2bb6344b05041a84ad9412eac2786244f0606185e42a6574	https://api.hcportal.eu/api/cryptograms/393	MZV message No. 80226/1944 | Not solved | Cryptogram
+23aaf31a29d9759755c86851a16c3899d22bdba056ce2a6f8c6486124dc5ca46	https://cyphersolver.com/solve/5488.html	Listed as open, no project attempt reported
+bee4e11d15bcdfc4f2cf4710f4db6a4bd274141778ef24dcc7e07f142d84c6af	https://cyphersolver.com/solve/5489.html	Listed as open, no project attempt reported
+3a7efd3ee63d27c52390de57f894df7d75b503fc98572758135a8447847709e6	https://ai.hcportal.eu/register/?format=json	2,184 records, no matching reference in name, source or documentation
+8e01c8e0ec5cf098d21ec6f89e3d0dfea92332b95fba578b09207b29566670e2	https://api.github.com/repos/JOPPA5/hcsolve/git/trees/HEAD?recursive=1	Tree 48e850e25723f701fed87fd7fec1f8c95861aee6. No matching September directories, prior HCP 393 write-up marked unsolved
+1a20ea80b1f6b8da365a0fe60ea0b6e4d2fe07840918e13f36d08727d2342043	https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/results.json	No case number, docket number or HCP link match in result rows
