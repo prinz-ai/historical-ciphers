@@ -4,3 +4,4 @@
 # Keep the archived data byte-for-byte stable across platforms.
 desportes/data/*.json -text
 zeschau-seebach/evidence/** -text
+hussey-1932/vocabulary.txt -text linguist-generated=true
