@@ -2,7 +2,19 @@
 
 Astra and I have deciphered seven letters and two WWI radio messages, in whole or in part. The archive also includes a 1932 telegram from Moscow.
 
-[Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+
+## Hussey to Koo (1932)
+
+*prinz and GPT-6.3 Astra*
+
+On July 24, 1932, Harry Hussey cabled Wellington Koo from Moscow about the difficulty of seeing a Soviet official. Five consecutive entries give “much afraid of his political council.”
+
+Four different groups begin with `LB`. The recovered letter pairs turn `LB` into `UM`, leading to four entries in the T section of Bentley’s *Complete Phrase Code*. They mean TO, TIME(S), TO-DAY and THREE.
+
+The same private blank occurs twice where we expect a name. [Hussey’s July 23 letter points to Lev Karakhan](hussey-1932/README.md#why-karakhan). The opening and another private group near the end remain unexplained.
+
+[Read the telegram](hussey-1932/README.md) · [Illustrated reading (PDF)](hussey-1932/R29.pdf) · [All 30 groups](hussey-1932/groups.md) · [Recover the key](hussey-1932/README.md#check-the-reading)
 
 ## Zeschau to Seebach (1841–1843)
 
@@ -31,7 +43,7 @@ We have yet to decipher [the final 33 digits of the January letter and the final
 
 ## Machaín to Godoi (1878)
 
-*[Announced 17 November 2026](https://x.com/i/status/2122757694771900527) · prinz and Astra*
+*[Announced 17 November 2026](https://x.com/i/status/2122757694771900527) · prinz and GPT-6.2 Astra*
 
 On August 8, 1878, Raymundo Machaín wrote to Juan Silvano Godoi from Montevideo. He wrote *Ayer llegó* (“Yesterday … arrived”) in plain Spanish, then switched to cipher for the next six signs.
 
@@ -73,18 +85,6 @@ Astra used the keyword `TRUPPENVERSCHIEBUNG` to decipher a message intercepted o
 Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol. Astra checked [the log of HMS *Canterbury*](https://www.naval-history.net/OWShips-WW1-06-HMS_Canterbury.htm). It records the cruiser’s arrival on November 24 and confirms that an Allied squadron followed on the 26th.
 
 [How ADFGVX worked](1918-radio/README.md) · [My original posts on both messages](https://prinzai.com/history-lab/wwi-german-radio-messages/)
-
-## Hussey to Koo (1932)
-
-*prinz-ai with OpenAI Codex (GPT-6)*
-
-On July 24, 1932, Harry Hussey cabled Wellington Koo from Moscow about the difficulty of seeing a Soviet official. Five consecutive entries give “much afraid of his political council.”
-
-Four different groups begin with `LB`. The recovered letter pairs turn `LB` into `UM`, leading to four entries in the T section of Bentley’s *Complete Phrase Code*. They mean TO, TIME(S), TO-DAY and THREE.
-
-The same private blank occurs twice where we expect a name. [Hussey’s July 23 letter points to Lev Karakhan](hussey-1932/README.md#why-karakhan). The opening and another private group near the end remain unexplained.
-
-[Read the telegram](hussey-1932/README.md) · [Illustrated reading (PDF)](hussey-1932/R29.pdf) · [All 30 groups](hussey-1932/groups.md) · [Recover the key](hussey-1932/README.md#check-the-reading)
 
 ## Check the readings
 

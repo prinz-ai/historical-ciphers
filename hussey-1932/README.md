@@ -2,7 +2,7 @@
 
 **Harry Hussey to Wellington Koo · Moscow to Peiping · July 24, 1932**
 
-Reading by prinz-ai with OpenAI Codex (GPT-6)
+Reading by prinz and GPT-6.3 Astra
 
 On Sunday, July 24, Harry Hussey sent Wellington Koo fifteen ten-letter words from Moscow. The thirteenth word, `DAJEFTNLRZ`, tells us when he expected a reply. His letter key changes the first half, `DAJEF`, into `ITWOR`. One line on [page 111 of Bentley’s *Complete Phrase Code*](https://archive.org/download/CompletePhraseCode1921/CompletePhraseCode1921.pdf#page=132) gives the entire date, **25th July**.
 

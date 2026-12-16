@@ -1,6 +1,6 @@
 # Raymundo Machaín to Juan Silvano Godoi
 
-**Montevideo, 8 August 1878** · **prinz and Astra** · [Announced 17 November 2026](https://x.com/i/status/2122757694771900527)
+**Montevideo, 8 August 1878** · **prinz and GPT-6.2 Astra** · [Announced 17 November 2026](https://x.com/i/status/2122757694771900527)
 
 Three enciphered letters to the Paraguayan politician Juan Silvano Godoi appear together in [Daniel Bourdeau’s catalogue](https://cyphersolver.com/solve/1423.html). The two later correspondents used numbers. Machaín used letters.
 
