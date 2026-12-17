@@ -2,7 +2,7 @@
 
 This repository brings together historical letters, telegrams, and radio intercepts deciphered with AI assistance, in whole or in part.
 
-[The future Clement VII](clement-1522/README.md) · [Moscow and Berlin](moscow-berlin-1921/README.md) · [Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[The future Clement VII](clement-1522/README.md) · [Moscow and Berlin](moscow-berlin-1921/README.md) · [Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings)
 
 ## The future Clement VII and the Duke of Urbino (1522)
 
