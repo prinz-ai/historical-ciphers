@@ -12,3 +12,6 @@ leopold-1680/results/** -text linguist-generated=true
 leopold-1680/results/*.tsv whitespace=-blank-at-eol
 leopold-1680/Leopold-1680.html -text linguist-generated=true
 leopold-1680/sources/*.jpg binary
+
+# Empty last columns in the sign and measurement tables are intentional.
+clement-1522/*.tsv whitespace=-blank-at-eol
