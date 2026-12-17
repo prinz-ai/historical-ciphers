@@ -18,7 +18,7 @@ We have strong or probable readings for **351 of 368 words and fragments in ciph
 
 ## Moscow and Berlin (1921)
 
-*[Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/349f51aaf7eaa90f2d5c1c877c0217e181db9392) · With OpenAI Codex*
+*[Published here 16 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/349f51aaf7eaa90f2d5c1c877c0217e181db9392) · prinz and GPT-6.3 Astra*
 
 On 2 November, Berlin asked whether Waldeck could travel to Moscow. Nine days later, Moscow appears to have replied, “Send Waldeck to Moscow urgently.” Two different keys give the same surname, **ВАЛЬДЕКА**. [The question](moscow-berlin-1921/1225.md) and [the reply](moscow-berlin-1921/9305-s.md) leave his identity open.
 
