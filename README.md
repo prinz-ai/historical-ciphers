@@ -1,8 +1,20 @@
 # Historical ciphers
 
-Astra and I have deciphered eight letters and two WWI radio messages, in whole or in part. The archive also includes 19 telegrams between Moscow and Berlin from 1921 and a 1932 telegram from Moscow.
+Astra and I have deciphered nine letters and two WWI radio messages, in whole or in part. The archive also includes 19 telegrams between Moscow and Berlin from 1921 and a 1932 telegram from Moscow.
 
-[Moscow and Berlin](moscow-berlin-1921/README.md) · [Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+[The future Clement VII](clement-1522/README.md) · [Moscow and Berlin](moscow-berlin-1921/README.md) · [Leopold I to Charles II](leopold-1680/README.md) · [Hussey to Koo](hussey-1932/README.md) · [Zeschau to Seebach](zeschau-seebach/README.md) · [Machaín to Godoi](machain/README.md) · [The Desportes letters](desportes/README.md) · [German radio intercepts](1918-radio/README.md) · [Check the readings](#check-the-readings) · [My History Lab](https://prinzai.com/history-lab/)
+
+## The future Clement VII and the Duke of Urbino (1522)
+
+*[Published here 17 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/fc7b22b3422c77abd3fdf0fb0a09b66606a99fc2) · prinz and GPT-6.3 Astra*
+
+On May 14, 1522, Cardinal Giulio de’ Medici wrote from Florence about an offer from Ascanio Colonna’s envoy. The envoy wanted the answer in writing. Giulio refused. He would get word to Ascanio another way.
+
+Eight signs on [the back of the letter](clement-1522/lines.md#v3) give `I N S C RI P TI S`, *in scriptis*, “in writing.” In cipher, the future Pope Clement VII tells his correspondent why he could not accept the proposal. It would mean betraying the Duke of Urbino.
+
+We have strong or probable readings for **351 of 368 words and fragments in cipher**. Eleven are tentative and [six remain open](clement-1522/README.md#what-remains-open). We still don’t know who received the letter.
+
+[Read the letter in Italian and English](clement-1522/Reading.md) · [Printable edition (PDF)](clement-1522/Clement-1522.pdf) · [All 38 lines](clement-1522/lines.md) · [How the cipher worked](clement-1522/method.md)
 
 ## Moscow and Berlin (1921)
 
@@ -112,4 +124,4 @@ Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol.
 
 Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
-The scripts [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
