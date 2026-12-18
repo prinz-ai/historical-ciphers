@@ -1,0 +1,359 @@
+figure	target_value	comparison_value	basis	comparison_ids
+1	i	i	both	AA01 AG02 B15 B18 C01 C05 C09 E03 N04 Y04
+5	s	s	both	A05 A06 A08 B05 B13 B16 B17 BH01 BR01 C09 C13 C14 C15 D02 Q05 R01
+8	st	st	both	AB01 AG02 D04
+11	pui	pui	both	A06
+12	oit	oit	both	AG01 AZ01 B03 BE01 C05 D02 L02 U07
+13	luy	luy	both	BL01 M01 R02
+15	est	est	both	A03 B03 B15 B16 J04 U03 U07
+17	de	de	both	AG01 AI02 AQ02 AS01 AU01 B01 B04 B06 B17 BL01 BP03 C03 C11 C15 D12 D13 E04 E05 F06 L02 O05 O09 P01 P03 Q05
+18	au	au	both	A02 B02 B07 BC01 BE01 C07 D05 D16 E05 F01 G01 H01 N04 P03 Y03 Z09
+19	je	je	both	AB01
+20	ment	ment	both	A04 AS01 B03 B18 C02 D10 P01 S02
+21	ou	ou	both	A14 C11 X01
+22	tion	tion	both	A12 AA02
+25	25	recu	different use	BF01 Z01
+27	ve	ve	both	AW01 C14
+29	au	au	both	A06 BR01 L07 Y01
+30	cette	cette	both	E04 P01
+31		u	comparisons only	AM01 B02 B08 B13 BQ01 BQ02 C05 C09 C14 E07
+34	a	a	both	AE01 AG03 AJ01 AY01 B03 B12 B17 B18 BL01 BQ03 C01 C05 C10 D09 D16 D19 E03 J01 K01 P04 Z08
+35	affaire	affaire	both	D12 E05
+37	empesche	empesche	both	J02
+38	r	r	both	A10 AD01 AN01 AO01 AZ01 B08 B10 B19 BL01 BP03 C03 C05 C10 D02 D09 D13 E01 E03 E04 F05 G02 J02 R02 U07
+41	te	te	both	A02 A10 A11 AJ01 AY01 B01 B12 B13 B18 C01 C05 C13 J05 V02
+42	que	que	both	A02 A04 AI01 AL01 B08 B16 B17 BH01 C03 C09 F01 J04 P01 U03 Z06
+43	ordinaire	ordinaire	both	AX01 BH01
+45		trouve	comparisons only	D13
+46	reponse	reponse	both	A03
+47	plus	plus	both	BD01 U07
+48		moins	comparisons only	J01 X01 X02
+49	il	il	both	B05 BF01 C05 C11 Q06
+50	de	de	both	G02 L04 N07 Q06 Y03 Z07
+51		ble	comparisons only	C08
+52	ce	ce	both	A02 A10 AB02 AG01 AG02 B04 B07 B13 B16 B17 BP02 C05 C14 D10 E04 J07 N08
+53	dans	dans	both	A06 AL01 U05 V02
+55	e	e	both	A14 AB01 AD01 AJ01 AS01 B01 B03 B12 BB01 BP03 C01 C02 C10 C11 D05 D18 N07 S02 Y04 Z03 Z07
+57	fort	fort	both	S02 X02 Y04
+58	sui	sui	both	A02
+59	oient	oient	both	AL01
+62	quelle	quelle	both	B03 B04 C14
+64		oit	comparisons only	B16 N07
+65	pe	pe	both	C01 C13 C14 E03 E07 U02 Z08
+67		cro	comparisons only	G02
+68	escrit	escrit	both	AY01
+69	conjoncture	conjoncture	both	E04
+72	be	be	both	BL01 D16
+74	ha	ha	both	B01 C01 C05 E03 P03
+75	est	est	both	BE01 G01 L02
+77	vous	vous	both	B17 K01
+79	te	te	both	L07
+82	re	re	both	A08 AA01 AA02 AM01 AN01 AS01 AX01 AY01 B02 B06 B17 BF01 BH01 C01 D10 E01 E04 J02 J05 N04 O05 R01 Y03
+83	pu	pu	both	D04
+88		ce	comparisons only	AK01 AX01 N04 U07
+91	pa	pa	both	AB02 AR01 C11 K03
+94	-	-	both	A09 AI01 C02 D13 X01 X02 Y03 Z03
+95	sur	sur	both	A10 B07 BL01 D16 N04
+98	roient	roient	both	AP01
+99	pre	pre	both	A10 B17 R05
+100	paix	paix	both	AZ01 D10 J02 P04 S06
+101	ainsy	ainsy	both	BC01 U03
+102	cependant	cependant	both	O06
+103		angleterre	comparisons only	B08 B18
+106	gre	gre	both	S04
+107	la	la	both	A05 AC01 AX01 B01 B05 B19 BB01 C13 D10 D13 F06 H01 J02 L07 N04 P03 U01 Z03 Z06
+108	pas	pas	both	A05 B05 B08 BP02 BQ01 D10 P04 U03 W01
+109	et	et	both	G02 L08 X04
+110	se	se	both	A06 AZ01 B05 C05 C08 C09 D02 D09 F05 P04 U03 Y02 Z08
+111	d	d	both	A06 AG01 AN01 AU01 B01 B03 B08 B10 B16 BJ01 C15 D05 D18 G02 L08 R01 R05 Z07
+113	age	age	both	G02 L03 W01
+115	effet	effet	both	E07
+116	ge	ge	both	C10 F06
+117		gu	comparisons only	C01 E03
+118	t	t	both	AT01 B02 B07 BQ01 BQ02 C01 C14 D09 E04 E07 K01 N04 Q06 U02 V02
+121	service	service	both	C07
+122	un	un	both	AE01 AU01 B01 B03 B15 BF01 J01 S06
+125	zele	zele	both	AI02
+126	tu	tu	both	G01 Z07
+127	que	que	both	A02 A06 A10 A11 AA02 AV01 AZ01 B07 B15 B16 B17 BP02 C05
+129	trop	trop	both	G01
+130	ve	ve	both	AL01
+131	roy	roy	both	AQ02 C03
+133	c	c	both	A06 AA02 AC01 AY01 B10 B13 B15 B16 D09 J05 R01 U03
+135	e	e	both	B01 E03 J02 L02 P03
+138	le	le	both	A08 AF01 AI01 AS01 B06 B13 BQ01 C08 C10 C11 C14 D07 E03 G01 J04 L02 L07 Z01
+139	o		intercept only	
+144	ont	ont	both	C02 C08 C14 Q06
+145	me	me	both	B18 C02
+149	re	re	both	A06 AS01 BN01 G01 L07 R01 R05 V02 Z08
+150	ple	ple	both	AE01
+151	ment	ment	both	L02
+155	fe	fe	both	AX01 N04
+160	petkum	petkum	both	F01 K01
+161	a	a	both	A10 A12 AB01 AP01 BF01 BN01 BQ02 E04 H01 L02 W04 Y02 Z07
+165	pas	pas	both	G02
+167	vous	vous	both	L07 M02 Z08
+169	-	-	both	A09 AI01 C02 C09 D13 G01
+172		nous	comparisons only	A02 A04 A06 A09 A11 AT01 AY01 B03 B07 B16 BB01 BC01 BP01 BR01 D09 F05 G02 J01 J04 M02 P01 P03 P04 Q06
+175	la	la	both	AJ01 V02
+176	les	les	both	A08 B08 C04 C09 C10 D18 R05 X02
+179	ennemis	ennemis	both	M02
+180	con	con	both	AQ01 AX01 B04 E04 S02
+184		general	comparisons only	H01 N07
+187	utilite	utilite	both	L03
+189	tr	tr	both	C02
+190	quil	quil	both	AC01 AG01 AK01 AL01 BP01 BP02 BQ02 C02 C04 C08 D04 G02 J07 L02 W01 Z08
+192	estre	estre	both	N07
+195	avis	avis	both	P03
+198	eu	eu	both	B16 D07 E01
+199		lahaye	comparisons only	BN01 W04
+200		vm	comparisons only	AV01 AZ01 B16 D13 O06 O09
+201	e	e	both	R01
+202	cre	cre	both	AT01
+203	dont	dont	both	B01 BB01
+205	r	r	both	A11 AG01 AG03 B13 D10 G01 Z07
+207	l	l	both	A10 A12 AU01 AY01 B02 B05 C10 E03 G01 J02 J04 S04 U02 W01 X04
+208		sa	comparisons only	A03 U03
+209		voir	comparisons only	B16 BI01
+213	sent	sent	both	AS01 S02
+216		so	comparisons only	C05
+219	en	en	both	A10 AB02 AK01 AZ01 B05 B10 B17 BK01 C08 K03 P01 Y03
+222	ent	ent	both	B04
+224	lo	lo	both	Y04
+231	ro	ro	both	AV01 B13 Y01
+232		pi	comparisons only	A10 BB01
+234	hollande	hollande	both	A06 A14
+235		execu	comparisons only	A12
+236	de	de	both	A10 BQ03 G01 L07 W01 Y03
+239	tres	hollande	different use	BP03
+242		venir	comparisons only	L02
+243	par	par	both	A02 AT01 AY01 B04 C04 C08 D07 Z03
+246	fo	fo	both	L04
+247		dans	comparisons only	C14
+250	ne	ne	both	A06 A11
+255	particulier	particulier	both	BK01 S06
+258	fer	fer	both	P04
+264		cu	comparisons only	A06 D09
+269	ne	ne	both	A04 A08 AL01 B05 B07 C03 D13 E01 E07 G02 J01 K03 P04 U07 Y02
+271	ver	ver	both	G04
+274	f	f	both	B06 N04
+275		k	comparisons only	C03 D13
+276	z	z	both	L07
+281	celuy	celuy	both	U05
+285		assur	comparisons only	B03
+286	entre	entre	both	E01
+287		garan	comparisons only	A14
+288	les	les	both	BR01 D18
+289	offre	offre	both	AU01
+290	propos	propos	both	A10 L02 Y02
+292	ter	ter	both	J02 Z08
+293	raison	raison	both	D07
+295		ur	comparisons only	BN01
+296	pro	pro	both	C13
+298		mieux	comparisons only	C11
+299	france		intercept only	
+306		yo	comparisons only	G02
+309		g	comparisons only	A08 E01 K03
+310	y	y	both	AF01 AV01 B01 C11 D19 L08 P03
+311	se	se	both	A05 D09 D13
+316	ex	ex	both	B06 B12 C02
+317	p	p	both	A11 AF01 AS01 B13 B17
+319	certain	certain	both	A04
+322	encore	encore	both	Z08
+324		leur	comparisons only	A12 AA01 B06 B07 BQ03 C01 Q05
+328		temps	comparisons only	G02
+331	trouble	trouble	both	B12
+335	aussy	aussy	both	B10 U07 V02
+336		bo	comparisons only	BQ01 BQ02 BQ03 BQ04
+338		na	comparisons only	B02
+342	quon	quon	both	C14 J01
+343	tez	tez	both	AJ01
+348	va	va	both	E03
+352	vo	vo	both	B02 C09
+355	mes	mes	both	B05
+357	fle	fle	both	AA02
+358		do	comparisons only	B08 B13
+362		il	comparisons only	V02
+363	plus	plus	both	BE01 Y02
+370	rs	rs	both	AC01
+375		na	comparisons only	G01
+377	faire	faire	both	AD01 AV01 B06 B10 BI01 BP03 D07 E07 L02 L03 U01 W01
+382	roit	roit	both	H01 W01 Y02 Z08
+383	uv	veu	different use	BR01
+385	m	m	both	A11 AA01 AE01 B18 C08 D02 K03
+386	u	u	both	AM01 G04 N07
+389	is	is	both	Z09
+390	peu	peu	both	AV01 AW01
+391	ses	ses	both	E05 Z06
+392	vois		intercept only	
+395	vr	vr	both	D19
+402	i	i	both	A02 A05 A10 AC01 AJ01 B05 B06 C04 D02
+403	a	a	both	BQ04 R05
+404	ac	ac	both	J05
+407	cru	cru	both	BC01 L02
+410	donne	donne	both	J01 Z07
+411	s	s	both	B01 C09 C11 F05 L04 U05
+415	pays	pays	both	AK01
+416	si	si	both	A08 AC01 AM01 AT01 D02 D10 D18 M04 Q05 R01 Z03
+417	vostre	vostre	both	AB01 AT01
+423	sieur	sieur	both	B05 D16
+431	ns	ns	both	B08 C10 G02
+432	premier	premier	both	M04
+434		londres	comparisons only	B12
+435	-	-	both	A09 C09
+437	ta	ta	both	B10 D02
+441	ger	ger	both	L08
+444	guerre	guerre	both	B19 U01 Z06
+446		ons	comparisons only	A02 A11 B06 B07 B10 BB01 BC01 BR01 M02 N04 P03
+448	ti	ti	both	A14 AB02 AR01 B04 U02
+451	n	n	both	AJ01 AL01 AX01 B17 BL01 C01 C03 C04 C10 C14 D10 D13 D16 D18 E03 E04 E07 F06 N04 P01 R05
+454		cri	comparisons only	B01
+455	e	e	both	Y04
+463	neutralite	neutralite	both	Z03
+464	pendant	pendant	both	AZ01
+466		su	comparisons only	AF01 D05 D18 M02
+468	us	us	both	L03 W01
+470		elle	comparisons only	D02
+473	ko		intercept only	
+474	ent	ent	both	A12 AW01 B05 BF01 C09 V02
+476	sont	sont	both	AI02 AJ01 C11 P01
+483		lu	comparisons only	B02 C09
+485		gri	comparisons only	G02
+486	em	em	both	F05
+491	at	at	both	BJ01
+492	confirme		intercept only	
+493	er	er	both	AF01
+494	esper	esper	both	AN01 AO01
+495	et	et	both	A04 A08 AX01 B07 B08 BI01 BQ02 C01 C10 D18 J02 O09 P01
+497	mo	mo	both	D02 O05 X04
+498		he	comparisons only	B10
+502	mais	mais	both	AE01 B02 D10
+506		jo	comparisons only	C04
+508	pli	pli	both	BH01 BP02 M02
+509	rent	rent	both	BP01 BP02
+510		troupes	comparisons only	C04 C14 Z06
+512	vi	vi	both	C11 D09
+516	veu	veu	both	A02
+519		ni	comparisons only	L04
+521	ba	ba	both	F05
+523	croi	croi	both	A11 B05 B17
+525		faut	comparisons only	B05
+526	bon	bon	both	C15 E07 L07
+528	ca	ca	both	B16 K03 L04
+534		no	comparisons only	B08 B19 C09
+537		douay	comparisons only	O09
+539	d	d	both	B08 B18 D07
+540	s	s	both	A06 D07 D12 E05
+543	go	go	both	AM01
+546	ces	ces	both	B05
+548	comme	comme	both	AE01
+550	comte	comte	both	Y03 Z01
+551	engage	engage	both	AG03 AP01
+552	gue	gue	both	AH01
+553	lettre	lettre	both	B01 F06 W01
+554	envoy	envoy	both	BB01 W04
+556	lors	lors	both	AC01 BF01
+559	to	to	both	B08 BN01
+564	rien	rien	both	Y03
+566	pri	pri	both	N08
+568		monsieur	comparisons only	L04
+571	insinu	insinu	both	AD01 BP03
+572	in	in	both	X04 Z07
+576	fait	fait	both	AO01 AY01 C13 J07 S02
+581	co	co	both	A11 AA01 BB01 C01 E03 Q05
+583	chi		intercept only	
+584	cha	cha	both	F06 L08
+585	des	des	both	A14 AG03 B12 BN01 C01 C07 H01 P01 R02 U05 Y04
+591		ef	comparisons only	X02
+594	it	it	both	G01
+597		t	comparisons only	G04
+599	valenciennes	valenciennes	both	O09
+604	avant	avant	both	G02
+605	autre	autre	both	A06 C10
+609		ex	comparisons only	BP02
+616	on	on	both	A04 B02 B03 Q05
+619		quelque	comparisons only	A06 AQ01 L03
+622	je	je	both	V02
+623	mesme	mesme	both	B04 B08
+624	ministre	ministre	both	D05
+625	im	im	both	AB02
+630	pla	pla	both	AA01 AU01
+634	ru	ru	both	P01
+635		po	comparisons only	G01
+637	pe	pe	both	AG01
+638	fi	fi	both	AQ01 AS01 U02
+639	da	da	both	C01 C03 C09 D13 D18
+642		ville	comparisons only	A06
+644	jay		intercept only	
+647	s	s	both	AP01 U02
+648	ser	ser	both	C11
+650	negociation	negociation	both	P01
+653		nostre	comparisons only	AR01 B10 Q06 W01 Z09
+655		soit	comparisons only	A08
+657	soit	soit	both	G02
+658	nouvelle	nouvelle	both	B08 D12
+660	present	present	both	L02
+661	sion	sion	both	A06
+665	cer	cer	both	AU01
+667	ance	ance	both	AQ01 AR01
+672		li	comparisons only	AY01 D02
+673		oblig	comparisons only	A12
+674	laisse	laisse	both	U07
+677	sujet	sujet	both	Y01
+678	qui	qui	both	A12 AJ01 AP01 C09 F05 Z07
+681	main	main	both	D12
+682		ho	comparisons only	A06
+683	estat	estat	both	H01
+686	cour	cour	both	D13 H01
+694		nos	comparisons only	M02
+695	point	point	both	A10 A11 B02 Y02
+697	pour	pour	both	AA01 AD01 BP03 J02 L03 M01 R02 U07
+698	le	le	both	M04 X02 X04
+699		preliminaires	comparisons only	A08 AE01
+701	tra	tra	both	C10 E03 G01
+705	ra	ra	both	A05 C01 C14 F01 F05
+707		traite	comparisons only	C08 D10
+711	ju	ju	both	AG02
+713	du	du	both	AV01 B08 B13 B19 J06 S02 X01 Y01
+715	beaucoup	beaucoup	both	BD01 Z07
+716	bien	bien	both	E05 J06
+722		ten	comparisons only	BJ01
+723	qu	qu	both	B12 E07
+729	evenement	evenement	both	X02
+733	avec	avec	both	AB02 D13
+734	consider		intercept only	
+735	avoir	avoir	both	C15
+737	courrier	courrier	both	Q06
+738	di	di	both	A06 AT01 AY01 B02 B07 B18 BK01 BP01 J05 N04 Q06 Y03
+741	grand	grand	both	J04
+742	eur	eur	both	B02
+743	mande	mande	both	BL01 R02
+744	homme	homme	both	B03
+747	icy		intercept only	
+749	danemark	danemark	both	AQ02
+751	dre	dre	both	B17 BJ01 C04 E04 X02 X04
+755	ci	ci	both	A10 AK01 B12 B15 J02
+758		ri	comparisons only	A10 AH01 AM01 C13 K01 L04 R01
+759		ois	comparisons only	C01 D05 D18
+762		marlborough	comparisons only	G01
+774	mi	mi	both	B16 Q05
+780	r	r	both	AH01 O05
+785		ai	comparisons only	G02
+787	esc	esc	both	K01
+788	m	m	both	Q05
+790	z	z	both	BN01
+791	ma	ma	both	A10 AB01 C03 C10 D13 J04 S04 X04
+792		eur	comparisons only	X04
+795	assez	assez	both	J05
+796	gne	gne	both	Y04 Z03
+800	ut	ut	both	BQ03 BQ04
+804	et	et	both	Z06
+805		seul	comparisons only	B03
+810	sous	sous	both	D12
+816	publi	publi	both	J06
+819	y	y	both	Y01
+821	n	n	both	L08 N08 Y03
+822	l	l	both	G02
+823	pour	pour	both	AQ02 B19 D09 E03 W01 X01
+831		depute	comparisons only	BN01 U05
+835		etatsgeneraux	comparisons only	C07

@@ -1,0 +1,124 @@
+{
+  "target": "geertruidenberg",
+  "document": "R8755",
+  "scripts": "https://github.com/dbourdeau/cyphersolver/tree/bbfec9e685c464403ccc248a5cb5f0c548d02a99",
+  "scope": "Local checks on the passage in figures only. These results are not a ruling by the project.",
+  "validation_input": "evidence/validation.tsv",
+  "key_check": {
+    "file": "evidence/key.json",
+    "exact": 690,
+    "i/y": 0,
+    "marked": 0,
+    "inflected": 0,
+    "differs": 0,
+    "no value": 0,
+    "not in key": 0,
+    "compared": 690,
+    "key_match": 1.0,
+    "differs_share": 0.0,
+    "differs_by_sign": []
+  },
+  "transcription": {
+    "file": "source/torcy_groups.txt",
+    "transcription_tokens": 690,
+    "submitted_tokens": 690,
+    "matched": 690,
+    "share_of_transcription": 1.0
+  },
+  "sentence_check": {
+    "script": "docs/_check_reading.py",
+    "input": "evidence/marked-fr.txt",
+    "translation": "evidence/marked-en.txt",
+    "segments": 40,
+    "clean": 36,
+    "share": 0.9
+  },
+  "word_check": {
+    "script": "research/reading_audit/v10_relabel.py",
+    "function": "measure_text",
+    "input": "evidence/marked-fr.txt",
+    "words": 398,
+    "holes": 57,
+    "doubtful": 0,
+    "share": 0.875,
+    "split": "not split",
+    "marks": [],
+    "quoted": false
+  },
+  "method": {
+    "script": "docs/_validate.py",
+    "function": "validate",
+    "seed": 1,
+    "quick": false,
+    "model": "fr-modern",
+    "corpus": "lang/corpora/fr-gutenberg.txt",
+    "corpus_sha256": "059ef5f4ff4355178426f64c342b724188ffe7f53cccb472c038d7391d11b9bf",
+    "control": "Negative control uses control=True. The script fits a new key to shuffled figures."
+  },
+  "fixed": {
+    "date": "2026-12-18",
+    "model": "fr-modern",
+    "file": "validation.tsv",
+    "tokens": 690,
+    "unread": 0,
+    "types": 285,
+    "tokens_per_type": 2.42,
+    "letters": 2021,
+    "polyphony": 0.0,
+    "score": -2.027,
+    "claimed_score": -2.027,
+    "nulls": {
+      "random keys": {
+        "n": 200,
+        "mean": -2.884,
+        "sd": 0.063,
+        "max": -2.686,
+        "z": 13.5,
+        "p": 0.005
+      },
+      "shuffled refit": {
+        "n": 6,
+        "mean": -2.099,
+        "sd": 0.008,
+        "max": -2.09,
+        "z": 8.6,
+        "p": 0.1429
+      }
+    },
+    "power": -2.066,
+    "verdict": "pass"
+  },
+  "negative_control": {
+    "date": "2026-12-18",
+    "model": "fr-modern",
+    "file": "validation.tsv",
+    "tokens": 690,
+    "unread": 0,
+    "types": 285,
+    "tokens_per_type": 2.42,
+    "letters": 2021,
+    "polyphony": 0.0,
+    "score": -2.097,
+    "claimed_score": -2.097,
+    "nulls": {
+      "random keys": {
+        "n": 200,
+        "mean": -2.899,
+        "sd": 0.056,
+        "max": -2.744,
+        "z": 14.3,
+        "p": 0.005
+      },
+      "shuffled refit": {
+        "n": 6,
+        "mean": -2.101,
+        "sd": 0.014,
+        "max": -2.08,
+        "z": 0.3,
+        "p": 0.5714
+      }
+    },
+    "power": -2.081,
+    "verdict": "underdetermined"
+  }
+}

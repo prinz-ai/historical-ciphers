@@ -1,0 +1,15 @@
+# Torcy, 3 April 1710. R8755. Translation of the passage in figures.
+# [x] marks the corresponding word or phrase. French endings can disappear,
+# combine or move in English. The French and words.tsv govern the exact locations.
+
+Several [letters] from private individuals speak of peace in the same terms as the letter dated 25 March that you [sent]. I [think] those who favour peace will get more of a hearing once it is clear in Holland that preparations for the campaign [really] are under way [here] and that the outcome [could] go either way. There is [food for thought] when one sees on one side [generous] [offers] and certain advantages, and on the other much uncertainty and a complete [reversal] if the [course] [of] the war fails [to meet] our enemies’ [hopes].
+
+You point out, gentlemen, and with good reason, how useful it would be to the King’s service to have [ministers] of sufficient standing in [Stockholm] and [Copenhagen] just now to take advantage of [circumstances] that could [certainly] be put to good use. I [think] one of the greater [misfortunes] of this war is that we are in no position to [send] those [ministers] and have them work to good effect.
+
+Abensur carries too little [weight] for you to use him as you had intended. His [overtures] would have achieved nothing. You will have seen from the letter your courier will by now have delivered that it would have been unwise to give the King of Denmark [just] cause for [complaint]. [The] King therefore very much [approved], [gentlemen], of your [sound] reasons [for abandoning] your [first] [idea]. Abensur is full of zeal, but his affairs are in a [very] bad way, and a man [in need] who [receives] no help finds it very hard to supply good intelligence.
+
+[Writers] in Holland turn out a great many bad [pieces] that circulate under various [titles] despite the peace negotiations. These writings still make an [impression] in [France], [perhaps] even more so than abroad. [I have] held back [a] reply to one of [them], [although] it has already been printed. [I thought] that while you were negotiating, nothing should be [put] before the public that might disrupt your work. I am [sending] you the reply nevertheless. If you judge, [gentlemen], that it contains nothing that [might] [put you in difficulty], we shall let it circulate.
+
+[I still have] [another] reply in my [hands], this one to the letter addressed to ‘Milord’ that you sent me from Valenciennes. I [shall send] you this reply [by] the next regular post or by the first courier.
+
+Petkum will have told you that [the] King [of] Denmark had accepted the neutrality proposed to him by the [Dutch] for [Scania]. I still [see] no [confirmation] of that report.

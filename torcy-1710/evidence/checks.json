@@ -1,0 +1,93 @@
+{
+  "positions": 690,
+  "distinct": 285,
+  "spans": 418,
+  "figures_sha256": "a23d73c11d85aa80ada06d9c34df99759f3d856e91fafea9fac148c91149a094",
+  "comparisons": 168,
+  "comparison_groups": 1261,
+  "comparison_scans": 38,
+  "supported_values": 273,
+  "supported_positions": 676,
+  "supported_pct": 97.97,
+  "further_values": [
+    25,
+    139,
+    239,
+    299,
+    383,
+    392,
+    473,
+    492,
+    583,
+    644,
+    734,
+    747
+  ],
+  "further_positions": 14,
+  "fillers": [
+    2,
+    443,
+    478,
+    479
+  ],
+  "alternative_positions": [
+    148,
+    202,
+    348,
+    356,
+    371,
+    414,
+    525,
+    551,
+    578,
+    640
+  ],
+  "nonconflict_parallel_positions": 662,
+  "conflict_notes": 10,
+  "minute_length": 2061,
+  "fixed_length": 2026,
+  "fixed_edits": 107,
+  "fixed_similarity_pct": 94.81,
+  "parallels_length": 1988,
+  "parallels_edits": 159,
+  "parallels_similarity_pct": 92.29,
+  "trial": {
+    "lines": 9,
+    "first_key": 95,
+    "first_wider": 108,
+    "reviewed_key": 94,
+    "reviewed_wider": 108,
+    "positions": 118,
+    "changed_readings": [
+      [
+        2,
+        10,
+        "203",
+        "207"
+      ],
+      [
+        4,
+        2,
+        "49",
+        "99"
+      ],
+      [
+        5,
+        6,
+        "678",
+        "673"
+      ]
+    ]
+  },
+  "vocabulary": {
+    "total": 358,
+    "comparisons": 349,
+    "comparison_only": 73,
+    "target_only": 9,
+    "different_use": [
+      25,
+      239,
+      383
+    ]
+  }
+}
