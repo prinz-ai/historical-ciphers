@@ -23,3 +23,7 @@ hellen-1756/Hellen-1756.html linguist-generated=true
 # Torcy tables have empty final fields. The offline reader contains the scans.
 torcy-1710/evidence/*.tsv whitespace=-blank-at-eol
 torcy-1710/Torcy-1710.html -text linguist-generated=true
+
+# The Pauncefote table retains empty final fields for groups without warnings.
+pauncefote-1890/four-digits.tsv whitespace=-blank-at-eol
+pauncefote-1890/Read-the-telegram.html -text linguist-generated=true

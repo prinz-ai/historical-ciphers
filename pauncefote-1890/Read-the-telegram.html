@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="prinz and GPT-6.3 Astra"><meta name="referrer" content="no-referrer"><title>Pauncefote to Stanley · A telegram in two readings</title>
+<style>
+:root{--ink:#102d3b;--teal:#006864;--light:#dff0eb;--shade:#eff4f4;--line:#c9d7d9;--grey:#485e68;--paper:#fffefa;--gold:#874817;--warm:#f6ead9;--dark:#062d3a;--serif:Georgia,Charter,'Liberation Serif',serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box} html{color:var(--ink);background:var(--paper);font:16px/1.57 system-ui,sans-serif}body{margin:0}p{margin:.45em 0 .75em}a{color:var(--teal);text-decoration:underline;text-underline-offset:.22em;text-decoration-color:#77a4a1;text-decoration-thickness:1px}
+a:hover{text-decoration-color:currentColor}button,select{font:inherit;color:inherit;cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b95e23;outline-offset:3px}
+main,header,footer{width:min(1152px,91%);margin:auto} header{display:flex;justify-content:space-between;align-items:center;gap:1em;padding:21px 0 17px;border-bottom:1px solid var(--line)}
+.kicker, header, h3,.mark, .info{font-size:.745rem;letter-spacing:.09em;font-weight:730;text-transform:uppercase}
+.kicker, h3{color:var(--teal)}header span:first-child:before{content:"";display:inline-block;background:var(--teal);width:28px;height:5px;vertical-align:middle;margin-right:12px}
+header span:last-child{text-transform:none;letter-spacing:.02em;color:var(--grey);font-weight:600;text-align:right}
+h1,h2,.meaning{font:normal clamp(2.5rem,4.6vw,4.15rem)/1.04 var(--serif);letter-spacing:-.038em;margin:.28em 0 .27em} h2{font-size:clamp(1.9rem,3vw,2.55rem);letter-spacing:-.026em}h3{margin:0 0 .7em}
+.lead{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6.5%;padding:37px 0}
+.lead p{max-width:31em;color:var(--grey);font-size:1rem;line-height:1.55}.kicker{margin-bottom:.8em}
+blockquote{margin:.44em 0 .85em;font:normal clamp(1.23rem,2vw,1.55rem)/1.37 var(--serif);letter-spacing:-.008em}
+.quotes{border-left:2px solid var(--teal);padding:4px 0 4px 26px}.links{font-size:.86rem;display:flex;flex-wrap:wrap;gap:.45em 1.15em}
+section{padding:30px 0;border-top:1px solid var(--line)}.topline{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.68rem 1rem;margin-bottom:15px}
+.topline h2{margin:.15em 0}.sub{font-size:.91rem;color:var(--grey);margin:0 0 17px}.bars{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap}.toolbar{display:flex;gap:2px;padding:3px;background:var(--shade);border:1px solid var(--line);border-radius:7px}
+.toolbar button{border:none;border-radius:4px;background:none;padding:7px 13px;font-weight:630;font-size:.875rem}
+.toolbar button[aria-pressed=true]{background:var(--dark);color:white}.toolbar button:hover:not([aria-pressed=true]){background:#dbe5e9}
+select{border:1px solid #94aeb0;border-radius:5px;background:white;padding:7px 9px;font-size:.87rem}.choice{font-size:.85rem;display:flex;gap:.55em;align-items:center;font-weight:630}
+.layout{display:grid;grid-template-columns:1.53fr 1fr;gap:28px;align-items:start}
+#digits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px} #digits button{display:flex;align-items:center;justify-content:center;position:relative;border:1px solid transparent;border-radius:4px;font:600 clamp(1rem,1.4vw,1.15rem) var(--mono);padding:18px 0 8px;color:var(--ink);background:var(--shade);min-height:51px}
+#digits .rank{position:absolute;font:.61rem system-ui,sans-serif;top:3px;left:6px;opacity:.77;font-weight:600}
+#digits .supported{background:var(--teal);color:white}#digits .inferred{background:var(--light);border:1px dashed var(--teal);color:#004e49}#digits .unknown{background:var(--warm);color:var(--gold)}
+#digits button[aria-pressed=true]{outline:2px solid var(--dark);outline-offset:1px}
+#digits button:hover{box-shadow:0 3px 8px #102d3b24;border-color:var(--dark)}#digits button.amber[aria-pressed=true]{outline-color:var(--gold)}
+.detail{background:#f2f5f4;border-radius:3px;border-top:3px solid var(--teal);padding:18px 22px 19px;min-height:287px}
+.mark{color:var(--grey);font-size:.72rem;display:flex;gap:.5em 1.25em;flex-wrap:wrap;justify-content:space-between}.meaning{font-size:1.84rem;margin-top:.49em}.meaning code{color:var(--teal);font:600 1.39rem var(--mono);display:inline-block;margin-right:.23em}.detail p{font-size:.94rem;}
+.detail .footnote{font-size:.82rem;color:var(--grey);line-height:1.52;padding-top:9px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.hint{font-size:.84rem;color:var(--grey);margin-top:.92em}.legend{display:flex;flex-wrap:wrap;gap:.35em 1.35em;margin:17px 0 5px;font-size:.79rem;color:var(--grey)}
+.legend span:before{display:inline-block;content:"";height:11px;width:11px;margin-right:7px;background:var(--shade);border-radius:2px;border:1px solid var(--line);vertical-align:-1px}.legend span.s:before{background:var(--teal)}.legend span.a:before{background:var(--warm);border-color:#d8b994}.legend span.c:before{background:var(--light);border:1px dashed var(--teal)}
+code{font-family:var(--mono)}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:6%}.lanes p{color:var(--grey);font-size:.94rem}
+.lanes h3{margin-top:19px}.gauge{margin:18px 0 12px;display:grid;grid-template-columns:66px 1fr 30px;gap:8px 14px;align-items:center;font-size:.91rem;font-variant-numeric:tabular-nums}
+.rail{background:var(--shade);height:16px;display:block}.rail i{display:block;height:100%;background:var(--teal)}
+details{border-top:1px solid var(--line);padding:10px 0 11px}summary{cursor:pointer;list-style:none;font-size:.96rem;display:flex;align-items:center;gap:8px 19px;flex-wrap:wrap;padding:8px 0}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:1.35rem;line-height:1;margin-left:auto;color:var(--teal)}details[open] summary:after{content:'−'}
+summary b{color:var(--teal);width:1em}summary span{font-size:.85rem;color:var(--grey);width:10em}
+details .english{font:1.26rem/1.52 var(--serif);max-width:49em}details .raw{display:flex;flex-wrap:wrap;gap:4px 7px;margin-top:.7em}
+.raw code{padding:5px 7px;background:var(--shade);border-radius:3px;font-size:.88rem}.raw mark{background:var(--teal);color:white;border-radius:3px}
+.raw mark code{color:white;background:transparent;display:inline-block}.raw small{font: .61rem system-ui;vertical-align:2px;margin-right:4px;opacity:.73}
+footer{border-top:1px solid var(--line);padding:23px 0 38px;color:var(--grey);font-size:.82rem}.wide{max-width:75ch}
+@media(max-width:940px){.layout{grid-template-columns:1.35fr 1fr;gap:18px}#digits{gap:6px}#digits button{font-size:.98rem}.lead{gap:4%}.detail{padding:16px}.meaning{font-size:1.64rem}}
+@media(max-width:760px){.lead,.layout,.lanes{display:block}.lead{padding:22px 0}.quotes{margin-top:22px;padding-left:16px}header{font-size:.62rem}.detail{margin-top:18px;min-height:0}.bars{gap:10px 14px}section{padding:21px 0}main,header,footer{width:92%}summary{gap:6px}summary span{font-size:.78rem;width:auto}summary .sender{flex:1;font-size:.87rem}#digits button{font-size:clamp(.82rem,3.2vw,1.12rem);min-height:46px}.toolbar button{padding:6px 10px}.lead p{font-size:.96rem}.topline{gap:.52rem}.choice,select{font-size:.82rem}}
+@media(max-width:460px){#digits{grid-template-columns:repeat(5,minmax(0,1fr))}#digits.asWritten{grid-template-columns:repeat(4,minmax(0,1fr))}summary{display:grid;grid-template-columns:22px auto 22px;gap:2px}summary .sender{grid-area:2 / 2}summary:after{grid-area:1 / 3 / 3 / 4}.kicker{font-size:.68rem}h1{font-size:2.35rem}header span:first-child:before{display:none}}
+@media print{.bars,.legend,.hint,.gauge{display:none}*{print-color-adjust:exact}main,header,footer{width:100%}section{break-inside:avoid}.layout,.lead{display:block}#digits button{min-height:31px;font-size:12px}body{font-size:11pt}.detail{min-height:auto}details:not([open]){display:none}}
+</style></head><body>
+<header><span>Historical correspondence</span><span>prinz and GPT-6.3 Astra</span></header>
+<main>
+<div class="lead">
+<div><div class="kicker">Washington &nbsp;→&nbsp; Ottawa &nbsp; · &nbsp; 13 April 1890</div><h1>The letter that crossed a telegram</h1>
+<p>Sir Julian Pauncefote’s telegram to Lord Stanley survives in 120 digits. A Canadian office copy four frames earlier very likely preserves the message. The opening may have changed in the copying.</p>
+<div class="links" id="mainLinks"></div></div>
+<div class="quotes"><h3>The Canadian copy &nbsp; · &nbsp; No. 202</h3>
+<blockquote>“A letter from me with new draft Convention which I hope will meet with the approval of your Gov’t, was crossed by your telegram of today. I much regret the error in the transmission of the previous telegram.”</blockquote><div class="links" id="copyLinks"></div></div>
+</div>
+<section id="read"><div class="topline"><h2>Read the figures</h2><div class="bars">
+<div class="toolbar" role="group" aria-label="Regroup the digits"><button id="fours" type="button" aria-pressed="true">Fours</button><button id="fives" type="button" aria-pressed="false">Original fives</button></div>
+<label class="choice">Figure 97 <select id="variant"><option value="?">? · Uncertain</option><option value="3">3 · Favored</option><option value="8">8 · Alternative</option></select></label></div></div>
+<p class="sub" id="summary">Select a number to inspect its position, proposed meaning and matches in other telegrams.</p>
+<div class="layout"><div><div id="digits" aria-label="April telegram"></div>
+<div id="legend" class="legend"><span class="s">Strong reading</span><span class="c">Conditional</span><span class="a">Unresolved repeat</span><span>Unassigned</span></div>
+<div class="hint" id="explain"></div></div>
+<div class="detail" id="panel" aria-live="polite"></div></div>
+<noscript>Enable JavaScript to compare the figures. The report also contains the complete transcript and tables.</noscript>
+</section>
+<section class="lanes"><div><h2>Why groups of four?</h2>
+<p>The five Washington–Ottawa messages contain 120, 220, 96, 48 and 132 digits. All five lengths divide evenly by four. Starting at the first digit brings out repeated numbers across both written formats.</p>
+<div class="gauge" id="gauge"></div>
+<p class="hint" id="gaugeCaption"></p>
+</div><div><h2>Why this English copy?</h2><p id="trail"></p><h3>The unresolved date</h3><p id="discrepancy"></p></div></section>
+<section id="others"><h2>The comparison telegrams</h2><p class="sub wide">Expand a message to see its English record and figures in fours. The current selection in the April wire is highlighted wherever it occurs. H and I provide supplementary evidence and are excluded from the chart.</p><div id="list"></div></section>
+</main>
+<footer><div>Library and Archives Canada &nbsp; · &nbsp; RG 7 G21 &nbsp; · &nbsp; reels T-200 and T-201 &nbsp; · &nbsp; 18 December 2026</div>
+<p class="wide" id="credits"></p><p>The data and controls work offline. Only source links open external sites.</p></footer>
+<script>
+const work={"src": {"case": ["CypherSolver · no. 5305", "https://cyphersolver.com/solve/5305.html"], "issue": ["Discovery and transcription · issue 5", "https://github.com/prabal-rje/undeciphered-canada/issues/5"], "mar": ["Edwardes · issue 4", "https://github.com/prabal-rje/undeciphered-canada/issues/4"], "blue": ["British command paper C. 6131 · title", "https://archive.org/details/cihm_15118/page/n1/mode/1up"], "can": ["Canadian Sessional Paper 8b · title", "https://archive.org/details/cihm_14814/page/n1/mode/1up"], "russell": ["Russell to Stanhope · p. 2", "https://archive.org/details/cihm_15118/page/n16/mode/1up"], "salisbury": ["Pauncefote to Salisbury · p. 423", "https://archive.org/details/cihm_15118/page/n445/mode/1up"], "march": ["Canada · nos. 124–125, p. 208", "https://archive.org/details/cihm_14814/page/n276/mode/1up"], "february": ["Canada · nos. 176–177, p. 307", "https://archive.org/details/cihm_14814/page/n377/mode/1up"], "april1": ["Canada · nos. 180–181, p. 317", "https://archive.org/details/cihm_14814/page/n389/mode/1up"], "april2": ["Canada · nos. 182–183, p. 318", "https://archive.org/details/cihm_14814/page/n390/mode/1up"], "ucA": ["Undeciphered Canada · A", "https://undeciphered.ca/ciphers/pauncefote-stanley-1890-apr13/"], "ucB": ["Undeciphered Canada · B", "https://undeciphered.ca/ciphers/edwardes-stanley-1889-mar08/"], "ucC": ["Undeciphered Canada · C", "https://undeciphered.ca/ciphers/pauncefote-stanley-1890-feb22/"], "ucD": ["Undeciphered Canada · D", "https://undeciphered.ca/ciphers/stanley-pauncefote-1890-feb24/"], "ucE": ["Undeciphered Canada · E", "https://undeciphered.ca/ciphers/stanley-edwardes-1889-mar12/"], "ucH": ["Undeciphered Canada · H", "https://undeciphered.ca/ciphers/w3s5-1886-sep22-russell-sackville-west-bering-sea-digits/"], "14": ["T-201 · frame 14", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/14"], "20": ["T-201 · frame 20", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/20"], "21": ["T-201 · frame 21", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/21"], "22": ["T-201 · frame 22", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/22"], "23": ["T-201 · frame 23", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/23"], "24": ["T-201 · frame 24", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/24"], "25": ["T-201 · frame 25", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/25"], "28": ["T-201 · frame 28", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/28"], "433": ["T-201 · frame 433", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/433"], "434": ["T-201 · frame 434", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/434"], "435": ["T-201 · frame 435", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/435"], "436": ["T-201 · frame 436", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/436"], "437": ["T-201 · frame 437", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/437"], "452": ["T-201 · frame 452", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/452"], "614": ["T-201 · frame 614", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/614"], "615": ["T-201 · frame 615", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/615"], "616": ["T-201 · frame 616", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/616"], "617": ["T-201 · frame 617", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/617"], "618": ["T-201 · frame 618", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/618"], "619": ["T-201 · frame 619", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/619"], "622": ["T-201 · frame 622", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/622"], "623": ["T-201 · frame 623", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/623"], "624": ["T-201 · frame 624", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/624"], "625": ["T-201 · frame 625", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/625"], "626": ["T-201 · frame 626", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/626"], "1477": ["T-201 · frame 1477", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1477"], "1478": ["T-201 · frame 1478", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1478"], "1480": ["T-201 · frame 1480", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1480"], "1483": ["T-201 · frame 1483", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1483"], "1484": ["T-201 · frame 1484", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1484"], "1485": ["T-201 · frame 1485", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1485"], "1486": ["T-201 · frame 1486", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1486"], "1487": ["T-201 · frame 1487", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1487"], "916": ["T-200 · frame 916", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/916"], "918": ["T-200 · frame 918", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/918"], "919": ["T-200 · frame 919", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/919"], "920": ["T-200 · frame 920", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/920"], "1141": ["T-200 · frame 1141", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1141"], "1142": ["T-200 · frame 1142", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1142"], "1143": ["T-200 · frame 1143", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1143"], "1144": ["T-200 · frame 1144", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1144"], "1145": ["T-200 · frame 1145", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1145"], "1146": ["T-200 · frame 1146", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1146"], "1154": ["T-200 · frame 1154", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1154"], "1155": ["T-200 · frame 1155", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1155"], "1156": ["T-200 · frame 1156", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1156"], "1157": ["T-200 · frame 1157", "https://heritage.canadiana.ca/view/oocihm.lac_reel_t200/1157"], "494906": ["Library and Archives Canada · 494906", "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=494906"], "494908": ["Library and Archives Canada · 494908", "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=494908"], "506750": ["Library and Archives Canada · 506750", "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=506750"], "506752": ["Library and Archives Canada · 506752", "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=506752"], "506754": ["Library and Archives Canada · 506754", "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=506754"], "1797627": ["Library and Archives Canada · 1797627", "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=1797627"], "817500": ["Cambridge · 17 March 1890", "https://archivesearch.lib.cam.ac.uk/repositories/18/archival_objects/817500"], "817502": ["Cambridge · 11 April 1890", "https://archivesearch.lib.cam.ac.uk/repositories/18/archival_objects/817502"], "817424": ["Cambridge · 12 April 1890", "https://archivesearch.lib.cam.ac.uk/repositories/18/archival_objects/817424"], "817503": ["Cambridge · 20 April 1890", "https://archivesearch.lib.cam.ac.uk/repositories/18/archival_objects/817503"], "817504": ["Cambridge · 8 May 1890", "https://archivesearch.lib.cam.ac.uk/repositories/18/archival_objects/817504"], "817433": ["Cambridge · 1 May 1890", "https://archivesearch.lib.cam.ac.uk/repositories/18/archival_objects/817433"], "cam2": ["Cambridge search · page 2", "https://archivesearch.lib.cam.ac.uk/search?q%5B%5D=Pauncefote&op%5B%5D=&field%5B%5D=keyword&from_year%5B%5D=&to_year%5B%5D=&page=2"], "cam4": ["Cambridge search · page 4", "https://archivesearch.lib.cam.ac.uk/search?q%5B%5D=Pauncefote&op%5B%5D=&field%5B%5D=keyword&from_year%5B%5D=&to_year%5B%5D=&page=4"], "C620132": ["FO 5/2106", "https://discovery.nationalarchives.gov.uk/details/r/C620132"], "apiC620132": ["FO 5/2106 · catalogue data", "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C620132"], "C620108": ["FO 5/2082", "https://discovery.nationalarchives.gov.uk/details/r/C620108"], "apiC620108": ["FO 5/2082 · catalogue data", "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C620108"], "C4239441": ["FO 115/874", "https://discovery.nationalarchives.gov.uk/details/r/C4239441"], "apiC4239441": ["FO 115/874 · catalogue data", "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C4239441"], "C4239442": ["FO 115/875", "https://discovery.nationalarchives.gov.uk/details/r/C4239442"], "apiC4239442": ["FO 115/875 · catalogue data", "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C4239442"], "N13714262": ["NRA 11916 Stanley", "https://discovery.nationalarchives.gov.uk/details/r/N13714262"], "apiN13714262": ["NRA 11916 Stanley · catalogue data", "https://discovery.nationalarchives.gov.uk/API/records/v1/details/N13714262"], "C620131": ["FO 5/2105", "https://discovery.nationalarchives.gov.uk/details/r/C620131"], "apiC620131": ["FO 5/2105 · catalogue data", "https://discovery.nationalarchives.gov.uk/API/records/v1/details/C620131"]}, "info": {"A": ["13 April 1890", "Pauncefote to Stanley", 5, "A letter from me with new draft Convention which I hope will meet with the approval of your Gov’t, was crossed by your telegram of today. I much regret the error in the transmission of the previous telegram.", [24, 20, 21, 22, 23, 1478, 1484], "The Canadian office copy, no. 202. The original word order is uncertain. The catalogue’s 9[38]767 is displayed as 93767 in the working text."], "B": ["8 March 1889", "Edwardes to Stanley", 5, "With reference to Mr Herbert’s No 70 of the 12 December last, I have learnt from private source that the three seized British Sealers are to be sold on the 26th instant. Are the owners willing to bond their vessels? If so, I might endeavour to obtain a postponement of the sale.", [433, 434, 435, 452, "march"], "Typed record on frame 452. The handwritten and published versions differ. The original wire continues on a second form."], "C": ["22 February 1890", "Pauncefote to Stanley", 6, "Instructions have reached me to commence immediately tripartite negotiation. When may I expect arrival of Canadian agent? I am only awaiting him.", [616, 614, 615, "february"], "No. 193. The date, direction and signature agree with printed no. 176. The fifth figure is unclear."], "D": ["24 February 1890", "Stanley to Pauncefote", 6, "Your telegram of Saturday. The Canadian Minister of Fisheries who leaves today should arrive in Washington tomorrow.", [619, 617, 618, "february"], "No. 194. The marginal reference to no. 193 and the Saturday date identify the question answered. Compare printed no. 177."], "E": ["12 March 1889", "Stanley to Edwardes", 6, "Your telegram of 8th March. Minister of Marine does not think that any interference just now would be of any value, owners of vessel will not bond at present valuation and late Government refused request for re-valuation.", [436, 452, 437, "march"], "Typed wording on frame 452. The draft and the printed text differ. Read 631855 on the form provisionally."], "H": ["22 September 1886", "Russell to Sackville-West", 6, "A parallel account to Edward Stanhope reports the seizure of the Thornton, Onward and Carolina in Behring’s Sea, the trials, and the Canadian protest. It says the facts were also communicated to Sir Lionel West.", [1143, 1144, 1145, 1146, 1142, 1141, 1155, 1156, 1157, "russell"], "Summary of a parallel, with a different addressee. The heading “Puckball” is outside the digit stream. This is a working transcription. Later digits lose four-place alignment."], "I": ["27 August 1887", "Lansdowne to Sackville-West", 6, "With reference to the Behring Sea Correspondence just received please send me copy of Executive Order 53, Section IV of 4th May 1887 quoted therein.", [920, 919, 918, 916], "Frame 918 is expressly marked “Paraphrase.” The 29 August reply mentions this request. The transmitted figures end with two extra digits in a four-digit reading."]}, "num": {"A": "306746815568304913875579211545017138415739127479700371162016689486734150141028111883651859244669376748832966183823911253", "B": "5688856817245866256118564656536142322966717791612811100325708571618859581201343968671575776317241969391828364656670710757752837790204634750428116615631328361605157284553703555225172456605239968190280858127634670142557961", "C": "3523?0421512466256686709652914101286435463457257309629661607541214103310736314204541251712532056", "D": "306774473557858955756050291849824681428230963544", "E": "306752664539557576315766376147551579899779572966376112276313631855522836872384552933218317822689415027123923417162651382218346560891", "H": "160755522836172431103610465631241418533279099256178217241995308037672808465668671016676020373636715111827360172478751532925637676523692548482836925619692077178240692966652331103610465637491016376711835784121260031724636421092808925667602037664671313476529517243110361046566867101641717529725719695321425268922836366536854721829635488143376347442966652369257848283692561969384210161183715176132811376787267257433991681796101636364302549366464339232228589078761317821183178214606067859088452836814334172679181737675493151227537646772432126935557292561969178255482836151210754424101665233016794555729263178264062726283679777529725750024801227828361512593215124190117424058143235035814339872610162193404728366862474065811341752972592966376150024801227828361418652330167945557292621855120937676523692548482836925619694721296664463601161542627234896081376458404728364900686220772966874931103610926343201595866666466632283617822193159531546878283640696646663228361782320468782836207728362966677539545552283631491016178270436406272628367232101664581174160741501559797711834875151239561739490431246925784828364256196950136892283647212966129234176523301679452808926355081016715173954302175925015970617585672836599317823767440511835736228573488590884528361418263718556060385115392836545879776897178284727655296611838739414990903538291782243281521604866128361418272519692836178274778900172258228666923410161418576912", "I": "513090677286720546193983534013291307343982224808398383329078418637676265692578489256196919131579151902"}, "mask": {"A": "306746815568304913875579211545017138415739127479700371162016689486734150141028111883651859244669?76748832966183823911253", "B": "568885681724586625611856465653614232296671779161281110032570857161885958120134396867157577631724196939182836465667071075775283779020463?????2811661563132836160515728?????035552251724566?????968190280858127634670142557961", "C": "3523?0421512466256686709652914101286435463457257309629661607541214103310736314204541251712532056", "D": "3067744?3?5?85895575605029?849824681428230963544", "E": "3067526645395575763157663761475515798997795729663761122763136318?55228368723845529332183178226894150271239?3417162651382218346560891"}, "notes": {"1": ["Your telegram", "Strong", "The opening matches two replies. D begins “Your telegram of Saturday” and the typed record of E begins “Your telegram of 8th March.” A two-word expression is plausible."], "2": ["today", "Strong", "The same value occurs between leaving and arriving in D. The English copy of A links “today” to “your telegram.”"], "3": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "4": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "5": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "6": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "7": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "8": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "9": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "10": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "11": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "12": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "13": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "14": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "15": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "16": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "17": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "18": ["Government", "Strong", "The typed reply E has “late Government.” In H the sequence 1607 4150 is consistent with “Canadian Government.”"], "19": ["possible break", "Tentative", "In C it occurs twice, at plausible boundaries after the first two clauses. A has an apparent boundary after “Government.” The exact function is open."], "20": ["unassigned", "Repeat only", "B has the group twice near dates. H has it once by a clause boundary. These occurrences do not isolate its meaning."], "21": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "22": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "23": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "24": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "25": ["in", "Conditional", "Reading 3 at figure 97 gives 3767, also before the sea name in H and I. It fits “error in the transmission.” Reading 8 gives 8767, absent from these comparisons."], "26": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "27": ["of", "Strong", "Compare “of the 12 December” in B, “arrival of Canadian agent” in C and “of any value” in E. It recurs in the 1886 comparison."], "28": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "29": ["", "Unassigned", "The English copy gives the overall sense. We cannot yet assign a word to this group."], "30": ["unassigned", "Repeat only", "C has the same value in its penultimate position. That does not establish “telegram,” a signature or a null."]}};
+
+const id=x=>document.getElementById(x);
+const ext=(k,s=work.src[k][0])=>'<a href="'+work.src[k][1]+'" target="_blank" rel="noreferrer noopener">'+s+'</a>';
+function fill(k,text){id(k).innerHTML=text}
+const keys=['B','C','D','E','H','I'];
+const vals=(s,w=4,skip=0)=>s.slice(skip).match(new RegExp('.{1,'+w+'}','g'))||[];
+const chunks=k=>vals(work.num[k]);
+let width=4,focus=1,choice='?';
+function current(){return work.mask.A.replace('?',choice)}
+function hits(t){
+ const arr=[];
+ if(!/^\d{4}$/.test(t))return arr;
+ keys.forEach(k=>chunks(k).forEach((a,j)=>{if(a===t)arr.push(k+(j+1))}));
+ return arr
+}
+const selected=()=>vals(current(),width)[focus-1];
+const numlabel=(a,b)=>a===b?String(a):a+'–'+b;
+function related(i,w=width){
+ const a=(i-1)*w, b=i*w-1, v=w===4?5:4;
+ return [Math.floor(a/v)+1,Math.floor(b/v)+1]
+}
+function markWord(w){
+ document.querySelectorAll('details .raw code').forEach(x=>{
+   if(x.parentElement.tagName==='MARK')x.parentElement.replaceWith(x);
+   if(width===4 && /^\d{4}$/.test(w)&&x.dataset.val===w){
+    const m=document.createElement('mark');x.replaceWith(m);m.appendChild(x)
+   }
+ })
+}
+function buildDetails(){
+ id('list').replaceChildren();
+ for(const k of keys){
+  const [date,route,w,eng,ks,note]=work.info[k],r=document.createElement('details');
+  r.id='related'+k;
+  const ct=chunks(k);
+  r.innerHTML='<summary><b>'+k+'</b><span>'+date+'</span><strong class="sender">'+route+'</strong></summary>'+
+   '<p class="english">'+(k==='H'?eng:'“'+eng+'”')+'</p><p class="hint wide">'+note+'</p>'+
+   '<div class="links">'+ks.map(key=>ext(key)).join('')+'</div>'+
+   '<p class="hint">'+work.num[k].length+' digits originally in '+(w===5?'fives':'sixes')+'.'+(k==='H'?' Treat the final passage after H326 as unaligned.':'')+'</p>'+
+   '<div class="raw">'+ct.map((word,i)=>'<code data-val="'+word+'"><small>'+(i+1)+'</small>'+word+'</code>').join('')+'</div>';
+  id('list').appendChild(r);
+ }
+}
+function showPanel(){
+ const t=selected(), src=related(focus),j0=(focus-1)*width+1,j1=focus*width;
+ const nums=vals(current(),width===4?5:4);
+ const pairtext=nums.slice(src[0]-1,src[1]).join(' ');
+ let hd,body,foot,title,tail;
+ if(width===4){
+  let [a,b,n]=work.notes[focus];
+  if(focus===25&&choice==='8'){
+   a='';b='Unassigned';
+   n='This reading is possible in the handwriting. It has no matches in B–E, H or I. Switch figure 97 to 3 to compare the alternative.'
+  }
+  if(focus===25&&choice==='?'){a='Possible “in”'}
+  const m=hits(t);
+  hd=a&&a!=='unassigned'?a:'Meaning open';
+  body=n;title='A'+focus;tail=b;
+  foot='<b>Figures '+j0+'–'+j1+'</b> in original '+(src[0]===src[1]?'block ':'blocks ')+numlabel(...src)+' &nbsp; <code>'+pairtext+'</code><br>';
+  foot+=m.length?'<b>Also found at</b> &nbsp; '+m.join(' · '):t.includes('?')?'Choose a reading for figure 97 to test the match.':'No exact four-digit match in the comparison wires.';
+ }else{
+  hd='written group';title='Block '+focus;tail='Telegram form';
+  body='Figures '+j0+'–'+j1+' run through units '+numlabel(...src)+' when read in fours. The written boundaries belong to the telegraph form.';
+  if(focus===20)body+=' The second digit is the disputed 3 or 8. Its reading affects only A25.';
+  foot='<b>Corresponding four-digit units</b><br><code>'+pairtext+'</code>';
+ }
+ fill('panel','<div class="mark"><span>'+title+'</span><span>'+tail+'</span></div><div class="meaning"><code>'+t+'</code> '+hd+'</div><p>'+body+'</p><div class="footnote">'+foot+'</div>');
+ markWord(t)
+}
+function choose(i){
+ focus=i;
+ for(const b of id('digits').children)b.setAttribute('aria-pressed',b.dataset.idx==String(focus)?'true':'false');
+ showPanel()
+}
+function render(){
+ const four=width===4;
+ id('fours').setAttribute('aria-pressed',String(four));id('fives').setAttribute('aria-pressed',String(!four));
+ id('digits').classList.toggle('asWritten',!four);
+ id('legend').style.display=four?'flex':'none';
+ fill('explain',four?'The colors indicate evidence for individual values. The office copy preserves much more of the sense than the partial key.':'All 24 blocks from the commercial form. Select block 20 to inspect the uncertain figure. Display lines reflow to fit your screen.');
+ id('digits').replaceChildren();
+ vals(current(),width).forEach((value,idx)=>{
+  const i=idx+1,b=document.createElement('button');
+  b.type='button';b.dataset.idx=i;b.id='value'+i;b.innerHTML='<span class="rank">'+String(i).padStart(2,'0')+'</span>'+value;
+  b.className=four?({Strong:'supported',Conditional:choice==='8'?'':'inferred',Tentative:'unknown','Repeat only':'unknown'}[work.notes[i][1]]||''):(i===20?'unknown':'');
+  b.setAttribute('aria-label',(four?'Unit ':'Block ')+i+' · '+value.split('').join(' '));
+  b.addEventListener('click',()=>choose(i));
+  id('digits').appendChild(b);
+ });
+ choose(focus)
+}
+function switchWidth(w){
+ if(width===w)return;
+ const first=(focus-1)*width+1;
+ focus=first<=97&&focus*width>=97?(w===4?25:20):Math.floor((first-1)/w)+1;
+ width=w;render()
+}
+id('fours').onclick=()=>switchWidth(4);id('fives').onclick=()=>switchWidth(5);
+id('variant').onchange=evt=>{choice=evt.target.value;focus=width===4?25:20;render()};
+function score(skip){
+ const q=keys.slice(0,4).flatMap(k=>vals(work.mask[k],4,skip)).filter(x=>/^\d{4}$/.test(x));
+ return vals(work.mask.A,4,skip).reduce((sum,z)=>sum+q.filter(v=>v===z).length,0);
+}
+fill('mainLinks',[ext('24','Original wire'),ext('1478','1891 schedule'),ext('case','CypherSolver 5305')].join(''));
+fill('copyLinks',ext('20','Read the typescript')+ext('21','Stanley’s reply'));
+fill('trail','A small 24 written on '+ext('20','the English copy')+' matches the '+ext('1478','schedule’s item 24')+', a cipher dated 13 April. The reply on '+ext('21','14 April')+' is marked 25. The 17 April message is '+ext('28','marked 26')+'. A '+ext('salisbury','dispatch of 11 April')+' and the '+ext(817502,'Cambridge description of the letter')+' both confirm that Pauncefote was sending a new draft.');
+fill('discrepancy','A year later, '+ext('1484','Pauncefote reported')+' finding records of messages dated 12 and 15 April. The signed commercial wire and Canadian copy both say 13 April. The Washington record for the 12th remains unidentified.');
+fill('gauge',[0,1,2,3].map(i=>'<span>Skip '+i+'</span><span class="rail"><i style="width:'+(100*score(i)/12)+'%"></i></span><b>'+score(i)+'</b>').join(''));
+fill('gaugeCaption','Each row skips the stated number of digits in all five wires. It counts exact four-digit pairs between A and B–E. Every disputed catalogue figure is masked for this test, so your reading of figure 97 does not affect it.');
+fill('credits','Jeff Fedor located the April telegram and transcribed it in '+ext('issue','issue 5')+'. Compare the public '+ext('ucA','April entry')+' and '+ext('february','February exchange')+'. The annotations distinguish the office texts from inferred code values.');
+buildDetails();render();
+</script></body></html>

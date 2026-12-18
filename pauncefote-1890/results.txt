@@ -1,0 +1,59 @@
+
+Mode mask
+Lengths [120, 220, 96, 48, 132] GCD 4
+A vs B-E, cross-message equal pairs by group size and common offset
+2 [182, 139]
+3 [10, 10, 6]
+4 [12, 2, 0, 0]
+5 [0, 0, 0, 0, 0]
+6 [0, 0, 0, 0, 0, 0]
+7 [0, 0, 0, 0, 0, 0, 0]
+1024 alignments. Top two [(24, (0, 0, 0, 0, 0)), (19, (0, 0, 0, 3, 0))]
+ 1  3067  D1 E1
+ 2  4681  D9
+18  4150  E25
+19  1410  C8 C17
+20  2811  B13 B36
+27  2966  B10 C14 E12
+30  1253  C23
+Omitted | best training alignment | score / runner-up | held-out scores for starts 0..3
+A BCDE (0, 0, 0, 0) 12 9 [12, 0, 0, 0]
+B ACDE (0, 0, 0, 0) 13 8 [11, 1, 1, 0]
+C ABDE (0, 0, 0, 0) 16 12 [8, 0, 1, 0]
+D ABCE (0, 0, 0, 0) 19 13 [5, 0, 0, 0]
+E ABCD (0, 0, 0, 0) 12 9 [12, 1, 0, 0]
+Pairs for original order 12
+Trials per shuffle 1000000 Mean pairs at phase zero 1.620179
+Ties or better at phase zero 2 at best of four phases 4 phase zero preserving ends 13
+
+Mode scan
+Lengths [120, 220, 96, 48, 132] GCD 4
+A vs B-E, cross-message equal pairs by group size and common offset
+2 [195, 149]
+3 [12, 11, 7]
+4 [12, 2, 0, 0]
+5 [0, 0, 0, 0, 0]
+6 [0, 0, 0, 0, 0, 0]
+7 [0, 0, 0, 0, 0, 0, 0]
+1024 alignments. Top two [(26, (0, 0, 0, 0, 0)), (21, (0, 0, 0, 3, 0))]
+ 1  3067  D1 E1
+ 2  4681  D9
+18  4150  E25
+19  1410  C8 C17
+20  2811  B13 B36
+27  2966  B10 C14 E12
+30  1253  C23
+Omitted | best training alignment | score / runner-up | held-out scores for starts 0..3
+A BCDE (0, 0, 0, 0) 14 11 [12, 0, 0, 0]
+B ACDE (0, 0, 0, 0) 13 8 [13, 1, 1, 0]
+C ABDE (0, 0, 0, 0) 18 14 [8, 0, 1, 1]
+D ABCE (0, 0, 0, 0) 21 15 [5, 0, 0, 0]
+E ABCD (0, 0, 0, 0) 12 9 [14, 1, 0, 0]
+Pairs for original order 12
+Trials per shuffle 1000000 Mean pairs at phase zero 1.663174
+Ties or better at phase zero 2 at best of four phases 4 phase zero preserving ends 14
+Alternative readings of April unit 25 in the supplementary comparisons
+H 3767 [17, 32, 49, 100, 128, 197, 303]
+H 8767 []
+I 3767 [17]
+I 8767 []

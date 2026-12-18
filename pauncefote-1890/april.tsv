@@ -1,0 +1,31 @@
+unit	digit_start	digit_end	printed_groups	reading	possible_sense	assessment	1889_90_matches	1886_87_matches_if_3	reason
+1	1	4	1	3067	Your telegram	Strong	D1 E1		The opening matches two replies. D begins “Your telegram of Saturday” and the typed record of E begins “Your telegram of 8th March.” A two-word expression is plausible.
+2	5	8	1–2	4681	today	Strong	D9		The same value occurs between leaving and arriving in D. The English copy of A links “today” to “your telegram.”
+3	9	12	2–3	5568		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+4	13	16	3–4	3049		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+5	17	20	4	1387		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+6	21	24	5	5579		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+7	25	28	5–6	2115		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+8	29	32	6–7	4501		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+9	33	36	7–8	7138		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+10	37	40	8	4157		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+11	41	44	9	3912		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+12	45	48	9–10	7479		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+13	49	52	10–11	7003		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+14	53	56	11–12	7116		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+15	57	60	12	2016		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+16	61	64	13	6894		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+17	65	68	13–14	8673		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+18	69	72	14–15	4150	Government	Strong	E25	H263	The typed reply E has “late Government.” In H the sequence 1607 4150 is consistent with “Canadian Government.”
+19	73	76	15–16	1410	possible break	Tentative	C8 C17		In C it occurs twice, at plausible boundaries after the first two clauses. A has an apparent boundary after “Government.” The exact function is open.
+20	77	80	16	2811	unassigned	Repeat only	B13 B36	H99	B has the group twice near dates. H has it once by a clause boundary. These occurrences do not isolate its meaning.
+21	81	84	17	1883		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+22	85	88	17–18	6518		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+23	89	92	18–19	5924		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+24	93	96	19–20	4669		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+25	97	100	20	[3/8]767	in	Conditional		H17 H32 H49 H100 H128 H197 H303 I17	Reading 3 at figure 97 gives 3767, also before the sea name in H and I. It fits “error in the transmission.” Reading 8 gives 8767, absent from these comparisons.
+26	101	104	21	4883		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+27	105	108	21–22	2966	of	Strong	B10 C14 E12	H42 H87 H183 H205 H219 H246 H282 H325	Compare “of the 12 December” in B, “arrival of Canadian agent” in C and “of any value” in E. It recurs in the 1886 comparison.
+28	109	112	22–23	1838		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+29	113	116	23–24	2391		Unassigned			The English copy gives the overall sense. We cannot yet assign a word to this group.
+30	117	120	24	1253	unassigned	Repeat only	C23		C has the same value in its penultimate position. That does not establish “telegram,” a signature or a null.
