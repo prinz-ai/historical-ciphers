@@ -2,7 +2,33 @@
 
 This repository brings together historical letters, telegrams, and radio intercepts deciphered with AI assistance, in whole or in part.
 
-[Torcy to the plenipotentiaries](#torcy-to-the-plenipotentiaries-1710) · [Hellen to Frederick II](#hellen-to-frederick-ii-1756) · [The future Clement VII](#the-future-clement-vii-and-the-duke-of-urbino-1522) · [Moscow and Berlin](#moscow-and-berlin-1921) · [Leopold I to Charles II](#leopold-i-to-charles-ii-1680) · [Hussey to Koo](#hussey-to-koo-1932) · [Zeschau to Seebach](#zeschau-to-seebach-18411843) · [Machaín to Godoi](#machaín-to-godoi-1878) · [The Desportes letters](#the-desportes-letters-1593) · [German radio intercepts](#german-radio-intercepts-1918) · [Check the readings](#check-the-readings)
+[How to check & cite](#how-to-check-and-cite)
+
+## Browse the letters
+
+| Date | Letter | Reading | Start |
+| --- | --- | --- | --- |
+| 1710 | Torcy to the plenipotentiaries | With caveats | [Read →](#torcy-to-the-plenipotentiaries-1710) |
+| 1756 | Hellen to Frederick II | Partial | [Read →](#hellen-to-frederick-ii-1756) |
+| 1522 | The future Clement VII and the Duke of Urbino | Partial | [Read →](#the-future-clement-vii-and-the-duke-of-urbino-1522) |
+| 1921 | Moscow and Berlin | See notes | [Read →](#moscow-and-berlin-1921) |
+| 1680 | Leopold I to Charles II | See notes | [Read →](#leopold-i-to-charles-ii-1680) |
+| 1932 | Hussey to Koo | See notes | [Read →](#hussey-to-koo-1932) |
+| 1841–43 | Zeschau to Seebach | See notes | [Read →](#zeschau-to-seebach-18411843) |
+| 1878 | Machain to Godoi | See notes | [Read →](#machain-to-godoi-1878) |
+| 1593 | The Desportes letters | See notes | [Read →](#the-desportes-letters-1593) |
+| 1918 | German radio intercepts | See notes | [Read →](#german-radio-intercepts-1918) |
+
+**Featured · Torcy (1710)**
+
+**A coded dispatch from the Geertruidenberg peace talks**
+
+273 of 285 values are supported in other letters; 12 depend on the draft or context.
+
+**[Read French and English →](torcy-1710/letter.md)**
+
+[Interactive reader and scans](torcy-1710/README.md#explore-the-evidence) · [Working key](torcy-1710/evidence/key.tsv) · [Illustrated edition (PDF)](torcy-1710/Torcy-1710.pdf) · [All 76 lines](torcy-1710/lines.md)
+
 
 ## Torcy to the plenipotentiaries (1710)
 
@@ -15,6 +41,10 @@ On 3 April 1710, [the Marquis de Torcy](torcy-1710/README.md) wrote from Versail
 The [French draft](torcy-1710/NOTES.md#the-two-witnesses) shows what worried him. Someone crossed out *nuire à la négotiation* (“harm the negotiations”) and wrote *vous embarrasser* (“put you in difficulty”). The [British intercept](torcy-1710/lines.md#groups-586-to-594) preserves the revision in six numbers, `77 486 521 705 5 648`. Torcy left the decision to the two men conducting the talks.
 
 The draft lets us read all six passages in cipher. We aligned **all 690 groups** and found support for **273 of the 285 values** in other letters with French written above the numbers. Twelve values still depend on the draft or context, and [ten uses disagree with the proposed key](torcy-1710/NOTES.md#transcription-doubts).
+
+**[Read French and English →](torcy-1710/letter.md)**
+
+[Interactive reader and scans](torcy-1710/README.md#explore-the-evidence) · [Working key](torcy-1710/evidence/key.tsv) · [Illustrated edition (PDF)](torcy-1710/Torcy-1710.pdf) · [All 76 lines](torcy-1710/lines.md)
 
 <!-- translations:torcy -->
 <details>
@@ -33,7 +63,7 @@ The draft lets us read all six passages in cipher. We aligned **all 690 groups**
 </details>
 <!-- /translations -->
 
-[French and English](torcy-1710/Letter.md) · [Illustrated edition (PDF)](torcy-1710/Torcy-1710.pdf) · [Interactive reader and scans](torcy-1710/README.md#explore-the-evidence) · [All 76 lines](torcy-1710/lines.md) · [Working key](torcy-1710/evidence/key.tsv)
+
 
 ## Hellen to Frederick II (1756)
 
@@ -571,3 +601,12 @@ Run `python3 verify.py` from the repository root with Python 3.9 or later. No ad
 The check also compares the 34 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
 
 The scripts [check Torcy’s 690 groups](torcy-1710/verify.py), [check the 1,173 groups in Hellen’s two reports](hellen-1756/verify.py), [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+
+
+## How to check and cite
+
+Use each entry's linked sources, working files and uncertainty notes to assess its reading. These readings were made with AI assistance; the contributors are named with the entries.
+
+For a citation, name the item and its archival source as given in the entry, and link to a specific commit of this repository so the version can be recovered. Check archive terms before reusing scans.
+
+For the verification scripts, see [Check the readings](#check-the-readings).
