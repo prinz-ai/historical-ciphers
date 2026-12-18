@@ -15,3 +15,7 @@ leopold-1680/sources/*.jpg binary
 
 # Empty last columns in the sign and measurement tables are intentional.
 clement-1522/*.tsv whitespace=-blank-at-eol
+
+# Empty cells preserve all twelve readings in the parallel Hellen copy.
+hellen-1756/data/second-copy.tsv whitespace=-blank-at-eol
+hellen-1756/Hellen-1756.html linguist-generated=true

@@ -1,0 +1,20 @@
+location	first_pass	baseline	alternative	check
+94R.3.11	1110?	1110	1116	Low closed final oval. Compare the 0 in 310 beside it. Audit 175 independently has 1110.
+94R.6.7	1501	1561	1501	Tall returning stroke of 6. Compare 94R.3.4, 94R.7.9 and 159R.7.6. The public audit also gives 1561.
+94R.6.11	547	547	517	The middle figure has a shortened cross stroke. Compare 94R.2.6 and 95L.29.7. The public audit supports 547. Later comparison favors 517. See S74 in variants.tsv.
+95L.18.3	1401?	1401?	1040 or two groups	A zero is inserted above a cluster. The audit has an uncertain item then 1040. Neither the number of groups nor the amended digits are secure.
+95L.28.2	600	680	600	An upper and a lower loop on the middle digit. Compare 95L.11.10 and 95L.12.6. The public audit also gives 680.
+95L.30.5	526	326	526	The first digit is rounded. Compare 95L.1.7, 95L.21.8 and the pointed 5 in 95L.12.9. The public audit has 526.
+159L.2.3	383?	383	omit	Raised 383 over a caret between 310 and 178. Counted where the clerk placed the caret.
+159L.6.7	1030	1038	1030	Final double loop as at 159R.14.11 and 159R.21.10. Compare 159L.2.11.
+159L.7.12	364	354	364	Middle digit has an angular top and short stroke to the right. Compare 159R.2.3 and 159R.26.9.
+159L.8.12	1091?	1091?	1090	Likely 1091 after 817, as at 159L.3.8–9, but the last digit has a return stroke.
+159L.9.6	800	850	800	Pointed shoulder of 5 and link to the final oval. Compare 159L.10.8 and 159R.3.3.
+159L.12.10	236	336	236	First digit rounded with a lower bowl. Compare the 3 beside it.
+159L.13.9	650	550	650	Two short angular shoulders, as at 159L.10.8.
+159L.14.5	1304	1384	1304	Two loops on the third digit. Compare 159R.20.9.
+159L.19.5	1104	1164	1104	High arch of 6, as at 159R.5.3 and 159R.24.5.
+159R.1.13	601	681	601	Two lobes on the middle digit. Compare 159R.28.4.
+159R.10.13	356	355	356	The last digit has a short transverse stroke. Compare 159R.12.7 and 159R.16.11.
+159R.24.5	1104	1164	1104	High arch of 6, as at 159L.19.5 and 159R.5.3.
+159R.29.9	864	664	864	Tentative first 6. Unusually closed arch as at 159R.10.12. The 8 in 159R.13.4 is shorter and crossed. The alternative does not change the shared pair count.
