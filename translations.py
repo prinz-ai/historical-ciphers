@@ -33,6 +33,47 @@ def panel(title, subtitle, source, paragraphs):
     ])
 
 
+def hellen():
+    """Read the English paragraph paired with each French quotation block."""
+    output = []
+    for month, subtitle, expected in [
+        ("September", "7 September 1756 · Dispatch 72", 19),
+        ("October", "12 October 1756 · Postscript to dispatch 82 and enclosure", 21),
+    ]:
+        source = f"hellen-1756/{month}.md"
+        blocks = read(source).split("\n\n")
+        paragraphs = []
+        position = ""
+        count = 0
+        for i, block in enumerate(blocks):
+            if block.startswith("## "):
+                position = ""
+                if block == "## Enclosure from Colonel Lentulus":
+                    paragraphs.append("<em>Enclosure from Colonel Lentulus · 10 October 1756</em>")
+            elif block.startswith("### "):
+                position = block.split()[1]
+            elif block.startswith("> "):
+                text = blocks[i + 1].strip()
+                assert text and not text.startswith(("#", ">"))
+                count += 1
+                if not position:
+                    paragraphs.append(escape(text))
+                    continue
+                target = "hellen-1756/lines.md#" + position.lower()
+                if position == "S1":
+                    assert paragraphs[-1].endswith(" …") and text.startswith("… ")
+                    paragraphs[-1] = paragraphs[-1][:-2] + " " + linked(text[2:], target)
+                elif position in {"S47", "S299", "S328", "S342", "S373", "S430"}:
+                    paragraphs[-1] += " " + linked(text, target)
+                else:
+                    paragraphs.append(linked(text, target))
+        assert count == expected
+        if month == "September":
+            paragraphs.append("<em>The register breaks off here.</em>")
+        output.append(panel("English translation", subtitle, source, paragraphs))
+    return "\n\n".join(output)
+
+
 def clement():
     source = "clement-1522/Reading.md"
     sections = read(source).split("\n## ")[2:-1]
@@ -237,7 +278,7 @@ def main():
     parser.add_argument("--write", action="store_true", help="refresh the README panels")
     args = parser.parse_args()
     panels = {
-        "clement": clement(), "moscow": telegrams(), "leopold": leopold(),
+        "hellen": hellen(), "clement": clement(), "moscow": telegrams(), "leopold": leopold(),
         "hussey": hussey(), "zes": zeschau(), "machain": machain(), "desportes": desportes(),
         "richi240": radio(240, "LP from ZÖN. 10 November 1918, 11.05 p.m. Part 1 of 3. RICHI-240."),
         "richi170": radio(170, "LP from NKJ. SSD. LP from ASO for the Admiral and Supreme Army Command. 20.30. RICHI-170.",
@@ -252,12 +293,12 @@ def main():
         before, rest = updated.split(marker)
         after = rest.split(end, 1)[1]
         updated = before + marker + "\n" + html + "\n" + end + after
-    assert updated.count("<details>") == updated.count("</details>") == updated.count("<summary>") == 31
+    assert updated.count("<details>") == updated.count("</details>") == updated.count("<summary>") == 33
     if args.write:
         (ROOT / "README.md").write_bytes(updated.encode("utf-8"))
     elif updated != original:
         raise SystemExit("English panels out of date. Run python3 translations.py --write")
-    print("Checked 31 English readings in eight collections.")
+    print("Checked 33 English readings in nine collections.")
 
 
 if __name__ == "__main__":

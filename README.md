@@ -2,7 +2,69 @@
 
 This repository brings together historical letters, telegrams, and radio intercepts deciphered with AI assistance, in whole or in part.
 
-[The future Clement VII](#the-future-clement-vii-and-the-duke-of-urbino-1522) · [Moscow and Berlin](#moscow-and-berlin-1921) · [Leopold I to Charles II](#leopold-i-to-charles-ii-1680) · [Hussey to Koo](#hussey-to-koo-1932) · [Zeschau to Seebach](#zeschau-to-seebach-18411843) · [Machaín to Godoi](#machaín-to-godoi-1878) · [The Desportes letters](#the-desportes-letters-1593) · [German radio intercepts](#german-radio-intercepts-1918) · [Check the readings](#check-the-readings)
+[Hellen to Frederick II](#hellen-to-frederick-ii-1756) · [The future Clement VII](#the-future-clement-vii-and-the-duke-of-urbino-1522) · [Moscow and Berlin](#moscow-and-berlin-1921) · [Leopold I to Charles II](#leopold-i-to-charles-ii-1680) · [Hussey to Koo](#hussey-to-koo-1932) · [Zeschau to Seebach](#zeschau-to-seebach-18411843) · [Machaín to Godoi](#machaín-to-godoi-1878) · [The Desportes letters](#the-desportes-letters-1593) · [German radio intercepts](#german-radio-intercepts-1918) · [Check the readings](#check-the-readings)
+
+## Hellen to Frederick II (1756)
+
+*[Published here 18 December 2026](https://github.com/prinz-ai/historical-ciphers/commit/206e07733d357a73da349f6e0418ca2801ac084b) · prinz and GPT-6.3 Astra*
+
+On 7 September 1756, [Bruno von der Hellen](hellen-1756/README.md) reported from The Hague on his efforts to justify Prussia’s invasion of Saxony. In the middle of a sentence about his visits, the king’s envoy switched to numbers.
+
+Five weeks later, Hellen sent a courier to warn Wesel of a possible attack. He expressly forbade him to alarm the country. Two Dutch registers preserve [that warning in French](hellen-1756/October.md#o215-to-o300). A third gives it in cipher. In *défendant*, `1451` stands for *défen*. In *expressément*, `427` stands for *se*. Put those two numbers together and we can read the last word of [Hellen’s argument in September](hellen-1756/lines.md#s373), *défense*.
+
+> “Your Majesty is in no way the aggressor, but is acting in [legitimate?] self-defence.”
+
+We have working readings for **466 of the 514 September groups**. Of these, 328 draw on October, 137 are further proposals and one is restored from the other copy. Another 31 are tentative and 17 remain open, including [the name of the man Hellen spoke to](hellen-1756/NOTES.md#the-speaker).
+
+<!-- translations:hellen -->
+<details>
+<summary><strong>English translation</strong> · 7 September 1756 · Dispatch 72</summary>
+<p><sub>Plaintext &nbsp;·&nbsp; <a href="hellen-1756/September.md">In cipher</a></sub></p>
+<p>I received the dispatches of 26 and 31 August, together with the printed papers enclosed.</p>
+<p>I lost no time in having the summary Your Majesty sent me printed in the newspapers here. I venture to assure Your Majesty that it is having a very good effect in this country. The public seems largely to have shaken off the impressions the court of Vienna tried to instil.</p>
+<p>Yesterday I also conveyed the contents of Your Majesty’s dispatch to the ministers of the Republic, Prince Louis of Wolfenbüttel [Louis Ernest] and the Spanish ambassador [the Marquis de Grimaldi]. I did all I could to convince them further of Your Majesty’s moderation towards the court of Vienna and of the absolute necessity of taking precautions concerning Saxony. I gave each a copy of the declaration Your Majesty had published.</p>
+<p>This morning I will make the same representations to Baron van Wassenaer, who is presiding over the States General this week for the province of Holland. I did not meet him yesterday <a href="hellen-1756/lines.md#s1" title="In cipher · View the source">and tomorrow I intend to visit the [burgomaster?] of [Amsterdam?], who is [a delegate?] at the present assembly [of the States?].</a></p>
+<p><a href="hellen-1756/lines.md#s26" title="In cipher · View the source">I can assure Your Majesty that, [in general?], all impartial observers approve of your conduct.</a> <a href="hellen-1756/lines.md#s47" title="In cipher · View the source">Drawing on the example of [1744?] [· ?] and [1745?], I explained in such detail the reasons that [oblige?] Your Majesty to deal with Saxony as you are doing that no one could fault your conduct or [contradict me?].</a></p>
+<p><a href="hellen-1756/lines.md#s102" title="In cipher · View the source">It is true that the [news?] [that?] came of it last [Friday or Saturday?] caused [considerable?] [consternation?] on the [Amsterdam?] exchange and among those with an interest in Saxon treasury debt.</a></p>
+<p><a href="hellen-1756/lines.md#s147" title="In cipher · View the source">The duke [Louis Ernest of Brunswick-Wolfenbüttel] told me that Your Majesty was acting quite rightly. Since you [see no assurance of safety?], you are taking care to protect your rear, [and?] especially after what happened to you in the last war.</a></p>
+<p><a href="hellen-1756/lines.md#s197" title="In cipher · View the source">[The Marquis de Grimaldi or Hendrik Fagel?] told me he wished [the Empress-Queen, Maria Theresa, or her court?] could resolve to give a more satisfactory answer to Your Majesty’s last declaration, and that without it Your Majesty [is in the right?].</a></p>
+<p><a href="hellen-1756/lines.md#s238" title="In cipher · View the source">[I reply?] [to him?] that [Baron von Reischach, Austria’s envoy?] himself admitted that his court was not [in?] […]. [From this?] he [must infer?] that [it?] has no intention of attacking Your Majesty.</a></p>
+<p><a href="hellen-1756/lines.md#s280" title="In cipher · View the source">[I replied to him?] that this [argument?] proved precisely [the opposite?],</a> <a href="hellen-1756/lines.md#s299" title="In cipher · View the source">that if [he?] admitted [they?] were not [quite?] ready, [he was conceding?] at the same time [that they?] were only waiting to be so,</a> <a href="hellen-1756/lines.md#s328" title="In cipher · View the source">and that Your Majesty was therefore quite right to act before [the court in Vienna?] did,</a> <a href="hellen-1756/lines.md#s342" title="In cipher · View the source">and that when Your Majesty went out to meet an enemy who [was] about to fall [upon?] you as soon as he had all his [forces assembled?],</a> <a href="hellen-1756/lines.md#s373" title="In cipher · View the source">Your Majesty is in no way the aggressor, but is acting in [legitimate?] self-defence.</a></p>
+<p><a href="hellen-1756/lines.md#s396" title="In cipher · View the source">He thanked me for explaining the reasons that obliged Your Majesty to enter Saxony. He found [nothing?] to object to in them,</a> <a href="hellen-1756/lines.md#s430" title="In cipher · View the source">[If?] […] [that?] […] [much?], [adding with a laugh?] that he did not want to be an enemy of Your Majesty, who could act at once with [such?] speed and [so much?] vigour.</a></p>
+<p><a href="hellen-1756/lines.md#s474" title="In cipher · View the source">This [minister?], I am convinced, secretly hopes that Your Majesty will give the Austrians a good drubbing, for at heart he has little liking for them, and that through a successful war …</a></p>
+<p><em>The register breaks off here.</em></p>
+</details>
+
+<details>
+<summary><strong>English translation</strong> · 12 October 1756 · Postscript to dispatch 82 and enclosure</summary>
+<p><sub>Plaintext &nbsp;·&nbsp; <a href="hellen-1756/October.md">In cipher</a></sub></p>
+<p>Baron de Grovestins, general of cavalry, governor of Ypres, master of the horse to Her Royal Highness the Princess Governor [Anne of Hanover] and colonel commanding her bodyguard, came to see me a few days ago. He told me how keen he was, should the Austrians or the French actually venture to invade Cleves, for Your Majesty to let his son, already an officer, and Messrs de Saumaise and de Misson, both pages to Her Royal Highness with the rank of lieutenant, make their way into Wesel and serve there if the enemy laid siege to the town.</p>
+<p>They were very young men, he admitted, but had been taught engineering and military architecture. They had applied themselves so well that they had made very good progress and hoped they might be of some use as assistant engineers.</p>
+<p>His son had already put some of his theory into practice, working with the engineers on repairs to the old fortifications of Namur and on the latest additions.</p>
+<p>He would vouch for their conduct. All three were sensible and willing. He earnestly asked me to lay his respects at Your Majesty’s feet and beg permission for these young men, whom he would send with a good, experienced officer, to serve under the glorious colours of so great a prince in the defence of the fortress of Wesel, if the enemy really were to attack it.</p>
+<p>I felt bound to pass on General Grovestins’s request and beg Your Majesty to tell me what answer I should give him.</p>
+<p><a href="hellen-1756/lines.md#o1" title="In cipher · View the source">I had asked the Duke of Wolfenbüttel [Louis Ernest] to pass on at once any [news of the Austrians or the French, or reports of their movements?] in the direction of Cleves. Yesterday morning he entrusted me with an extract that had just arrived from an officer whom the state keeps at Liège expressly to send reports. The officer states positively that the Austrian troops in the Low Countries, commanded by the Prince of Salm, were to set out the day after tomorrow, cross the Meuse at Roermond and break into Your Majesty’s part of Guelders.</a></p>
+<p><a href="hellen-1756/lines.md#o130" title="In cipher · View the source">A substantial body of French troops was to follow them, marching independently of the force going through Alsace into Bohemia.</a></p>
+<p><a href="hellen-1756/lines.md#o163" title="In cipher · View the source">I cannot vouch for the truth of this intelligence. Yet it seemed too important to me to delay informing the governor of Wesel. The Duke of Wolfenbüttel, whom I consulted on this point, himself advised me to do so.</a></p>
+<p><a href="hellen-1756/lines.md#o215" title="In cipher · View the source">For this purpose I sent off Mr [Olfeçon or Olffen?], comptroller of Your Majesty’s estates. He happened to be here on postal business relating to Wesel. I gave him a letter to deliver personally to the commandant, [Field Marshal Friedrich Wilhelm von Dossow]. I enclosed the original extract in it but expressly forbade the bearer to alarm the country.</a></p>
+<p><a href="hellen-1756/lines.md#o301" title="In cipher · View the source">As he is a sensible young man and full of zeal, I trust he will carry out this errand quietly. I hope Your Majesty will approve of my conduct even if the news should prove false or premature. The commandant will be able to check it at once. [· ?]</a></p>
+<p><a href="hellen-1756/lines.md#o377" title="In cipher · View the source">I have informed the Marquis d’Angeleli of the contents of Your Majesty’s personal postscript of 21 September. He accepts Your Majesty’s gracious offers with the deepest respect. He takes the liberty of asking Your Majesty’s wishes on the following points.</a></p>
+<p><a href="hellen-1756/lines.md#o443" title="In cipher · View the source">First, he assumes that Your Majesty will wish him to choose experienced and deserving officers instead of selling the company commands. He will submit a list of his choices. On that understanding, he expects Your Majesty to bear the cost of raising the troops.</a></p>
+<p><a href="hellen-1756/lines.md#o509" title="In cipher · View the source">Second, he does not know whether His Majesty will want a lieutenant-colonel in this corps. A major will be needed in any case. He hopes that both the major’s company and his own will each have one extra officer, a captain-lieutenant.</a></p>
+<p><a href="hellen-1756/lines.md#o567" title="In cipher · View the source">Third, as regards the junior regimental staff, he trusts his corps will be treated on the same footing as the others in Your Majesty’s service.</a></p>
+<p><a href="hellen-1756/lines.md#o606" title="In cipher · View the source">He is otherwise making arrangements to leave here. If Your Majesty sees fit to send me his commission, I will take care to withhold it until he has shown me his formal discharge.</a></p>
+<p>Colonel Lentulus passed through here yesterday. Mr Yorke [Joseph Yorke, the British envoy] immediately gave him an order for a special boat so that he could make the crossing all the sooner. Here is a letter the colonel gave me to send to Your Majesty.</p>
+<p><em>Enclosure from Colonel Lentulus · 10 October 1756</em></p>
+<p>Sire,
+In accordance with Your Majesty’s orders I set out on the fourth of this month and reached The Hague this morning. I leave again immediately.</p>
+<p>Prince Louis of Brunswick [Louis Ernest] spoke to me. I could tell how strongly he supports Your Majesty. He even told me that he would do all he could to get the Republic to increase its forces.</p>
+<p>We have firm intelligence that on the fourteenth the Austrians will march on Cleves by way of Hanover. I met General [von Stammer?] in the service of the reigning Duke of Brunswick [Charles I]. He tells me the troops were ready. It all depends on the decision of His Britannic Majesty [George II].</p>
+<p>As I pass through Holland I find the whole population on Your Majesty’s side. They are holding public festivities to celebrate the glorious victory you have just won [at Lobositz]. I shall hurry as fast as I can, for if you keep winning victories I shall no longer know where to find you.</p>
+<p>Lentulus.</p>
+</details>
+<!-- /translations -->
+
+[7 September in French and English](hellen-1756/September.md) · [12 October and enclosure](hellen-1756/October.md) · [Printable edition (PDF)](hellen-1756/Hellen-1756.pdf) · [All 96 lines](hellen-1756/lines.md) · [Working key](hellen-1756/key.tsv)
 
 ## The future Clement VII and the Duke of Urbino (1522)
 
@@ -475,6 +537,6 @@ Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol.
 
 Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
-The check also compares the 31 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
+The check also compares the 33 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
 
-The scripts [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts [check the 1,173 groups in Hellen’s two reports](hellen-1756/verify.py), [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
