@@ -2,7 +2,38 @@
 
 This repository brings together historical letters, telegrams, and radio intercepts deciphered with AI assistance, in whole or in part.
 
-[Hellen to Frederick II](#hellen-to-frederick-ii-1756) · [The future Clement VII](#the-future-clement-vii-and-the-duke-of-urbino-1522) · [Moscow and Berlin](#moscow-and-berlin-1921) · [Leopold I to Charles II](#leopold-i-to-charles-ii-1680) · [Hussey to Koo](#hussey-to-koo-1932) · [Zeschau to Seebach](#zeschau-to-seebach-18411843) · [Machaín to Godoi](#machaín-to-godoi-1878) · [The Desportes letters](#the-desportes-letters-1593) · [German radio intercepts](#german-radio-intercepts-1918) · [Check the readings](#check-the-readings)
+[Torcy to the plenipotentiaries](#torcy-to-the-plenipotentiaries-1710) · [Hellen to Frederick II](#hellen-to-frederick-ii-1756) · [The future Clement VII](#the-future-clement-vii-and-the-duke-of-urbino-1522) · [Moscow and Berlin](#moscow-and-berlin-1921) · [Leopold I to Charles II](#leopold-i-to-charles-ii-1680) · [Hussey to Koo](#hussey-to-koo-1932) · [Zeschau to Seebach](#zeschau-to-seebach-18411843) · [Machaín to Godoi](#machaín-to-godoi-1878) · [The Desportes letters](#the-desportes-letters-1593) · [German radio intercepts](#german-radio-intercepts-1918) · [Check the readings](#check-the-readings)
+
+## Torcy to the plenipotentiaries (1710)
+
+*[Published here 18 December 2026 UTC](https://github.com/prinz-ai/historical-ciphers/commit/f2fefcf263a54742baae4fd3a9457e98652aec73) · prinz and GPT-6.3 Astra*
+
+On 3 April 1710, [the Marquis de Torcy](torcy-1710/README.md) wrote from Versailles to d’Huxelles and Polignac, Louis XIV’s envoys at the peace talks at Geertruidenberg. A reply to a Dutch pamphlet was ready for distribution. Torcy had stopped it.
+
+> “I have held back a reply to one of them, although it has already been printed.”
+
+The [French draft](torcy-1710/NOTES.md#the-two-witnesses) shows what worried him. Someone crossed out *nuire à la négotiation* (“harm the negotiations”) and wrote *vous embarrasser* (“put you in difficulty”). The [British intercept](torcy-1710/lines.md#groups-586-to-594) preserves the revision in six numbers, `77 486 521 705 5 648`. Torcy left the decision to the two men conducting the talks.
+
+The draft lets us read all six passages in cipher. We aligned **all 690 groups** and found support for **273 of the 285 values** in other letters with French written above the numbers. Twelve values still depend on the draft or context, and [ten uses disagree with the proposed key](torcy-1710/NOTES.md#transcription-doubts).
+
+<!-- translations:torcy -->
+<details>
+<summary><strong>English translation</strong> · 3 April 1710 · Versailles</summary>
+<p><sub>Plaintext &nbsp;·&nbsp; <a href="torcy-1710/lines.md">In cipher</a></sub></p>
+<p>Versailles, 3 April 1710</p>
+<p>Gentlemen, since your courier left, I have received the letter you did me the honour of writing on the 27th of last month. The one you sent me for the King on the 29th reached me last night. I read both to His Majesty, together with the copies enclosed in the latter. The long dispatch you will have received by your courier answers the main points of these letters. So by this regular post I shall add little to what you now know of the King’s intentions.</p>
+<p>Last year Mr Van der Dussen spoke to me on behalf of the very same Protestant ministers he mentioned to you when he last saw you. I reported the matter to His Majesty. As far as I can remember, it was then found that the ministers were being held in castles, where they had been sent for preaching to the new converts in defiance of the prohibitions. They were not on the galleys. This is plainly a matter solely of enforcing His Majesty’s ordinances. Since foreigners have no interest in it, it will be difficult to give weight to their representations on so delicate a matter. Priests discovered in England are treated far more harshly than the ministers in France about whom you were approached.</p>
+<p><a href="torcy-1710/Letter.md#groups-1-to-162" title="In cipher · View the source">Several letters from private individuals speak of peace in the same terms as the letter dated 25 March that you sent. I think those who favour peace will get more of a hearing once it is clear in Holland that preparations for the campaign really are under way here and that the outcome could go either way. There is food for thought when one sees on one side generous offers and certain advantages, and on the other much uncertainty and a complete reversal if the course of the war fails to meet our enemies’ hopes.</a></p>
+<p><a href="torcy-1710/Letter.md#groups-163-to-275" title="In cipher · View the source">You point out, gentlemen, and with good reason, how useful it would be to the King’s service to have ministers of sufficient standing in Stockholm and Copenhagen just now to take advantage of circumstances that could certainly be put to good use. I think one of the greater misfortunes of this war is that we are in no position to send those ministers and have them work to good effect.</a></p>
+<p><a href="torcy-1710/Letter.md#groups-276-to-435" title="In cipher · View the source">Abensur carries too little weight for you to use him as you had intended. His overtures would have achieved nothing. You will have seen from the letter your courier will by now have delivered that it would have been unwise to give the King of Denmark just cause for complaint. The King therefore very much approved, gentlemen, of your sound reasons for abandoning your first idea. Abensur is full of zeal, but his affairs are in a very bad way, and a man in need who receives no help finds it very hard to supply good intelligence.</a></p>
+<p><a href="torcy-1710/Letter.md#groups-436-to-604" title="In cipher · View the source">Writers in Holland turn out a great many bad pieces that circulate under various titles despite the peace negotiations. These writings still make an impression in France, perhaps even more so than abroad. I have held back a reply to one of them, although it has already been printed. I thought that while you were negotiating, nothing should be put before the public that might disrupt your work. I am sending you the reply nevertheless. If you judge, gentlemen, that it contains nothing that might put you in difficulty, we shall let it circulate.</a></p>
+<p><a href="torcy-1710/Letter.md#groups-605-to-651" title="In cipher · View the source">I still have another reply in my hands, this one to the letter addressed to ‘Milord’ that you sent me from Valenciennes. I shall send you this reply by the next regular post or by the first courier.</a></p>
+<p><a href="torcy-1710/Letter.md#groups-652-to-690" title="In cipher · View the source">Petkum will have told you that the King of Denmark had accepted the neutrality proposed to him by the Dutch for Scania. I still see no confirmation of that report.</a></p>
+<p>I remain, etc.</p>
+</details>
+<!-- /translations -->
+
+[French and English](torcy-1710/Letter.md) · [Illustrated edition (PDF)](torcy-1710/Torcy-1710.pdf) · [Interactive reader and scans](torcy-1710/README.md#explore-the-evidence) · [All 76 lines](torcy-1710/lines.md) · [Working key](torcy-1710/evidence/key.tsv)
 
 ## Hellen to Frederick II (1756)
 
@@ -537,6 +568,6 @@ Our reading gave `S4STEN` for the date an English cruiser arrived at Sevastopol.
 
 Run `python3 verify.py` from the repository root with Python 3.9 or later. No additional packages are required.
 
-The check also compares the 33 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
+The check also compares the 34 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
 
-The scripts [check the 1,173 groups in Hellen’s two reports](hellen-1756/verify.py), [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts [check Torcy’s 690 groups](torcy-1710/verify.py), [check the 1,173 groups in Hellen’s two reports](hellen-1756/verify.py), [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).

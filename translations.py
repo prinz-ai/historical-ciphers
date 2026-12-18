@@ -33,6 +33,19 @@ def panel(title, subtitle, source, paragraphs):
     ])
 
 
+def torcy():
+    """Link each of the six ciphered passages to its bilingual reading."""
+    source = "torcy-1710/Letter.md"
+    blocks = read("torcy-1710/evidence/english.txt").strip().split("\n\n")
+    assert len(blocks) == 10
+    ranges = [(1, 162), (163, 275), (276, 435), (436, 604), (605, 651), (652, 690)]
+    paragraphs = [escape(s) for s in blocks[:3]]
+    for block, (start, end) in zip(blocks[3:9], ranges):
+        paragraphs.append(linked(block, f"{source}#groups-{start}-to-{end}"))
+    paragraphs.append(escape(blocks[-1]))
+    return panel("English translation", "3 April 1710 · Versailles", "torcy-1710/lines.md", paragraphs)
+
+
 def hellen():
     """Read the English paragraph paired with each French quotation block."""
     output = []
@@ -278,7 +291,7 @@ def main():
     parser.add_argument("--write", action="store_true", help="refresh the README panels")
     args = parser.parse_args()
     panels = {
-        "hellen": hellen(), "clement": clement(), "moscow": telegrams(), "leopold": leopold(),
+        "torcy": torcy(), "hellen": hellen(), "clement": clement(), "moscow": telegrams(), "leopold": leopold(),
         "hussey": hussey(), "zes": zeschau(), "machain": machain(), "desportes": desportes(),
         "richi240": radio(240, "LP from ZÖN. 10 November 1918, 11.05 p.m. Part 1 of 3. RICHI-240."),
         "richi170": radio(170, "LP from NKJ. SSD. LP from ASO for the Admiral and Supreme Army Command. 20.30. RICHI-170.",
@@ -293,12 +306,12 @@ def main():
         before, rest = updated.split(marker)
         after = rest.split(end, 1)[1]
         updated = before + marker + "\n" + html + "\n" + end + after
-    assert updated.count("<details>") == updated.count("</details>") == updated.count("<summary>") == 33
+    assert updated.count("<details>") == updated.count("</details>") == updated.count("<summary>") == 34
     if args.write:
         (ROOT / "README.md").write_bytes(updated.encode("utf-8"))
     elif updated != original:
         raise SystemExit("English panels out of date. Run python3 translations.py --write")
-    print("Checked 33 English readings in nine collections.")
+    print("Checked 34 English readings in ten collections.")
 
 
 if __name__ == "__main__":
