@@ -8,6 +8,7 @@ This repository brings together historical letters, telegrams, and radio interce
 
 | Date | Entry | Reading | Start | Published / announced |
 | --- | --- | --- | --- | --- |
+| 1890 | Pauncefote to Stanley | Archival match, partial key | [Read →](#pauncefote-to-stanley-1890) | 18 Dec 2026 (UTC) |
 | 1710 | Torcy to the plenipotentiaries | With caveats | [Read →](#torcy-to-the-plenipotentiaries-1710) | 18 Dec 2026 (UTC) |
 | 1756 | Hellen to Frederick II | Partial | [Read →](#hellen-to-frederick-ii-1756) | 18 Dec 2026 |
 | 1522 | The future Clement VII and the Duke of Urbino | Partial | [Read →](#the-future-clement-vii-and-the-duke-of-urbino-1522) | 17 Dec 2026 |
@@ -18,6 +19,22 @@ This repository brings together historical letters, telegrams, and radio interce
 | 1878 | Machain to Godoi | See notes | [Read →](#machain-to-godoi-1878) | 17 Nov 2026 |
 | 1593 | The Desportes letters | See notes | [Read →](#the-desportes-letters-1593) | 2 Oct 2026 |
 | 1918 | German radio intercepts | See notes | [Read →](#german-radio-intercepts-1918) | 17 & 19 Sep 2026 |
+
+<br>
+
+## Pauncefote to Stanley (1890)
+
+*[Published here 18 December 2026 UTC](https://github.com/prinz-ai/historical-ciphers/commit/1d9c8680d6444affdc4d1792566b4ec7a1ce896d) · prinz and GPT-6.3 Astra*
+
+On 13 April 1890, Sir Julian Pauncefote sent [120 digits](https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/24) from Washington to Lord Stanley of Preston in Ottawa. Four frames earlier on the same reel, a [Canadian office copy](https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/20) explains what happened to a new draft of the Bering Sea convention.
+
+> A letter from me with new draft Convention which I hope will meet with the approval of your Gov’t, was crossed by your telegram of today. I much regret the error in the transmission of the previous telegram.
+
+A small handwritten **24** on the copy led us to a [schedule](https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/1478) that identifies the cipher by sender, recipient and date. The next two entries match too. The [paper trail](pauncefote-1890/README.md#why-this-copy-fits) makes the identification highly likely, though Pauncefote himself could find no record of a telegram dated the 13th when he looked a year later.
+
+The figures suggest the opening was **“Your telegram [of] today.”** The office copy puts that phrase later. Reading the digits in fours gives 30 groups. Four have strong support from other messages and a fifth depends on whether one handwritten digit is a 3 or an 8. The exact wording remains open.
+
+[Interactive reader and evidence](pauncefote-1890/README.md#explore-the-evidence) · [Four lines and partial key](pauncefote-1890/lines.md) · [Study (PDF)](pauncefote-1890/Pauncefote-1890.pdf) · [All 30 groups](pauncefote-1890/april.tsv)
 
 <br>
 
@@ -589,7 +606,7 @@ Run `python3 verify.py` from the repository root with Python 3.9 or later. No ad
 
 The check also compares the 34 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
 
-The scripts check [Torcy's 690 groups](torcy-1710/verify.py), [1,173 groups in Hellen's two reports](hellen-1756/verify.py), [1,104 positions in Giulio's letter](clement-1522/verify.py), [19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [all 250 groups in Leopold's letter](leopold-1680/verify.py), [the 29 groups after FRANK](hussey-1932/verify.py) and [all 118 lines of Desportes](desportes/verify.py). They also [group Zeschau's 5,703 digits and apply the key](zeschau-seebach/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts check [Pauncefote’s 120 digits](pauncefote-1890/verify.py), [Torcy's 690 groups](torcy-1710/verify.py), [1,173 groups in Hellen's two reports](hellen-1756/verify.py), [1,104 positions in Giulio's letter](clement-1522/verify.py), [19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [all 250 groups in Leopold's letter](leopold-1680/verify.py), [the 29 groups after FRANK](hussey-1932/verify.py) and [all 118 lines of Desportes](desportes/verify.py). They also [group Zeschau's 5,703 digits and apply the key](zeschau-seebach/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
 
 
 ## How to check and cite
