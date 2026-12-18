@@ -591,7 +591,7 @@ Run `python3 verify.py` from the repository root with Python 3.9 or later. No ad
 
 The check also compares the 34 English panels with their source editions. After editing a translation, run `python3 translations.py --write` to refresh the panels.
 
-The scripts [check Torcy’s 690 groups](torcy-1710/verify.py), [check the 1,173 groups in Hellen’s two reports](hellen-1756/verify.py), [check the 1,104 positions in Giulio’s letter](clement-1522/verify.py), [check the 19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [check all 250 groups in Leopold’s letter](leopold-1680/verify.py), [check the 29 groups after FRANK](hussey-1932/verify.py), [group Zeschau’s 5,703 digits and apply the key](zeschau-seebach/verify.py), [check all 118 lines of Desportes](desportes/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
+The scripts check [Torcy's 690 groups](torcy-1710/verify.py), [1,173 groups in Hellen's two reports](hellen-1756/verify.py), [1,104 positions in Giulio's letter](clement-1522/verify.py), [19 Moscow–Berlin telegrams](moscow-berlin-1921/verify.py), [all 250 groups in Leopold's letter](leopold-1680/verify.py), [the 29 groups after FRANK](hussey-1932/verify.py) and [all 118 lines of Desportes](desportes/verify.py). They also [group Zeschau's 5,703 digits and apply the key](zeschau-seebach/verify.py) and [decipher and re-encrypt both radio messages](1918-radio/verify.py).
 
 
 ## How to check and cite
