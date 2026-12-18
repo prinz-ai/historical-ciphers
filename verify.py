@@ -11,7 +11,9 @@ def main():
         print(f"\n--- {directory} ---", flush=True)
         subprocess.run([sys.executable, "-B", str(root / directory / "verify.py")],
                        check=True, cwd=root)
-    print("\nAll seven collections passed their checks.")
+    print("\n--- English translations ---", flush=True)
+    subprocess.run([sys.executable, "-B", str(root / "translations.py")], check=True, cwd=root)
+    print("\nAll archive checks passed.")
 
 
 if __name__ == "__main__":
