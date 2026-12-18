@@ -4,9 +4,9 @@ This repository brings together historical letters, telegrams, and radio interce
 
 [How to check & cite](#how-to-check-and-cite)
 
-## Browse the letters
+## Browse the collection
 
-| Date | Letter | Reading | Start | Published / announced |
+| Date | Entry | Reading | Start | Published / announced |
 | --- | --- | --- | --- | --- |
 | 1710 | Torcy to the plenipotentiaries | With caveats | [Read →](#torcy-to-the-plenipotentiaries-1710) | 18 Dec 2026 (UTC) |
 | 1756 | Hellen to Frederick II | Partial | [Read →](#hellen-to-frederick-ii-1756) | 18 Dec 2026 |
