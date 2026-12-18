@@ -6,18 +6,18 @@ This repository brings together historical letters, telegrams, and radio interce
 
 ## Browse the letters
 
-| Date | Letter | Reading | Start |
-| --- | --- | --- | --- |
-| 1710 | Torcy to the plenipotentiaries | With caveats | [Read →](#torcy-to-the-plenipotentiaries-1710) |
-| 1756 | Hellen to Frederick II | Partial | [Read →](#hellen-to-frederick-ii-1756) |
-| 1522 | The future Clement VII and the Duke of Urbino | Partial | [Read →](#the-future-clement-vii-and-the-duke-of-urbino-1522) |
-| 1921 | Moscow and Berlin | See notes | [Read →](#moscow-and-berlin-1921) |
-| 1680 | Leopold I to Charles II | See notes | [Read →](#leopold-i-to-charles-ii-1680) |
-| 1932 | Hussey to Koo | See notes | [Read →](#hussey-to-koo-1932) |
-| 1841–43 | Zeschau to Seebach | See notes | [Read →](#zeschau-to-seebach-18411843) |
-| 1878 | Machain to Godoi | See notes | [Read →](#machain-to-godoi-1878) |
-| 1593 | The Desportes letters | See notes | [Read →](#the-desportes-letters-1593) |
-| 1918 | German radio intercepts | See notes | [Read →](#german-radio-intercepts-1918) |
+| Date | Letter | Reading | Start | Published / announced |
+| --- | --- | --- | --- | --- |
+| 1710 | Torcy to the plenipotentiaries | With caveats | [Read →](#torcy-to-the-plenipotentiaries-1710) | 18 Dec 2026 (UTC) |
+| 1756 | Hellen to Frederick II | Partial | [Read →](#hellen-to-frederick-ii-1756) | 18 Dec 2026 |
+| 1522 | The future Clement VII and the Duke of Urbino | Partial | [Read →](#the-future-clement-vii-and-the-duke-of-urbino-1522) | 17 Dec 2026 |
+| 1921 | Moscow and Berlin | See notes | [Read →](#moscow-and-berlin-1921) | 16 Dec 2026 |
+| 1680 | Leopold I to Charles II | See notes | [Read →](#leopold-i-to-charles-ii-1680) | 16 Dec 2026 |
+| 1932 | Hussey to Koo | See notes | [Read →](#hussey-to-koo-1932) | 15 Dec 2026 |
+| 1841–43 | Zeschau to Seebach | See notes | [Read →](#zeschau-to-seebach-18411843) | 13 Dec 2026 |
+| 1878 | Machain to Godoi | See notes | [Read →](#machain-to-godoi-1878) | 17 Nov 2026 |
+| 1593 | The Desportes letters | See notes | [Read →](#the-desportes-letters-1593) | 2 Oct 2026 |
+| 1918 | German radio intercepts | See notes | [Read →](#german-radio-intercepts-1918) | 17 & 19 Sep 2026 |
 
 ## Torcy to the plenipotentiaries (1710)
 
