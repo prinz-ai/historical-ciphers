@@ -19,6 +19,8 @@ This repository brings together historical letters, telegrams, and radio interce
 | 1593 | The Desportes letters | See notes | [Read →](#the-desportes-letters-1593) | 2 Oct 2026 |
 | 1918 | German radio intercepts | See notes | [Read →](#german-radio-intercepts-1918) | 17 & 19 Sep 2026 |
 
+<br>
+
 ## Torcy to the plenipotentiaries (1710)
 
 *[Published here 18 December 2026 UTC](https://github.com/prinz-ai/historical-ciphers/commit/f2fefcf263a54742baae4fd3a9457e98652aec73) · prinz and GPT-6.3 Astra*
