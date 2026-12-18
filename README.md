@@ -19,17 +19,6 @@ This repository brings together historical letters, telegrams, and radio interce
 | 1593 | The Desportes letters | See notes | [Read →](#the-desportes-letters-1593) |
 | 1918 | German radio intercepts | See notes | [Read →](#german-radio-intercepts-1918) |
 
-**Featured · Torcy (1710)**
-
-**A coded dispatch from the Geertruidenberg peace talks**
-
-273 of 285 values are supported in other letters; 12 depend on the draft or context.
-
-**[Read French and English →](torcy-1710/letter.md)**
-
-[Interactive reader and scans](torcy-1710/README.md#explore-the-evidence) · [Working key](torcy-1710/evidence/key.tsv) · [Illustrated edition (PDF)](torcy-1710/Torcy-1710.pdf) · [All 76 lines](torcy-1710/lines.md)
-
-
 ## Torcy to the plenipotentiaries (1710)
 
 *[Published here 18 December 2026 UTC](https://github.com/prinz-ai/historical-ciphers/commit/f2fefcf263a54742baae4fd3a9457e98652aec73) · prinz and GPT-6.3 Astra*
