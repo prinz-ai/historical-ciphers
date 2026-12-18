@@ -33,8 +33,6 @@ The [French draft](torcy-1710/NOTES.md#the-two-witnesses) shows what worried him
 
 The draft lets us read all six passages in cipher. We aligned **all 690 groups** and found support for **273 of the 285 values** in other letters with French written above the numbers. Twelve values still depend on the draft or context, and [ten uses disagree with the proposed key](torcy-1710/NOTES.md#transcription-doubts).
 
-**[Read French and English →](torcy-1710/letter.md)**
-
 [Interactive reader and scans](torcy-1710/README.md#explore-the-evidence) · [Working key](torcy-1710/evidence/key.tsv) · [Illustrated edition (PDF)](torcy-1710/Torcy-1710.pdf) · [All 76 lines](torcy-1710/lines.md)
 
 <!-- translations:torcy -->
